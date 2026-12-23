@@ -1,0 +1,73 @@
+logged,banner,change,measure,lift_pct,p,p_is_below,outcome,repeat,test
+2026-07-20,Large mobile,New photo beside the appeal,Donation rate,9.9,0.0016,no,better,,2026-07-15 16 dsn
+2026-07-20,Small mobile,Wording matched to the large banner,,,,,no clear difference,,
+2026-07-20,Small mobile,Simpler opening sentence,Donation rate,6.2,0.0089,no,better,,2026-07-17 13 txt
+2026-08-03,Small desktop,Peach background,,,,,no clear difference,,
+2026-08-03,Large mobile,Donation form in a pop-up,,,,,no clear difference,,
+2026-08-03,Small mobile,Peach background,,,,,no clear difference,,
+2026-08-12,Large desktop,Donation form in a pop-up,,,,,no clear difference,,
+2026-08-12,Small desktop,Pick how often before how much,,,,,no clear difference,yes,
+2026-08-12,Large mobile,Donation form in a pop-up,,,,,no clear difference,yes,
+2026-08-12,Large mobile,New pop-up style,Donation rate,7,0.037,no,better,,2026-08-06 14 dsn
+2026-08-12,Small mobile,Pick how often before how much,,,,,no clear difference,yes,
+2026-08-16,Large desktop,Shorter middle paragraph,,,,,no clear difference,,
+2026-08-16,Small desktop,Pick how often before how much,,,,,no clear difference,,
+2026-08-16,Large mobile,Nudge towards monthly gifts,Monthly sign-ups,16,0.017,no,better,,2026-08-07 13 frq
+2026-08-16,Small mobile,Pick how often before how much,Monthly sign-ups,40,0.013,no,better,,2026-08-04 13 frm
+2026-09-03,Large desktop,First paragraph from last year,,,,,no clear difference,,
+2026-09-03,Large mobile,First paragraph from last year,,,,,no clear difference,,
+2026-09-03,Large mobile,Middle paragraph matched to desktop,,,,,no clear difference,,
+2026-09-17,Large desktop,Hidden paragraph cut by half,,,,,no clear difference,,
+2026-09-17,Small desktop,Hidden paragraph cut by half,,,,,no clear difference,,
+2026-09-17,Large mobile,Hidden paragraph cut by half,,,,,no clear difference,,
+2026-09-17,Small mobile,Hidden paragraph cut by half,,,,,no clear difference,,
+2026-09-17,Small mobile,"Wording: ""the internet we were promised""",Donation rate,10,0.017,no,better,,2026-09-15 13 txt
+2026-10-06,Large desktop,Rewrite about hardware costs,,,,,no clear difference,,
+2026-10-06,Large desktop,"Headline: ""The internet's changing.""",,,,,no clear difference,,
+2026-10-06,Small desktop,"Mini banner without ""Sorry to interrupt""",,,,,no clear difference,,
+2026-10-06,Small desktop,"Headline: ""The internet's changing.""",Donation rate,21,0.0001,yes,better,,2026-09-29 13 hdr
+2026-10-06,Large mobile,Rewrite about hardware costs,,,,,no clear difference,,
+2026-10-06,Large mobile,"Mini banner without ""Sorry to interrupt""",,,,,no clear difference,,
+2026-10-06,Large mobile,"Headline: ""The internet's changing.""",Donation rate,46,0.0001,yes,better,,2026-09-22 12 hdr
+2026-10-06,Small mobile,"Mini banner without ""Sorry to interrupt""",,,,,no clear difference,,
+2026-10-06,Small mobile,"Headline: ""The internet's changing.""",Donation rate,10,0.014,no,better,,2026-09-24 20 hdr
+2026-10-23,Large desktop,"Headline: ""The internet is changing.""",,,,,no clear difference,,
+2026-10-23,Large desktop,Plum background,,,,,no clear difference,,
+2026-10-23,Small desktop,"Headline: ""The internet is changing.""",,,,,no clear difference,,
+2026-10-23,Large mobile,"Headline: ""The internet is changing.""",Donation rate,6,0.01,no,better,,2026-10-09 19 hdr
+2026-10-23,Large mobile,Plum background,,,,,no clear difference,,
+2026-10-23,Small mobile,"Headline: ""The internet is changing.""",,,,,no clear difference,,
+2026-11-12,Large desktop,"""New supporters"" changed to ""new readers""",,,,,no clear difference,,
+2026-11-12,Small desktop,"New ""hit our goal"" and ""2%"" lines",Donation rate,-6,0.05,no,worse,,
+2026-11-12,Large mobile,"""New supporters"" changed to ""new readers""",,,,,no clear difference,,
+2026-11-12,Small mobile,"""New supporters"" changed to ""new readers""",,,,,no clear difference,,
+2026-12-02,Large desktop,Fewer mentions of $2.75,Average gift,30.1,0.0001,yes,better,,2026-11-16 16 acr
+2026-12-02,Large desktop,Suggested amount raised to $3.25,Average gift,2.0,0.059,no,no clear difference,,
+2026-12-02,Small desktop,"Button says ""Donate now"" instead of $2.75",Donation rate,5.0,0.028,no,better,,2026-11-18 19 dsn
+2026-12-02,Small desktop,"Button says ""Donate now"" instead of $2.75",Average gift,4.7,0.0001,yes,better,second measure,2026-11-18 19 dsn
+2026-12-02,Large mobile,Fewer mentions of $2.75,Average gift,38.2,0.0001,yes,better,,2026-11-16 16 amt
+2026-12-02,Large mobile,Fewer mentions of $2.75,Donation rate,-14,0.0002,no,worse,second measure,2026-11-16 16 amt
+2026-12-02,Large mobile,Suggested amount raised to $3.25,Average gift,2.0,0.007,no,better,,2026-11-20 13 amt
+2026-12-10,Large desktop,Chocolate brown background,Donation rate,8,0.025,no,better,,2026-11-30 13 bkg
+2026-12-10,Large desktop,Small print taken out,,,,,no clear difference,,
+2026-12-10,Large desktop,"""A few seconds to make our case""",,,,,no clear difference,,
+2026-12-10,Large desktop,"""Free and independent"" line swapped",,,,,no clear difference,,
+2026-12-10,Large desktop,Line about people asking AI,Donation rate,7,0.043,no,better,,2026-12-07 19 txt
+2026-12-10,Small desktop,Random background colour,,,,,no clear difference,,
+2026-12-10,Small desktop,Different amounts for yearly gifts,,,,,no clear difference,,
+2026-12-10,Small desktop,"""A quiet space"" wording",,,,,no clear difference,,
+2026-12-10,Large mobile,Chocolate brown background,Donation rate,12,0.0035,no,better,,2026-11-30 15 bkg
+2026-12-10,Large mobile,"""A few seconds to make our case""",Donation rate,10,0.0018,no,better,,2026-12-05 18 txt
+2026-12-10,Large mobile,"""Free and independent"" line swapped",Donation rate,-5,0.038,no,worse,,
+2026-12-10,Large mobile,Line about people asking AI,Donation rate,10,0.021,no,better,,2026-12-07 14 txt
+2026-12-10,Small mobile,Random background colour,Donation rate,12,0.0037,no,better,,2026-11-30 13 bkg
+2026-12-10,Small mobile,Different amounts for yearly gifts,,,,,no clear difference,,
+2026-12-10,Small mobile,"""A quiet space"" wording",,,,,no clear difference,,
+2026-12-23,Large desktop,Heart on the $25 button,Average gift,2.75,0.0017,no,better,,2026-12-09 19 dsn
+2026-12-23,Large desktop,Simpler mini banner button,,,,,no clear difference,,
+2026-12-23,Small desktop,Aqua added to the colours,,,,,no clear difference,,
+2026-12-23,Large mobile,Heart on the $25 button,Average gift,2.5,0.0001,yes,better,,2026-12-10 14 dsn
+2026-12-23,Large mobile,Mini banner opens with the ask,Donation rate,9,0.0073,no,better,,2026-12-14 14 fix
+2026-12-23,Large mobile,"""Our goal is still the same"" line",,,,,no clear difference,,
+2026-12-23,Small mobile,Shorter wording,,,,,no clear difference,,
+2026-12-23,Small mobile,Aqua added to the colours,,,,,no clear difference,,

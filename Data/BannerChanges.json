@@ -1,0 +1,2968 @@
+{
+"B2627_071516_en6C_m_p1_lg_dsn": {
+"jimmage": {
+"gone": [
+"{{{FR2025_translations,m-lg-lisa-sig}}}",
+"{{{FR2015_translations,legal-non-us}}} {{{FR2015_translations,legal-us}}} {{{FR2015_translations,legal-nl}}} {{{FR2015_translations,recurring-details}}} {{{FR2025_translations,image-attribution}}}",
+"{{{FR2025_translations,image-attribution}}}"
+],
+"new": [
+"Jimmy Wales, Founder of Wikipedia",
+"{{{FR2015_translations,legal-non-us}}} {{{FR2015_translations,legal-us}}} {{{FR2015_translations,legal-nl}}} {{{FR2015_translations,recurring-details}}} Image of Jimmy Wales by ZMcCune (WMF) is licensed under CC BY-SA 4.0",
+"Image of Jimmy Wales by ZMcCune (WMF) is licensed under CC BY-SA 4.0",
+"Image of Jimmy Wales",
+"ZMcCune (WMF)",
+"CC BY-SA 4.0"
+]
+}
+},
+"B2627_071516_en6C_m_p2_sm_hdr": {
+"409A": {
+"gone": [
+"Knowledge is human."
+],
+"new": [
+"This is a crucial moment."
+]
+},
+"409B": {
+"gone": [
+"Knowledge is human."
+],
+"new": [
+"This moment concerns you."
+]
+},
+"409C": {
+"gone": [
+"Knowledge is human."
+],
+"new": [
+"Only 8% of readers will see this message."
+]
+}
+},
+"B2627_071516_en6C_dsk_p2_sm_txt": {
+"206": {
+"gone": [
+"We're sorry we've made several attempts to reach you. It's %weekday%, %date%, and Wikipedia is seeing fewer readers this year so your visit means a lot. If everyone reading this gave %amount% today, we'd hit our goal quickly. Most readers don't donate; only 2% do. Wikipedia is run by a nonprofit, not by a billionaire. So if Wikipedia has given you %amount% worth of knowledge, please give. Any contribution helps, whether it's %amount% or %amount-3%."
+],
+"new": [
+"We're sorry to reach out again, but it's important you see this. It's %weekday%, %date%, and Wikipedia is seeing fewer readers this year so your visit means a lot. If everyone reading this gave %amount% today, we'd hit our goal quickly. Most readers don't donate; only 2% do. Wikipedia is run by a nonprofit, not by a billionaire. So if Wikipedia has given you %amount% worth of knowledge, please give. Any contribution helps, whether it's %amount% or %amount-3%."
+]
+}
+},
+"B2627_071516_en6C_dsk_p1_lg_frm": {
+"dialogForm": {
+"gone": [
+"{{{FR2015_translations,please-select-amount}}} ()",
+"{{{FR2015_translations,average-donation}}}",
+"$3",
+"$5",
+"$10",
+"{{{FR2025_translations,dsk-lg-pref-amt}}}",
+"$20",
+"$30"
+],
+"new": [
+"{{{FR2015_translations,please-select-amount}}} (USD). {{{FR2025_translations,m-lg-many-give-average}}}",
+"USD",
+"{{{FR2025_translations,m-lg-many-give-average}}}",
+"Donate %amount-2% once",
+"Donate %amount-1% once",
+"Donate %amount-1% monthly",
+"Custom amount",
+"{{{FR2015_translations,dsk-sm-cta}}}"
+]
+},
+"dialogForm_7amt": {
+"gone": [
+"{{{FR2015_translations,please-select-amount}}} ()",
+"{{{FR2015_translations,average-donation}}}",
+"$3",
+"$5",
+"$10",
+"{{{FR2025_translations,dsk-lg-pref-amt}}}",
+"$20",
+"$30"
+],
+"new": [
+"{{{FR2015_translations,please-select-amount}}} (USD). {{{FR2025_translations,m-lg-many-give-average}}}",
+"USD",
+"{{{FR2025_translations,m-lg-many-give-average}}}",
+"%amount-1%",
+"%amount-2%",
+"%amount-3%",
+"%amount-4%",
+"%amount-5%"
+]
+},
+"dialogForm_amt1Other": {
+"gone": [
+"{{{FR2015_translations,please-select-amount}}} ()",
+"{{{FR2015_translations,average-donation}}}",
+"$3",
+"$5",
+"$10",
+"{{{FR2025_translations,dsk-lg-pref-amt}}}",
+"$20",
+"$30"
+],
+"new": [
+"{{{FR2015_translations,please-select-amount}}} (USD). {{{FR2025_translations,m-lg-many-give-average}}}",
+"USD",
+"{{{FR2025_translations,m-lg-many-give-average}}}",
+"Give %amount-1%",
+"Give a different amount",
+"{{{FR2015_translations,dsk-sm-cta}}}",
+"25 years ago Wikipedia was a dream. A dream built piece by piece by people, not machines. Now, with 65 million articles and 260,000 global volunteers, Wikipedia is a place of free, collaborative, and accessible knowledge—run by a nonprofit, not a corporation or billionaire. Your donation isn't just supporting a website; it's investing in the world's largest collaborative project of human intelligence—written by humans, for humans. Please join the small percentage of readers who give what they can to help keep Wikipedia strong and growing. Thank you.",
+"{{{FR2015_translations,please-select-amount}}} ()."
+]
+}
+},
+"B2627_071518_en6C_dsk_p2_sm_txt": {
+"207": {
+"gone": [
+"We're sorry we've made several attempts to reach you. It's %weekday%, %date%, and Wikipedia is seeing fewer readers this year so your visit means a lot. If everyone reading this gave %amount% today, we'd hit our goal quickly. Most readers don't donate; only 2% do. Wikipedia is run by a nonprofit, not by a billionaire. So if Wikipedia has given you %amount% worth of knowledge, please give. Any contribution helps, whether it's %amount% or %amount-3%."
+],
+"new": [
+"We're sorry we've made several attempts to reach you. It's %weekday%, %date%, and Wikipedia is seeing fewer readers this year so your visit means a lot. If everyone reading this gave %amount% today, we'd hit our goal quickly. Most readers don't donate; only 2% do. A nonprofit runs Wikipedia, not a billionaire. So if Wikipedia has given you %amount% worth of knowledge, please give. Any contribution helps, whether it's %amount% or %amount-3%."
+]
+}
+},
+"B2627_071518_en6C_m_p2_sm_txt": {
+"410": {
+"gone": [
+"We're so sorry, but it's %weekday%, %date%, and we've made several attempts to reach you because fewer people are visiting Wikipedia and seeing our messages. So if you've never donated, consider giving %amount%. Wikipedia doesn't charge anything, doesn't sell anything, and doesn't do ads. So please, give %amount% today."
+],
+"new": [
+"We're so sorry, but it's %weekday%, %date%, and we've made several attempts to reach you because Wikipedia's had fewer visitors and fewer new supporters this year. So if you've never donated, consider giving %amount%. Wikipedia doesn't charge anything, doesn't sell anything, and doesn't do ads. So please, give %amount% today."
+]
+}
+},
+"B2627_071613_en6C_m_p1_lg_frm": {
+"dialogForm": {
+"gone": [
+"Fundraising payment form",
+"{{{FR2015_translations,please-select-amount}}} (USD)",
+"{{{FR2025_translations,m-lg-many-give-average}}}",
+"Online Banking",
+"{{{FR2015_translations,optin-we-sorry}}} {{{FR2015_translations,optin-thanks-changing}}}",
+"{{{FR2015_translations,legal-non-us}}} {{{FR2015_translations,legal-us}}} {{{FR2015_translations,legal-nl}}} {{{FR2015_translations,recurring-details}}} Image of Jimmy Wales by ZMcCune (WMF) is licensed under CC BY-SA 4.0"
+],
+"new": [
+"{{{FR2015_translations,please-select-amount}}} (USD). {{{FR2025_translations,m-lg-many-give-average}}}",
+"%amount-1%",
+"%amount-2%",
+"%amount-3%",
+"%amount-4%",
+"%amount-5%",
+"%amount-6%",
+"%amount-7%"
+]
+}
+},
+"B2627_071713_en6C_m_p2_sm_txt": {
+"411": {
+"gone": [
+"We're so sorry, but it's %weekday%, %date%, and we've made several attempts to reach you because Wikipedia's had fewer visitors and fewer new supporters this year. So if you've never donated, consider giving %amount%. Wikipedia doesn't charge anything, doesn't sell anything, and doesn't do ads. So please, give %amount% today."
+],
+"new": [
+"We're sorry we've made several attempts to reach you. But it's %weekday%, %date%, and Wikipedia's had fewer visitors and fewer new supporters this year. So if you've never donated, consider giving %amount%. Wikipedia doesn't charge anything, doesn't sell anything, and doesn't do ads. So please, give %amount% today."
+]
+}
+},
+"B2627_071717_en6C_m_p1_lg_dsn": {
+"preferredAmount": {
+"gone": [],
+"new": [
+"Preferred Amount"
+]
+}
+},
+"B2627_072214_en6C_dsk_p2_sm_bkg": {
+"bgColorAqua": {
+"gone": [],
+"new": []
+},
+"bgColorPeach": {
+"gone": [],
+"new": []
+},
+"bgColorRose": {
+"gone": [],
+"new": []
+}
+},
+"B2627_072214_en6C_m_p2_sm_bkg": {
+"bgColorAqua": {
+"gone": [],
+"new": []
+},
+"bgColorPeach": {
+"gone": [],
+"new": []
+},
+"bgColorRose": {
+"gone": [],
+"new": []
+}
+},
+"B2627_072714_en6C_m_p2_sm_txt": {
+"412": {
+"gone": [
+"We're sorry we've made several attempts to reach you. But it's %weekday%, %date%, and Wikipedia's had fewer visitors and fewer new supporters this year. So if you've never donated, consider giving %amount%. Wikipedia doesn't charge anything, doesn't sell anything, and doesn't do ads. So please, give %amount% today."
+],
+"new": [
+"We're sorry we've made several attempts to reach you. But it's %weekday%, %date%, and Wikipedia's had fewer visitors this year. Fewer visitors means fewer new supporters, so if you've never donated, consider giving %amount%. Wikipedia doesn't charge anything, doesn't sell anything, and doesn't do ads. So please, give %amount% today."
+]
+}
+},
+"B2627_072816_en6C_dsk_p1_lg_cvt": {
+"prePaymentMCUpdate": {
+"gone": [
+"{{{FR2015_translations,monthly-best}}}",
+"{{{FR2015_translations,no-thanks-one}}}",
+"{{{FR2015_translations,yes-each-month}}}",
+"{{{FR2015_translations,yes-but-different}}}"
+],
+"new": [
+"Monthly donations are the most effective way to ensure that Wikipedia continues to grow and serve millions around the world. You can cancel or change your gift at any time.",
+"No, keep my one-time $15 donation",
+"$15",
+"❤︎ Yes, donate $2.50 monthly",
+"$2.50",
+"Yes, donate a different monthly amount"
+]
+}
+},
+"B2627_072816_en6C_dsk_p2_sm_cvt": {
+"prePaymentMCUpdate": {
+"gone": [
+"{{{FR2015_translations,monthly-best}}}",
+"{{{FR2015_translations,no-thanks-one}}}",
+"{{{FR2015_translations,yes-each-month}}}",
+"{{{FR2015_translations,yes-but-different}}}"
+],
+"new": [
+"Monthly donations are the most effective way to ensure that Wikipedia continues to grow and serve millions around the world. You can cancel or change your gift at any time.",
+"No, keep my one-time $15 donation",
+"$15",
+"❤︎ Yes, donate $2.50 monthly",
+"$2.50",
+"Yes, donate a different monthly amount"
+]
+}
+},
+"B2627_072816_en6C_m_p1_lg_cvt": {
+"prePaymentMCUpdate": {
+"gone": [
+"{{{FR2015_translations,monthly-best}}}",
+"{{{FR2015_translations,no-thanks-one}}}",
+"{{{FR2015_translations,yes-each-month}}}",
+"{{{FR2015_translations,yes-but-different}}}"
+],
+"new": [
+"Monthly donations are the most effective way to ensure that Wikipedia continues to grow and serve millions around the world. You can cancel or change your gift at any time.",
+"No, keep my one-time $15 donation",
+"$15",
+"❤︎ Yes, donate $2.50 monthly",
+"$2.50",
+"Yes, donate a different monthly amount"
+]
+}
+},
+"B2627_072816_en6C_m_p2_sm_cvt": {
+"prePaymentMCUpdate": {
+"gone": [
+"{{{FR2015_translations,monthly-best}}}",
+"{{{FR2015_translations,no-thanks-one}}}",
+"{{{FR2015_translations,yes-each-month}}}",
+"{{{FR2015_translations,yes-but-different}}}"
+],
+"new": [
+"Monthly donations are the most effective way to ensure that Wikipedia continues to grow and serve millions around the world. You can cancel or change your gift at any time.",
+"No, keep my one-time $15 donation",
+"$15",
+"❤︎ Yes, donate $2.50 monthly",
+"$2.50",
+"Yes, donate a different monthly amount"
+]
+}
+},
+"B2627_080319_en6C_m_p1_lg_dsn": {
+"sheetalImage": {
+"gone": [
+"{{{FR2025_translations,m-lg-jimmy-sig}}}",
+"Image of Jimmy Wales by ZMcCune (WMF) is licensed under CC BY-SA 4.0",
+"Image of Jimmy Wales",
+"ZMcCune (WMF)"
+],
+"new": [
+"Sheetal Puri, Head of Fundraising",
+"Image of Sheetal Puri by the Wikimedia Foundation is licensed under CC BY-SA 4.0",
+"Image of Sheetal Puri"
+]
+}
+},
+"B2627_080413_en6C_m_p2_sm_frm": {
+"freqFirst": {
+"gone": [],
+"new": []
+}
+},
+"B2627_080413_en6C_dsk_p2_sm_frm": {
+"freqFirst": {
+"gone": [],
+"new": []
+}
+},
+"B2627_080413_en6C_dsk_p1_lg_frm": {
+"dialogForm_7amt": {
+"gone": [
+"{{{FR2015_translations,please-select-amount}}} ()",
+"{{{FR2015_translations,average-donation}}}",
+"$3",
+"$5",
+"$10",
+"{{{FR2025_translations,dsk-lg-pref-amt}}}",
+"$20",
+"$30"
+],
+"new": [
+"{{{FR2015_translations,please-select-amount}}} (USD). {{{FR2025_translations,m-lg-many-give-average}}}",
+"USD",
+"{{{FR2025_translations,m-lg-many-give-average}}}",
+"%amount-1%",
+"%amount-2%",
+"%amount-3%",
+"%amount-4%",
+"%amount-5%"
+]
+}
+},
+"B2627_080415_en6C_m_p1_lg_frm": {
+"matchaDialog": {
+"gone": [],
+"new": []
+}
+},
+"B2627_080515_en6C_m_p1_lg_dsn": {
+"ericaImage": {
+"gone": [
+"You deserve an explanation, so please don't skip this 1-minute read. It's %weekday%, %date%, and you only had a small chance of seeing our message. This year, Wikipedia has had fewer visitors and fewer new supporters, so your visit today means a lot. We hope that Wikipedia's given you at least %amount% of knowledge recently. If everyone who found Wikipedia useful gave %amount%, we'd hit our goal in a few hours.",
+"We ask you, sincerely: don't skip this. Be one of the rare readers who gives."
+],
+"new": [
+"You deserve an explanation, so please don't skip this 1-minute read. It's %weekday%, %date%, and you only had a small chance of seeing my message. This year, Wikipedia has had fewer visitors and fewer new supporters, so your visit today means a lot. I hope that Wikipedia's given you at least %amount% of knowledge recently. If everyone who found Wikipedia useful gave %amount%, we'd hit our goal in a few hours.",
+"Erica Roden, Director of Fundraising Operations",
+"{{{FR2025_translations,m-lg-cta}}}",
+"Image of Erica Roden by ZMcCune (WMF) is licensed under CC BY-SA 4.0",
+"Image of Erica Roden",
+"ZMcCune (WMF)",
+"CC BY-SA 4.0"
+]
+}
+},
+"B2627_080520_en6C_m_p1_lg_dsn": {
+"graphicImage": {
+"gone": [],
+"new": []
+}
+},
+"B2627_080613_en6C_dsk_p1_lg_dsn": {
+"designSystem": {
+"gone": [
+"{{{FR2015_translations,no-maybe-later}}}"
+],
+"new": [
+"We owe you an explanation.",
+"No, but maybe later when I have more time.",
+"maybe later"
+]
+}
+},
+"B2627_080614_en6C_m_p2_sm_dsn": {
+"dialogPeach": {
+"gone": [],
+"new": []
+}
+},
+"B2627_080614_en6C_m_p1_lg_dsn": {
+"matchaDialogv2": {
+"gone": [],
+"new": []
+}
+},
+"B2627_080713_en6C_dsk_p1_lg_frq": {
+"monthlyPitchVariant": {
+"gone": [
+"{{{FR2015_translations,monthly-pitch}}}"
+],
+"new": [
+"Our ask today"
+]
+}
+},
+"B2627_080713_en6C_dsk_p2_sm_dsn": {
+"dialogPeachLighter": {
+"gone": [],
+"new": []
+}
+},
+"B2627_080713_en6C_m_p1_lg_frq": {
+"monthlyPitchVariant": {
+"gone": [
+"{{{FR2015_translations,monthly-pitch}}}"
+],
+"new": [
+"Our ask today"
+]
+}
+},
+"B2627_080715_en6C_m_p2_sm_dsn": {
+"dialogPeachLighter": {
+"gone": [],
+"new": []
+}
+},
+"B2627_081212_en6C_dsk_p1_lg_twn": {
+"111": {
+"gone": [
+"It's been 25 years and Wikipedia is still free. It's still created by people, not machines, and we don't run ads or put up paywalls because we're not here to make a profit off your attention. In other words, it's still the internet we were promised."
+],
+"new": [
+"It's been 25 years and Wikipedia is still free. It's still created by people, not machines. We don't run ads or put up paywalls to make a profit off of your attention. Wikipedia's here to satisfy your curiosity and give you the facts you need."
+]
+}
+},
+"B2627_081120_en6C_m_p2_sm_cta": {
+"413": {
+"gone": [
+"{{{FR2015_translations,dsk-sm-cta}}}"
+],
+"new": [
+"You're choosing to stand up for free, open information. Thank you."
+]
+}
+},
+"B2627_081212_en6C_m_p1_lg_txt": {
+"313": {
+"gone": [
+"You deserve an explanation, so please don't skip this 1-minute read. It's %weekday%, %date%, and you only had a small chance of seeing our message. This year, Wikipedia has had fewer visitors and fewer new supporters, so your visit today means a lot. We hope that Wikipedia's given you at least %amount% of knowledge recently. If everyone who found Wikipedia useful gave %amount%, we'd hit our goal in a few hours."
+],
+"new": [
+"You deserve an explanation, so please don't skip this 1-minute read. It's %weekday%, %date%, and you only had a small chance of seeing our message. This year, Wikipedia has had fewer visitors and fewer new supporters, so your visit today means a lot. If you're like us, you've used Wikipedia countless times. To satisfy a curiosity and make sense of the world around you. Whether it's 3 in the morning or the afternoon, Wikipedia is useful in your life. Please give %amount%."
+]
+}
+},
+"B2627_081213_en6C_dsk_p2_sm_txt": {
+"208": {
+"gone": [
+"{{{FR2015_translations,dsk-sm-cta}}}"
+],
+"new": [
+"You're choosing to stand up for free, open information."
+]
+}
+},
+"B2627_082414_en6C_dsk_p1_lg_dsn": {
+"colorDialog": {
+"gone": [],
+"new": []
+}
+},
+"B2627_082513_en6C_dsk_p2_sm_cvt": {
+"monthlyPitchVariant": {
+"gone": [
+"{{{FR2015_translations,monthly-pitch}}}"
+],
+"new": [
+"Our ask today"
+]
+}
+},
+"B2627_082513_en6C_m_p2_sm_cvt": {
+"monthlyPitchVariant": {
+"gone": [
+"{{{FR2015_translations,monthly-pitch}}}"
+],
+"new": [
+"Our ask today"
+]
+}
+},
+"B2627_082513_en6C_m_p1_lg_txt": {
+"314": {
+"gone": [
+"After nearly 25 years, Wikipedia is still the internet we were promised—created by people, not by machines. It's not perfect, but it's not here to push a point of view. It's run by a nonprofit, not a giant technology company or a billionaire."
+],
+"new": [
+"It's been 25 years and Wikipedia is still free. It's still created by people, not machines. We don't run ads or put up paywalls to make a profit off of your attention. Wikipedia's here to satisfy your curiosity and give you the facts you need."
+]
+}
+},
+"B2627_082518_en6C_dsk_p1_lg_dsn": {
+"designSystemUpdate": {
+"gone": [
+"{{{FR2015_translations,link-problems}}} | {{{FR2015_translations,link-faq}}} | {{{FR2025_translations,wydg-title}}} | {{{FR2015_translations,link-otherways}}} | {{{FR2015_translations,iad-already-donated-cta}}}"
+],
+"new": [
+"We owe you an explanation.",
+"{{{FR2015_translations,link-problems}}} {{{FR2015_translations,link-faq}}} {{{FR2025_translations,wydg-title}}} {{{FR2015_translations,link-otherways}}} {{{FR2015_translations,iad-already-donated-cta}}}"
+]
+}
+},
+"B2627_082620_en6C_m_p1_lg_txt": {
+"315": {
+"gone": [
+"Less than 2% of our readers donate. The rare few who give do so because Wikipedia provides them with useful knowledge. If that sounds like you, please donate %amount%. Any contribution you make today helps."
+],
+"new": [
+"Less than 2% of our readers donate. The rare few who give do so because Wikipedia provides them with useful knowledge. If that sounds like you, this is your moment to give back. %amount-3% or even %amount% makes a difference."
+]
+}
+},
+"B2627_082713_en6C_dsk_p1_lg_txt": {
+"112": {
+"gone": [
+"You deserve an explanation, so please don't skip this 1-minute read. It's %weekday%, %date%, and you only had a small chance of seeing our message. This year, Wikipedia has seen fewer visitors and fewer new supporters, so your visit today means a lot. We hope that Wikipedia has given you at least %amount% of knowledge recently. If everyone who finds Wikipedia useful gave %amount%, we'd hit our goal in a few hours."
+],
+"new": [
+"You deserve an explanation, so please don't skip this 1-minute read. It's %weekday%, %date%, and you only had a small chance of seeing our message. This year, Wikipedia has seen fewer visitors and fewer new supporters, so your visit today means a lot. If you're like us, you've used Wikipedia countless times to settle an argument or to satisfy a curiosity. Whether it's 3 in the morning or afternoon, Wikipedia is useful. Please give %amount%."
+]
+}
+},
+"B2627_082719_en6C_m_p2_sm_txt": {
+"414": {
+"gone": [
+"25 years ago Wikipedia was a dream. A dream built piece by piece by people, not machines. Now, with 65 million articles and 260,000 volunteers across the world, Wikipedia is the internet we were promised—a place of free, collaborative, and accessible knowledge. Your donation isn't just supporting a website; it's investing in the world's largest collaborative project of human intelligence—written by humans, for humans. Please join the small percentage of readers who give what they can to help keep Wikipedia strong and growing. Thank you."
+],
+"new": [
+"25 years ago Wikipedia was a dream. A dream built piece by piece by people, not machines. Now, with 65 million articles and 260,000 volunteers across the world, Wikipedia is the internet we were promised—a place of free, collaborative, and accessible knowledge. There are different ways to support Wikipedia. A one-time gift helps us respond to our most urgent needs, while a smaller monthly contribution provides the steady support that keeps Wikipedia running every day. Both are meaningful ways to protect Wikipedia's future. Thank you."
+]
+}
+},
+"B2627_082813_en6C_dsk_p2_sm_txt": {
+"210": {
+"gone": [
+"25 years ago Wikipedia was a dream. A dream built piece by piece by people, not machines. Now, with 65 million articles and 260,000 global volunteers, Wikipedia is a place of free, collaborative, and accessible knowledge—run by a nonprofit, not a corporation or billionaire. Your donation isn't just supporting a website; it's investing in the world's largest collaborative project of human intelligence—written by humans, for humans. Please join the small percentage of readers who give what they can to help keep Wikipedia strong and growing. Thank you."
+],
+"new": [
+"25 years ago Wikipedia was a dream. A dream built piece by piece by people, not machines. Now, with 65 million articles and 260,000 global volunteers, Wikipedia is a place of free, collaborative, and accessible knowledge—run by a nonprofit, not a corporation or billionaire. There are different ways to support Wikipedia. A one-time gift helps us respond to our most urgent needs, while a smaller monthly contribution provides the steady support that keeps Wikipedia running every day. Both are important ways to keep Wikipedia strong and growing. Thank you."
+]
+}
+},
+"B2627_082813_en6C_m_p2_sm_txt": {
+"415": {
+"gone": [
+"25 years ago Wikipedia was a dream. A dream built piece by piece by people, not machines. Now, with 65 million articles and 260,000 volunteers across the world, Wikipedia is the internet we were promised—a place of free, collaborative, and accessible knowledge. Your donation isn't just supporting a website; it's investing in the world's largest collaborative project of human intelligence—written by humans, for humans. Please join the small percentage of readers who give what they can to help keep Wikipedia strong and growing. Thank you."
+],
+"new": [
+"25 years ago Wikipedia was a dream. A dream built piece by piece by people, not machines. Now, with 65 million articles and 260,000 volunteers across the world, Wikipedia is the internet we were promised—a place of free, collaborative, and accessible knowledge. There are different ways to support Wikipedia. A one-time gift helps us respond to our most urgent needs, while a smaller monthly contribution provides the steady support that keeps Wikipedia running every day. Both are meaningful ways to keep Wikipedia strong and growing. Thank you."
+]
+}
+},
+"B2627_083116_en6C_dsk_p1_lg_cvt": {
+"annualConvert": {
+"gone": [
+"{{{FR2015_translations,please-make-it-monthly}}}",
+"{{{FR2015_translations,monthly-best}}}"
+],
+"new": [
+"Almost done: Please, make it recurring.",
+"Recurring support is the best way to ensure that Wikipedia keeps thriving.",
+"Yes, I'll donate X each year",
+"X"
+]
+}
+},
+"B2627_083116_en6C_dsk_p2_sm_cvt": {
+"annualConvert": {
+"gone": [
+"{{{FR2015_translations,please-make-it-monthly}}}",
+"{{{FR2015_translations,monthly-best}}}"
+],
+"new": [
+"Almost done: Please, make it recurring.",
+"Recurring support is the best way to ensure that Wikipedia keeps thriving.",
+"Yes, I'll donate X each year",
+"X"
+]
+}
+},
+"B2627_083116_en6C_m_p1_lg_cvt": {
+"annualConvert": {
+"gone": [
+"{{{FR2015_translations,please-make-it-monthly}}}",
+"{{{FR2015_translations,monthly-best}}}"
+],
+"new": [
+"Almost done: Please make it recurring.",
+"Recurring support is the best way to ensure that Wikipedia keeps thriving.",
+"Yes, I'll donate X each year",
+"X"
+]
+}
+},
+"B2627_083116_en6C_m_p2_sm_cvt": {
+"annualConvert": {
+"gone": [
+"{{{FR2015_translations,please-make-it-monthly}}}",
+"{{{FR2015_translations,monthly-best}}}"
+],
+"new": [
+"Almost done: Please make it recurring.",
+"Recurring support is the best way to ensure that Wikipedia keeps thriving.",
+"Yes, I'll donate X each year",
+"X"
+]
+}
+},
+"B2627_090413_en6C_m_p1_lg_txt": {
+"316": {
+"gone": [
+"It's been 25 years and Wikipedia is still free. It's still created by people, not machines. We don't run ads or put up paywalls to make a profit off of your attention. Wikipedia's here to satisfy your curiosity and give you the facts you need.",
+"Less than 2% of our readers donate. The rare few who give do so because Wikipedia provides them with useful knowledge. If that sounds like you, please donate %amount%. Any contribution you make today helps."
+],
+"new": [
+"Wikipedia's become more than just a website. It is one of the world's essential public resources, sustained by people who choose to support it. Not because they have to, but because they believe human knowledge is worth preserving.",
+"We know there plenty of nonprofits doing vital work worthy of your support. We want to remind you that Wikipedia is one of them. If you agree, please donate %amount%. Any contribution you make today helps."
+]
+}
+},
+"B2627_090413_en6C_m_p2_sm_txt": {
+"416": {
+"gone": [
+"25 years ago Wikipedia was a dream. A dream built piece by piece by people, not machines. Now, with 65 million articles and 260,000 volunteers across the world, Wikipedia is the internet we were promised—a place of free, collaborative, and accessible knowledge. Your donation isn't just supporting a website; it's investing in the world's largest collaborative project of human intelligence—written by humans, for humans. Please join the small percentage of readers who give what they can to help keep Wikipedia strong and growing. Thank you."
+],
+"new": [
+"We know you have plenty of worthy nonprofits to choose from. Wikipedia is one of them. Few, however, operate on the scale of Wikipedia, the world's largest collection of human-created, free knowledge. We serve billions of readers each month, hosting more than 60 million articles in over 340 languages. And we do it all without selling data, running ads, or charging subscriptions because of readers like you. Thank you."
+]
+}
+},
+"B2627_090413_en6C_dsk_p1_lg_txt": {
+"113": {
+"gone": [
+"It's been 25 years and Wikipedia is still free. It's still created by people, not machines. We don't run ads or put up paywalls to make a profit off of your attention. Wikipedia's here to satisfy your curiosity and give you the facts you need."
+],
+"new": [
+"We know there are plenty of nonprofits worthy of your support. Today, we remind you that Wikipedia is one of them. Billions of readers rely on the facts they find here to understand the world around them."
+]
+}
+},
+"B2627_090413_en6C_dsk_p2_sm_txt": {
+"211": {
+"gone": [
+"25 years ago Wikipedia was a dream. A dream built piece by piece by people, not machines. Now, with 65 million articles and 260,000 global volunteers, Wikipedia is a place of free, collaborative, and accessible knowledge—run by a nonprofit, not a corporation or billionaire. Your donation isn't just supporting a website; it's investing in the world's largest collaborative project of human intelligence—written by humans, for humans. Please join the small percentage of readers who give what they can to help keep Wikipedia strong and growing. Thank you."
+],
+"new": [
+"Your donation isn't just supporting a website; it's investing in the world's largest collaborative project of human intelligence—written by humans, for humans. Please join the small percentage of readers who give what they can to help keep Wikipedia strong and growing. Thank you."
+]
+}
+},
+"B2627_090514_en6C_m_p1_lg_txt": {
+"317": {
+"gone": [
+"25 years ago Wikipedia was a dream. A dream built piece by piece by people, not machines. Now, with 65 million articles and 260,000 volunteers across the world, Wikipedia is the internet we were promised—a place of free, collaborative, and accessible knowledge. Your donation isn't just supporting a website; it's investing in the world's largest collaborative project of human intelligence—written by humans, for humans. Please join the small percentage of readers who give what they can to help keep Wikipedia strong and growing. Thank you."
+],
+"new": [
+"Your donation isn't just supporting a website; it's investing in the world's largest collaborative project of human intelligence—written by humans, for humans. Please join the small percentage of readers who give what they can to help keep Wikipedia strong and growing. Thank you."
+]
+}
+},
+"B2627_090612_en6C_m_p2_sm_txt": {
+"417": {
+"gone": [
+"25 years ago Wikipedia was a dream. A dream built piece by piece by people, not machines. Now, with 65 million articles and 260,000 volunteers across the world, Wikipedia is the internet we were promised—a place of free, collaborative, and accessible knowledge. Your donation isn't just supporting a website; it's investing in the world's largest collaborative project of human intelligence—written by humans, for humans. Please join the small percentage of readers who give what they can to help keep Wikipedia strong and growing. Thank you."
+],
+"new": [
+"Your donation isn't just supporting a website; it's investing in the world's largest collaborative project of human intelligence—written by humans, for humans. Please join the small percentage of readers who give what they can to help keep Wikipedia strong and growing. Thank you."
+]
+}
+},
+"B2627_090618_en6C_dsk_p1_lg_txt": {
+"114": {
+"gone": [
+"25 years ago Wikipedia was a dream. A dream built piece by piece by people, not machines. Now, with 65 million articles and 260,000 global volunteers, Wikipedia is a place of free, collaborative, and accessible knowledge—run by a nonprofit, not a corporation or billionaire. Your donation isn't just supporting a website; it's investing in the world's largest collaborative project of human intelligence—written by humans, for humans. Please join the small percentage of readers who give what they can to help keep Wikipedia strong and growing. Thank you."
+],
+"new": [
+"Your donation isn't just supporting a website; it's investing in the world's largest collaborative project of human intelligence—written by humans, for humans. Please join the small percentage of readers who give what they can to help keep Wikipedia strong and growing. Thank you."
+]
+}
+},
+"B2627_090816_en6C_m_p1_lg_amt": {
+"amount3Ask": {
+"gone": [
+"{{{FR2015_translations,please-select-amount}}} (USD). {{{FR2025_translations,m-lg-many-give-average}}}",
+"Sorry to interrupt, but only a fraction of readers will see this. This %weekday%, we ask you to join the 2% of readers who give. If everyone reading this right now gave just %amount%, we'd reach our goal quickly. %amount% is all we ask.",
+"This %weekday%, we ask you to join the 2% of readers who give. If everyone reading this right now gave just %amount%, we'd reach our goal quickly. %amount% is all we ask."
+],
+"new": [
+"{{{FR2015_translations,please-select-amount}}} (USD). The average donation %in-country% is around %average%. If you've never given, all that matters is that you're choosing to stand up for free, open information. For that, you have our gratitude.",
+"Sorry to interrupt, but only a fraction of readers will see this. This %weekday%, we ask you to join the 2% of readers who give. If everyone reading this right now gave just %amount%, we'd reach our goal quickly.",
+"This %weekday%, we ask you to join the 2% of readers who give. If everyone reading this right now gave just %amount%, we'd reach our goal quickly."
+]
+}
+},
+"B2627_090817_en6C_dsk_p1_lg_amt": {
+"amount3Ask": {
+"gone": [
+"Less than 2% of our readers donate, so if you've never given and Wikipedia has provided you with at least %amount% worth of knowledge, donate today. If you are undecided, remember any contribution helps.",
+"{{{FR2015_translations,please-select-amount}}} (USD). {{{FR2025_translations,m-lg-many-give-average}}}",
+"{{{FR2025_translations,m-lg-many-give-average}}}"
+],
+"new": [
+"Less than 2% of our readers donate, so if you've never given and Wikipedia has provided you with %amount% worth of knowledge, donate today. If you are undecided, remember any contribution helps.",
+"{{{FR2015_translations,please-select-amount}}} (USD). The average donation %in-country% is around %average%. If you've never given, all that matters is that you're choosing to stand up for free, open information. For that, you have our gratitude.",
+"The average donation %in-country% is around %average%. If you've never given, all that matters is that you're choosing to stand up for free, open information. For that, you have our gratitude."
+]
+}
+},
+"B2627_090913_en6C_dsk_p1_lg_bkg": {
+"limePale": {
+"gone": [],
+"new": []
+}
+},
+"B2627_090914_en6C_m_p1_lg_txt": {
+"318": {
+"gone": [
+"It's been 25 years and Wikipedia is still free. It's still created by people, not machines. We don't run ads or put up paywalls to make a profit off of your attention. Wikipedia's here to satisfy your curiosity and give you the facts you need.",
+"Less than 2% of our readers donate. The rare few who give do so because Wikipedia provides them with useful knowledge. If that sounds like you, please donate %amount%. Any contribution you make today helps."
+],
+"new": [
+"Wikipedia's become more than just a website, it is one of the world's essential public resources. Like community centers, food banks, or public libraries, free knowledge exists because enough people choose to support it.",
+"We know there are dozens of worthy nonprofits doing vital work for you to support. We want to remind you that Wikipedia is one of them. If you agree, please donate %amount%. Any contribution you make today helps."
+]
+}
+},
+"B2627_090915_en6C_m_p2_sm_txt": {
+"418": {
+"gone": [
+"Your donation isn't just supporting a website; it's investing in the world's largest collaborative project of human intelligence—written by humans, for humans. Please join the small percentage of readers who give what they can to help keep Wikipedia strong and growing. Thank you."
+],
+"new": [
+"Like community centers, food banks, or public libraries, free knowledge exists because enough of us support it. Wikipedia is one of the world's essential public resources, sustained by people who give what they can to help. Not because they have to, but because they believe free knowledge is worth preserving. Thank you."
+]
+}
+},
+"B2627_090916_en6C_dsk_p2_sm_txt": {
+"212": {
+"gone": [
+"We're sorry we've made several attempts to reach you. It's %weekday%, %date%, and Wikipedia is seeing fewer readers this year so your visit means a lot. If everyone reading this gave %amount% today, we'd hit our goal quickly. Most readers don't donate; only 2% do. Wikipedia is run by a nonprofit, not by a billionaire. So if Wikipedia has given you %amount% worth of knowledge, please give. Any contribution helps, whether it's %amount% or %amount-3%."
+],
+"new": [
+"We're sorry we've made several attempts to reach you. It's %weekday%, %date%, and Wikipedia is seeing fewer readers this year so your visit means a lot. We know there are plenty of nonprofits worthy of your support. Wikipedia is one of them, run by a nonprofit, not a billionaire. So if Wikipedia has given you %amount% worth of knowledge, please give. Any contribution helps, whether it's %amount% or %amount-3%."
+]
+}
+},
+"B2627_091013_en6C_m_p1_lg_txt": {
+"319": {
+"gone": [
+"It's been 25 years and Wikipedia is still free. It's still created by people, not machines. We don't run ads or put up paywalls to make a profit off of your attention. Wikipedia's here to satisfy your curiosity and give you the facts you need.",
+"Less than 2% of our readers donate. The rare few who give do so because Wikipedia provides them with useful knowledge. If that sounds like you, please donate %amount%. Any contribution you make today helps."
+],
+"new": [
+"We know you have dozens of worthy nonprofits to choose from. Most do vital work. Wikipedia is one of them. Like public libraries and food banks, free knowledge exists because enough of us choose to support it.",
+"Less than 2% of our readers donate. The rare few who give do so because they know Wikipedia is a cause worth supporting. If that sounds like you, please donate %amount%. Any contribution you make today helps."
+]
+}
+},
+"B2627_091413_en6C_dsk_p2_sm_txt": {
+"213": {
+"gone": [
+"%date%: Wikipedia still can't be sold",
+"We're sorry we've made several attempts to reach you. It's %weekday%, %date%, and Wikipedia is seeing fewer readers this year so your visit means a lot. If everyone reading this gave %amount% today, we'd hit our goal quickly. Most readers don't donate; only 2% do. Wikipedia is run by a nonprofit, not by a billionaire. So if Wikipedia has given you %amount% worth of knowledge, please give. Any contribution helps, whether it's %amount% or %amount-3%."
+],
+"new": [
+"%date%: Support Wikipedia",
+"The internet is changing. AI and the decline of web search have meant Wikipedia has seen fewer visitors and fewer new supporters, so your visit today means a lot. It's been 25 years and Wikipedia is still free with no paywalls, ads, and is human-written. If that's valuable to you, consider donating %amount% to help us run the infrastructure and secure free knowledge for future generations."
+]
+}
+},
+"B2627_091413_en6C_m_p2_sm_txt": {
+"419": {
+"gone": [
+"We're sorry we've made several attempts to reach you. But it's %weekday%, %date%, and Wikipedia's had fewer visitors and fewer new supporters this year. So if you've never donated, consider giving %amount%. Wikipedia doesn't charge anything, doesn't sell anything, and doesn't do ads. So please, give %amount% today."
+],
+"new": [
+"The internet is changing. AI and web search declines have led to fewer Wikipedia visitors and new supporters, so your visit today means a lot. After 25 years, Wikipedia is still free with no ads and is human-written. If that's valuable to you, consider donating %amount% to help us run the infrastructure and secure free knowledge for the future."
+]
+}
+},
+"B2627_091414_en6C_m_p1_lg_txt": {
+"320": {
+"gone": [
+"You deserve an explanation, so please don't skip this 1-minute read. It's %weekday%, %date%, and you only had a small chance of seeing our message. This year, Wikipedia has had fewer visitors and fewer new supporters, so your visit today means a lot. If you're like us, you've used Wikipedia countless times. To satisfy a curiosity or to make sense of the world around you. Whether it's 3 in the morning or the afternoon, Wikipedia is useful in your life. Please give %amount%.",
+"It's been 25 years and Wikipedia is still free. It's still created by people, not machines. We don't run ads or put up paywalls to make a profit off of your attention. Wikipedia's here to satisfy your curiosity and give you the facts you need.",
+"Less than 2% of our readers donate. The rare few who give do so because Wikipedia provides them with useful knowledge. If that sounds like you, please donate %amount%. Any contribution you make today helps."
+],
+"new": [
+"You deserve an explanation, so please don't skip this 1-minute read. The internet is changing. AI and fewer web searches have caused a drop in Wikipedia visitors and new supporters this year. As things change, your visit today means a lot.",
+"It's been 25 years, and Wikipedia is still free, has no paywalls or ads, and is written by humans. Wikipedia's here to satisfy your curiosity and give you the facts you need.",
+"If you find this valuable, please donate %amount%. Your support helps us maintain our infrastructure and provide free knowledge for future generations. Any contribution you make today helps."
+]
+}
+},
+"B2627_091414_en6C_dsk_p1_lg_hdr": {
+"115": {
+"gone": [
+"%date%: An important update for readers %in-country%."
+],
+"new": [
+"An important %weekday% update for readers %in-country%."
+]
+}
+},
+"B2627_091512_en6C_m_p1_lg_txt": {
+"321": {
+"gone": [
+"Less than 2% of our readers donate. The rare few who give do so because Wikipedia provides them with useful knowledge. If that sounds like you, please donate %amount%. Any contribution you make today helps."
+],
+"new": [
+"If you find Wikipedia valuable, please donate %amount%. Your support helps us maintain our infrastructure and provide free knowledge for future generations. Any contribution you make today helps."
+]
+}
+},
+"B2627_091513_en6C_m_p2_sm_txt": {
+"420": {
+"gone": [
+"We're sorry we've made several attempts to reach you. But it's %weekday%, %date%, and Wikipedia's had fewer visitors and fewer new supporters this year. So if you've never donated, consider giving %amount%. Wikipedia doesn't charge anything, doesn't sell anything, and doesn't do ads. So please, give %amount% today."
+],
+"new": [
+"We're sorry we've made several attempts to reach you. But it's %weekday%, %date%, and Wikipedia's had fewer visitors and fewer new supporters this year. Most readers donate because Wikipedia is the internet we were promised: useful, totally free, and full of reliable, human-created knowledge. If you agree, please give %amount%."
+]
+}
+},
+"B2627_091514_en6C_dsk_p2_sm_fix": {
+"214": {
+"gone": [
+"Sorry to interrupt, but only a fraction of readers will see this. This %weekday%, we ask you to join the 2% of readers who give. If everyone reading this right now gave just %amount%, we'd reach our goal quickly. %amount% is all we ask."
+],
+"new": [
+"Sorry to interrupt, but only a fraction of readers will see this. We know there are plenty of nonprofits worthy of your support. Wikipedia is one of them. Please donate %amount% this %weekday%."
+]
+}
+},
+"B2627_091613_en6C_m_p1_lg_txt": {
+"322": {
+"gone": [
+"You deserve an explanation, so please don't skip this 1-minute read. It's %weekday%, %date%, and you only had a small chance of seeing our message. This year, Wikipedia has had fewer visitors and fewer new supporters, so your visit today means a lot. If you're like us, you've used Wikipedia countless times. To satisfy a curiosity or to make sense of the world around you. Whether it's 3 in the morning or the afternoon, Wikipedia is useful in your life. Please give %amount%.",
+"It's been 25 years and Wikipedia is still free. It's still created by people, not machines. We don't run ads or put up paywalls to make a profit off of your attention. Wikipedia's here to satisfy your curiosity and give you the facts you need.",
+"Less than 2% of our readers donate. The rare few who give do so because Wikipedia provides them with useful knowledge. If that sounds like you, please donate %amount%. Any contribution you make today helps."
+],
+"new": [
+"Thank you for visiting Wikipedia today. It's %weekday%, %date%, and you only had a small chance of seeing this message. Your visit means a lot.",
+"Our goal is not to add to the noise online or chase your attention. People come to Wikipedia when they need it, and a small percentage choose to donate.",
+"But today, the sheer volume of content and platforms has made it harder than ever to know what to trust. Wikipedia has seen fewer visitors and fewer new supporters. That's why we're asking you to give %amount% today—and why we want you to know exactly what your donation makes possible.",
+"It's rather simple: Our nonprofit keeps Wikipedia free and independent throughout the world and supports the volunteers who ensure the articles you read are always researched and fact-checked.",
+"Like public libraries and community centers, we exist to serve everyone. But less than 2% of readers donate. If Wikipedia is worth %amount% to you, please give today."
+]
+}
+},
+"B2627_091615_en6C_dsk_p1_lg_txt": {
+"116": {
+"gone": [
+"Less than 2% of our readers donate, so if you've never given and Wikipedia has provided you with at least %amount% worth of knowledge, donate today. If you are undecided, remember any contribution helps."
+],
+"new": [
+"Most readers donate because Wikipedia is the internet we were promised: useful, totally free, and full of reliable, human-created knowledge. If you agree, please give %amount%."
+]
+}
+},
+"B2627_091618_en6C_m_p2_sm_fix": {
+"421": {
+"gone": [
+"It's HH:MM, sorry to interrupt.",
+"HH:MM",
+"If you've been waiting for \"later\", please donate %amount% now."
+],
+"new": [
+"Many nonprofits are worthy of support.",
+"Wikipedia's one of them. Please donate %amount% this %weekday%."
+]
+}
+},
+"B2627_091619_en6C_dsk_p1_lg_txt": {
+"117": {
+"gone": [
+"%date%: An important update for readers %in-country%.",
+"You deserve an explanation, so please don't skip this 1-minute read. It's %weekday%, %date%, and you only had a small chance of seeing our message. This year, Wikipedia has seen fewer visitors and fewer new supporters, so your visit today means a lot. If you're like us, you've used Wikipedia countless times to settle an argument or to satisfy a curiosity. Whether it's 3 in the morning or afternoon, Wikipedia is useful. Please give %amount%.",
+"It's been 25 years and Wikipedia is still free. It's still created by people, not machines. We don't run ads or put up paywalls to make a profit off of your attention. Wikipedia's here to satisfy your curiosity and give you the facts you need.",
+"Less than 2% of our readers donate, so if you've never given and Wikipedia has provided you with at least %amount% worth of knowledge, donate today. If you are undecided, remember any contribution helps.",
+"Sorry to interrupt, but we can't show this to everyone. In fact, only a small fraction will see it. Please, donate %amount%."
+],
+"new": [
+"%date%: Readers %in-country% deserve an explanation.",
+"Please don't skip this 1-minute read. It's %weekday%, %date% and we're running a fundraiser to support Wikipedia. If you've lost count of how many times you've visited Wikipedia this year, we hope that means it's given you at least %amount% of knowledge. Please join the 2% of readers who give what they can to keep this valuable resource ad-free and available for all.",
+"25 years ago Wikipedia was a dream. A wildly ambitious, probably impossible dream. A dream that came together piece by piece. Now, 65 million articles. 260,000 volunteers across the entire world. Here's to 25 years of knowledge, humanity, and collaboration at its best.",
+"Most readers donate because Wikipedia is useful to them, others because they realize knowledge needs humans. If you feel the same, please donate %amount% now—or consider a monthly gift to help all year. Thank you.",
+"Sorry to interrupt, but your gift helps Wikipedia stay free from paywalls and ads. Please, donate %amount%."
+]
+}
+},
+"B2627_091620_en6C_m_p2_sm_txt": {
+"422": {
+"gone": [
+"We're sorry we've made several attempts to reach you. But it's %weekday%, %date%, and Wikipedia's had fewer visitors and fewer new supporters this year. Most readers donate because Wikipedia is the internet we were promised: useful, totally free, and full of reliable, human-created knowledge. If you agree, please give %amount%."
+],
+"new": [
+"We're sorry we've made several attempts to reach you. But it's %weekday%, %date%, and Wikipedia's had fewer visitors and fewer new supporters this year. Most readers donate because Wikipedia is useful, totally free, and full of reliable, human-created knowledge. If you agree, please give %amount%."
+]
+}
+},
+"B2627_091712_en6C_dsk_p1_lg_txt": {
+"118A": {
+"gone": [
+"You deserve an explanation, so please don't skip this 1-minute read. It's %weekday%, %date%, and you only had a small chance of seeing our message. This year, Wikipedia has seen fewer visitors and fewer new supporters, so your visit today means a lot. If you're like us, you've used Wikipedia countless times to settle an argument or to satisfy a curiosity. Whether it's 3 in the morning or afternoon, Wikipedia is useful. Please give %amount%."
+],
+"new": [
+"Please don't skip this 1-minute read. It's %weekday%, %date% and we're running a fundraiser to support Wikipedia. If you've lost count of how many times you've visited Wikipedia this year, we hope that means it's given you at least %amount% of knowledge. Please join the 2% of readers who give what they can to keep this valuable resource ad-free and available for all."
+]
+},
+"118B": {
+"gone": [
+"It's been 25 years and Wikipedia is still free. It's still created by people, not machines. We don't run ads or put up paywalls to make a profit off of your attention. Wikipedia's here to satisfy your curiosity and give you the facts you need."
+],
+"new": [
+"25 years ago Wikipedia was a dream. A wildly ambitious, probably impossible dream. A dream that came together piece by piece. Now, 65 million articles. 260,000 volunteers across the entire world. Here's to 25 years of knowledge, humanity, and collaboration at its best."
+]
+},
+"118C": {
+"gone": [
+"Less than 2% of our readers donate, so if you've never given and Wikipedia has provided you with at least %amount% worth of knowledge, donate today. If you are undecided, remember any contribution helps."
+],
+"new": [
+"Most readers donate because Wikipedia is useful to them, others because they realize knowledge needs humans. If you feel the same, please donate %amount% now—or consider a monthly gift to help all year. Thank you."
+]
+}
+},
+"B2627_091713_en6C_m_p1_lg_txt": {
+"322": {
+"gone": [
+"You deserve an explanation, so please don't skip this 1-minute read. It's %weekday%, %date%, and you only had a small chance of seeing our message. This year, Wikipedia has had fewer visitors and fewer new supporters, so your visit today means a lot. If you're like us, you've used Wikipedia countless times. To satisfy a curiosity or to make sense of the world around you. Whether it's 3 in the morning or the afternoon, Wikipedia is useful in your life. Please give %amount%.",
+"It's been 25 years and Wikipedia is still free. It's still created by people, not machines. We don't run ads or put up paywalls to make a profit off of your attention. Wikipedia's here to satisfy your curiosity and give you the facts you need.",
+"Less than 2% of our readers donate. The rare few who give do so because Wikipedia provides them with useful knowledge. If that sounds like you, please donate %amount%. Any contribution you make today helps."
+],
+"new": [
+"You deserve an explanation, so please don't skip this 1-minute read. It's %weekday%, %date%, and you only had a small chance of seeing our message. This year, Wikipedia has had fewer visitors and fewer new supporters, so your visit today means a lot.",
+"If you're like us, you've used Wikipedia countless times. To satisfy a curiosity or to make sense of the world around you. Wikipedia represents what the internet should be. No ads, no paywalls, and written by humans.",
+"The internet is changing. The volume of content and number of platforms have made it harder than ever to know what to trust. If you value Wikipedia, please donate %amount%. Your support helps provide free knowledge to future generations. Any contribution you make today helps."
+]
+}
+},
+"B2627_091718_en6C_dsk_p2_sm_fix": {
+"215": {
+"gone": [
+"Sorry to interrupt, but only a fraction of readers will see this. We know there are plenty of nonprofits worthy of your support. Wikipedia is one of them. Please donate %amount% this %weekday%."
+],
+"new": [
+"We know there are plenty of nonprofits worthy of your support. Wikipedia is one of them. Your donation helps it stay free and independent. Please donate %amount% this %weekday%."
+]
+}
+},
+"B2627_091718_en6C_dsk_p1_lg_txt": {
+"119": {
+"gone": [
+"You deserve an explanation, so please don't skip this 1-minute read. It's %weekday%, %date%, and you only had a small chance of seeing our message. This year, Wikipedia has seen fewer visitors and fewer new supporters, so your visit today means a lot. If you're like us, you've used Wikipedia countless times to settle an argument or to satisfy a curiosity. Whether it's 3 in the morning or afternoon, Wikipedia is useful. Please give %amount%.",
+"It's been 25 years and Wikipedia is still free. It's still created by people, not machines. We don't run ads or put up paywalls to make a profit off of your attention. Wikipedia's here to satisfy your curiosity and give you the facts you need.",
+"Less than 2% of our readers donate, so if you've never given and Wikipedia has provided you with at least %amount% worth of knowledge, donate today. If you are undecided, remember any contribution helps."
+],
+"new": [
+"Thank you for visiting Wikipedia this %weekday%, %date%. This year, Wikipedia has seen fewer visitors and fewer new supporters, so your visit today means a lot. You only had a small chance of seeing our message. We don't take your attention for granted, but today we're asking you to give %amount% if you can.",
+"Wikipedia is free to use, but not free to provide. An unprecedented rise in hardware costs is making the essential equipment needed to keep Wikipedia available to everyone much more expensive. Your donation helps our nonprofit meet those costs while keeping Wikipedia free and independent.",
+"Like public libraries and food banks, we exist to serve everyone, not profit from your attention. That's why we don't run ads or put knowledge behind a paywall. Less than 2% of readers donate. If Wikipedia has given you at least %amount% worth of knowledge, please give today."
+]
+}
+},
+"B2627_091718_en6C_m_p2_sm_fix": {
+"423": {
+"gone": [
+"It's HH:MM, sorry to interrupt.",
+"HH:MM",
+"If you've been waiting for \"later\", please donate %amount% now."
+],
+"new": [
+"Please donate %amount% today.",
+"There are plenty of nonprofits worthy of your support. Wikipedia's one of them."
+]
+}
+},
+"B2627_091718_en6C_m_p1_lg_txt": {
+"324": {
+"gone": [
+"You deserve an explanation, so please don't skip this 1-minute read. It's %weekday%, %date%, and you only had a small chance of seeing our message. This year, Wikipedia has had fewer visitors and fewer new supporters, so your visit today means a lot. If you're like us, you've used Wikipedia countless times. To satisfy a curiosity or to make sense of the world around you. Whether it's 3 in the morning or the afternoon, Wikipedia is useful in your life. Please give %amount%.",
+"It's been 25 years and Wikipedia is still free. It's still created by people, not machines. We don't run ads or put up paywalls to make a profit off of your attention. Wikipedia's here to satisfy your curiosity and give you the facts you need.",
+"Less than 2% of our readers donate. The rare few who give do so because Wikipedia provides them with useful knowledge. If that sounds like you, please donate %amount%. Any contribution you make today helps."
+],
+"new": [
+"Thank you for visiting Wikipedia this %weekday%, %date%. This year, Wikipedia has seen fewer visitors and fewer new supporters, so your visit today means a lot. You only had a small chance of seeing our message. We don't take your attention for granted, but today we're asking you to give %amount% if you can.",
+"Wikipedia is free to use, but not free to provide. An unprecedented rise in hardware costs is making the essential equipment needed to keep Wikipedia available to everyone much more expensive. Your donation helps our nonprofit meet those costs while keeping Wikipedia free and independent.",
+"Like public libraries and food banks, we exist to serve everyone, not profit from your attention. That's why we don't run ads or put knowledge behind a paywall. Less than 2% of readers donate. If Wikipedia has given you at least %amount% worth of knowledge, please give today."
+]
+}
+},
+"B2627_091813_en6C_m_p1_lg_txt": {
+"325": {
+"gone": [
+"Wikipedia is free to use, but not free to provide. An unprecedented rise in hardware costs is making the essential equipment needed to keep Wikipedia available to everyone much more expensive. Your donation helps our nonprofit meet those costs while keeping Wikipedia free and independent.",
+"Like public libraries and food banks, we exist to serve everyone, not profit from your attention. That's why we don't run ads or put knowledge behind a paywall. Less than 2% of readers donate. If Wikipedia has given you at least %amount% worth of knowledge, please give today."
+],
+"new": [
+"Wikipedia is free to use, but not free to provide. Rising hardware costs make the equipment that keeps Wikipedia running much more expensive. Your donation helps our nonprofit cover those costs while keeping Wikipedia free and independent.",
+"Wikipedia is for everyone, like public libraries and food banks. We don't profit from your attention, and that's why we don't run ads or put articles behind paywalls. Less than 2% of readers donate. If Wikipedia has given you at least %amount% worth of knowledge, please give today."
+]
+}
+},
+"B2627_091816_en6C_m_p2_sm_txt": {
+"424": {
+"gone": [
+"We're sorry we've made several attempts to reach you. But it's %weekday%, %date%, and Wikipedia's had fewer visitors and fewer new supporters this year. Most readers donate because Wikipedia is the internet we were promised: useful, totally free, and full of reliable, human-created knowledge. If you agree, please give %amount%."
+],
+"new": [
+"Thank you for trusting Wikipedia this %weekday%. This year, Wikipedia has seen fewer visitors and fewer new supporters. But your visit today shows people still value it and the facts they find here. Many readers donate because Wikipedia is useful, free, and filled with reliable knowledge created by people. If you agree, please give %amount%."
+]
+}
+},
+"B2627_091816_en6C_dsk_p2_sm_txt": {
+"216": {
+"gone": [
+"Sorry to interrupt, but only a fraction of readers will see this. We know there are plenty of nonprofits worthy of your support. Wikipedia is one of them. Please donate %amount% this %weekday%."
+],
+"new": [
+"Please donate %amount% this %weekday%. We know there are plenty of nonprofits worthy of your support. We wanted to remind you that Wikipedia is one of them."
+]
+}
+},
+"B2627_091817_en6C_m_p1_lg_txt": {
+"326": {
+"gone": [
+"Wikipedia is free to use, but not free to provide. An unprecedented rise in hardware costs is making the essential equipment needed to keep Wikipedia available to everyone much more expensive. Your donation helps our nonprofit meet those costs while keeping Wikipedia free and independent."
+],
+"new": [
+"Wikipedia is free to use, but not free to provide. An unprecedented rise in hardware costs is making the essential equipment needed to keep Wikipedia available to everyone much more expensive. Your donation helps our nonprofit meet those costs while keeping Wikipedia free and independent. Thank you."
+]
+}
+},
+"B2627_092113_en6C_m_p1_lg_txt": {
+"327": {
+"gone": [
+"Like public libraries and food banks, we exist to serve everyone, not profit from your attention. That's why we don't run ads or put knowledge behind a paywall. Less than 2% of readers donate. If Wikipedia has given you at least %amount% worth of knowledge, please give today.",
+"Wikipedia is free to use, but not free to provide. An unprecedented rise in hardware costs is making the essential equipment needed to keep Wikipedia available to everyone much more expensive. Your donation helps our nonprofit meet those costs while keeping Wikipedia free and independent. Thank you."
+],
+"new": [
+"Like public libraries and food banks, we exist to serve everyone, not profit from your attention. That's why we don't run ads or put knowledge behind a paywall. Wikipedia's here to satisfy your curiosity and give you the facts you need.",
+"Wikipedia is free to use, but not free to provide. An unprecedented rise in hardware costs is making the essential equipment needed to keep Wikipedia available to everyone much more expensive. Your donation helps our nonprofit meet those costs while keeping Wikipedia free and independent. Please donate %amount% today. Thank you."
+]
+}
+},
+"B2627_092113_en6C_dsk_p1_lg_txt": {
+"120": {
+"gone": [
+"Wikipedia is free to use, but not free to provide. An unprecedented rise in hardware costs is making the essential equipment needed to keep Wikipedia available to everyone much more expensive. Your donation helps our nonprofit meet those costs while keeping Wikipedia free and independent."
+],
+"new": [
+"Wikipedia is free to use, but not free to provide. An unprecedented rise in hardware costs is making the essential equipment needed to keep Wikipedia available to everyone much more expensive. Your donation helps our nonprofit meet those costs while keeping Wikipedia free and independent. Thank you."
+]
+}
+},
+"B2627_092113_en6C_m_p2_sm_txt": {
+"425": {
+"gone": [
+"We're sorry we've made several attempts to reach you. But it's %weekday%, %date%, and Wikipedia's had fewer visitors and fewer new supporters this year. Most readers donate because Wikipedia is the internet we were promised: useful, totally free, and full of reliable, human-created knowledge. If you agree, please give %amount%."
+],
+"new": [
+"We're glad you're on Wikipedia this %weekday%, %date%. Your visit means more than ever because Wikipedia's had fewer visitors and fewer new supporters this year. Most readers donate because Wikipedia is the internet we were promised: useful, totally free, and full of reliable, human-created knowledge. If you agree, please give %amount%."
+]
+}
+},
+"B2627_092113_en6C_dsk_p2_sm_txt": {
+"217": {
+"gone": [
+"We're sorry we've made several attempts to reach you. It's %weekday%, %date%, and Wikipedia is seeing fewer readers this year so your visit means a lot. If everyone reading this gave %amount% today, we'd hit our goal quickly. Most readers don't donate; only 2% do. Wikipedia is run by a nonprofit, not by a billionaire. So if Wikipedia has given you %amount% worth of knowledge, please give. Any contribution helps, whether it's %amount% or %amount-3%."
+],
+"new": [
+"Thank you for taking a minute to pause your search. It's %weekday%, %date%, and Wikipedia is seeing fewer readers this year so your visit means a lot. If everyone reading this gave %amount% today, we'd hit our goal quickly. Most readers don't donate; only 2% do. Wikipedia is run by a nonprofit, not by a billionaire. So if Wikipedia has given you %amount% worth of knowledge, please give. Any contribution helps, whether it's %amount% or %amount-3%."
+]
+}
+},
+"B2627_092114_en6C_dsk_p2_sm_txt": {
+"218": {
+"gone": [
+"We're sorry we've made several attempts to reach you. It's %weekday%, %date%, and Wikipedia is seeing fewer readers this year so your visit means a lot. If everyone reading this gave %amount% today, we'd hit our goal quickly. Most readers don't donate; only 2% do. Wikipedia is run by a nonprofit, not by a billionaire. So if Wikipedia has given you %amount% worth of knowledge, please give. Any contribution helps, whether it's %amount% or %amount-3%."
+],
+"new": [
+"Thank you for visiting Wikipedia this %weekday%, %date%. This year, Wikipedia is seeing fewer readers this year so your visit means a lot. If everyone reading this gave %amount% today, we'd hit our goal quickly. Most readers don't donate; only 2% do. Wikipedia is run by a nonprofit, not by a billionaire. So if Wikipedia has given you %amount% worth of knowledge, please give. Any contribution helps, whether it's %amount% or %amount-3%."
+]
+}
+},
+"B2627_092115_en6C_m_p2_sm_txt": {
+"426": {
+"gone": [
+"We're sorry we've made several attempts to reach you. But it's %weekday%, %date%, and Wikipedia's had fewer visitors and fewer new supporters this year. Most readers donate because Wikipedia is the internet we were promised: useful, totally free, and full of reliable, human-created knowledge. If you agree, please give %amount%."
+],
+"new": [
+"We know time is valuable, so we'll be quick. It's %weekday%, %date%, and Wikipedia's had fewer visitors and fewer new supporters this year. Most readers donate because Wikipedia is the internet we were promised: useful, totally free, and full of reliable, human-created knowledge. If you agree, please give %amount%."
+]
+}
+},
+"B2627_092117_en6C_m_p2_sm_txt": {
+"427A": {
+"gone": [
+"We're sorry we've made several attempts to reach you. But it's %weekday%, %date%, and Wikipedia's had fewer visitors and fewer new supporters this year. Most readers donate because Wikipedia is the internet we were promised: useful, totally free, and full of reliable, human-created knowledge. If you agree, please give %amount%."
+],
+"new": [
+"You're on Wikipedia to find facts, so we'll be quick. It's %weekday%, %date%, and Wikipedia's had fewer visitors and fewer new supporters this year. Most readers donate because Wikipedia is the internet we were promised: useful, totally free, and full of reliable, human-created knowledge. If you agree, please give %amount%."
+]
+},
+"427B": {
+"gone": [
+"We're sorry we've made several attempts to reach you. But it's %weekday%, %date%, and Wikipedia's had fewer visitors and fewer new supporters this year. Most readers donate because Wikipedia is the internet we were promised: useful, totally free, and full of reliable, human-created knowledge. If you agree, please give %amount%."
+],
+"new": [
+"Your time is valuable, so we'll be quick. It's %weekday%, %date%, and Wikipedia's had fewer visitors and fewer new supporters this year. Most readers donate because Wikipedia is the internet we were promised: useful, totally free, and full of reliable, human-created knowledge. If you agree, please give %amount%."
+]
+},
+"427C": {
+"gone": [
+"We're sorry we've made several attempts to reach you. But it's %weekday%, %date%, and Wikipedia's had fewer visitors and fewer new supporters this year. Most readers donate because Wikipedia is the internet we were promised: useful, totally free, and full of reliable, human-created knowledge. If you agree, please give %amount%."
+],
+"new": [
+"We'll get straight to the point. It's %weekday%, %date%, and Wikipedia's had fewer visitors and fewer new supporters this year. Most readers donate because Wikipedia is the internet we were promised: useful, totally free, and full of reliable, human-created knowledge. If you agree, please give %amount%."
+]
+}
+},
+"B2627_092118_en6C_dsk_p2_sm_txt": {
+"219": {
+"gone": [
+"We're sorry we've made several attempts to reach you. It's %weekday%, %date%, and Wikipedia is seeing fewer readers this year so your visit means a lot. If everyone reading this gave %amount% today, we'd hit our goal quickly. Most readers don't donate; only 2% do. Wikipedia is run by a nonprofit, not by a billionaire. So if Wikipedia has given you %amount% worth of knowledge, please give. Any contribution helps, whether it's %amount% or %amount-3%."
+],
+"new": [
+"We're sorry we've made several attempts to reach you. It's %weekday%, %date%, and Wikipedia is seeing fewer readers this year so your visit means a lot. Most readers decide to donate because Wikipedia is useful, free, and full of reliable, human-created knowledge. This website is run by a nonprofit, not by a billionaire. So if you find it valuable, please consider donating. Any contribution helps, whether it's %amount% or %amount-3%."
+]
+}
+},
+"B2627_092119_en6C_m_p2_sm_txt": {
+"428": {
+"gone": [
+"We're sorry we've made several attempts to reach you. But it's %weekday%, %date%, and Wikipedia's had fewer visitors and fewer new supporters this year. Most readers donate because Wikipedia is the internet we were promised: useful, totally free, and full of reliable, human-created knowledge. If you agree, please give %amount%."
+],
+"new": [
+"Thank you for your attention this %weekday%, we don't take it for granted. It's %date%, and Wikipedia's had fewer visitors and fewer new supporters this year. Your visit means a lot. Most readers decide to donate because Wikipedia is useful, totally free, and full of reliable, human-created knowledge. If you agree, please give %amount%."
+]
+}
+},
+"B2627_092212_en6C_m_p2_sm_txt": {
+"429": {
+"gone": [
+"We're sorry we've made several attempts to reach you. But it's %weekday%, %date%, and Wikipedia's had fewer visitors and fewer new supporters this year. Most readers donate because Wikipedia is the internet we were promised: useful, totally free, and full of reliable, human-created knowledge. If you agree, please give %amount%."
+],
+"new": [
+"Things feel different this year, so it's important we reach you. It's %weekday%, %date%, and Wikipedia's had fewer visitors and fewer new supporters this year. Most readers donate because Wikipedia is the internet we were promised: useful, totally free, and full of reliable, human-created knowledge. If you agree, please give %amount%."
+]
+}
+},
+"B2627_092212_en6C_m_p1_lg_hdr": {
+"328A": {
+"gone": [],
+"new": []
+},
+"328B": {
+"gone": [],
+"new": []
+},
+"328C": {
+"gone": [],
+"new": []
+}
+},
+"B2627_092212_en6C_dsk_p2_sm_txt": {
+"220": {
+"gone": [
+"We're sorry we've made several attempts to reach you. It's %weekday%, %date%, and Wikipedia is seeing fewer readers this year so your visit means a lot. If everyone reading this gave %amount% today, we'd hit our goal quickly. Most readers don't donate; only 2% do. Wikipedia is run by a nonprofit, not by a billionaire. So if Wikipedia has given you %amount% worth of knowledge, please give. Any contribution helps, whether it's %amount% or %amount-3%."
+],
+"new": [
+"We're sorry we've made several attempts to reach you. It's %weekday%, %date%, and Wikipedia is seeing fewer readers this year so your visit means a lot. Wikipedia is run by a nonprofit, not by a billionaire. So if it has given you %amount% worth of knowledge, please give. Most readers donate because Wikipedia is useful, totally free, and full of reliable, human-created knowledge. Any contribution helps, whether it's %amount% or %amount-3%."
+]
+}
+},
+"B2627_092213_en6C_m_p2_sm_txt": {
+"430": {
+"gone": [
+"We're sorry we've made several attempts to reach you. But it's %weekday%, %date%, and Wikipedia's had fewer visitors and fewer new supporters this year. Most readers donate because Wikipedia is the internet we were promised: useful, totally free, and full of reliable, human-created knowledge. If you agree, please give %amount%."
+],
+"new": [
+"Most readers don't know that Wikipedia's free to use, but not free to provide. It's %weekday%, %date%. Rising hardware costs make the equipment needed to keep Wikipedia available to everyone much more expensive. Your donation helps our nonprofit meet those costs while keeping Wikipedia free and independent. If you can, please give %amount%."
+]
+}
+},
+"B2627_092216_en6C_m_p2_sm_txt": {
+"431": {
+"gone": [
+"We're sorry we've made several attempts to reach you. But it's %weekday%, %date%, and Wikipedia's had fewer visitors and fewer new supporters this year. Most readers donate because Wikipedia is the internet we were promised: useful, totally free, and full of reliable, human-created knowledge. If you agree, please give %amount%."
+],
+"new": [
+"%weekday%, %date%: The internet is changing. Rising hardware costs make the equipment needed to keep Wikipedia available to everyone much more expensive. Most readers donate because Wikipedia is still the internet we were promised: useful, totally free, and full of reliable, human-created knowledge. If you agree, please give %amount%."
+]
+}
+},
+"B2627_092218_en6C_dsk_p1_lg_hdr": {
+"121A": {
+"gone": [],
+"new": []
+},
+"121B": {
+"gone": [],
+"new": []
+},
+"121C": {
+"gone": [],
+"new": []
+}
+},
+"B2627_092318_en6C_m_p1_lg_hdr": {
+"329A": {
+"gone": [
+"%date%: An important update for readers %in-country%."
+],
+"new": [
+"%date%: How readers %in-country% can help."
+]
+},
+"329B": {
+"gone": [
+"%date%: An important update for readers %in-country%."
+],
+"new": [
+"%date%: We'd like to be transparent with you."
+]
+},
+"329C": {
+"gone": [
+"%date%: An important update for readers %in-country%."
+],
+"new": [
+"%date%: Readers %in-country% keep Wikipedia free."
+]
+}
+},
+"B2627_092317_en6C_m_p2_sm_txt": {
+"432": {
+"gone": [
+"We're sorry we've made several attempts to reach you. But it's %weekday%, %date%, and Wikipedia's had fewer visitors and fewer new supporters this year. Most readers donate because Wikipedia is the internet we were promised: useful, totally free, and full of reliable, human-created knowledge. If you agree, please give %amount%."
+],
+"new": [
+"It's %weekday%, %date% and the internet is changing. Wikipedia's free to use, but not free to provide. An unprecedented rise in hardware costs is making the equipment needed to keep Wikipedia available to everyone more expensive. Your donation helps cover those costs while keeping Wikipedia free and independent. If you can, please give %amount%."
+]
+}
+},
+"B2627_092319_en6C_dsk_p1_lg_hdr": {
+"122": {
+"gone": [],
+"new": []
+}
+},
+"B2627_092420_en6C_m_p2_sm_hdr": {
+"433": {
+"gone": [
+"Knowledge is human."
+],
+"new": [
+"The internet's changing."
+]
+}
+},
+"B2627_092913_en6C_m_p2_sm_txt": {
+"434": {
+"gone": [
+"We're sorry we've made several attempts to reach you. But it's %weekday%, %date%, and Wikipedia's had fewer visitors and fewer new supporters this year. Most readers donate because Wikipedia is the internet we were promised: useful, totally free, and full of reliable, human-created knowledge. If you agree, please give %amount%."
+],
+"new": [
+"It's %weekday%, %date%, and Wikipedia needs your help. Unprecedented hardware costs are making it more expensive to keep Wikipedia running. Yet it remains free, independent, and full of reliable, human-created knowledge. Less than 2% of readers donate to keep it that way. If you value Wikipedia, please give %amount%."
+]
+}
+},
+"B2627_092913_en6C_m_p1_lg_fix": {
+"330": {
+"gone": [
+"Sorry to interrupt, but only a fraction of readers will see this. This %weekday%, we ask you to join the 2% of readers who give. If everyone reading this right now gave just %amount%, we'd reach our goal quickly. %amount% is all we ask."
+],
+"new": [
+"We rely on readers who give what they can to keep Wikipedia thriving. This %weekday%, we ask you to join the 2% of readers who give. If everyone reading this right now gave just %amount%, we'd reach our goal quickly. %amount% is all we ask."
+]
+}
+},
+"B2627_092913_en6C_dsk_p1_lg_txt": {
+"123": {
+"gone": [
+"Like public libraries and food banks, we exist to serve everyone, not profit from your attention. That's why we don't run ads or put knowledge behind a paywall. Less than 2% of readers donate. If Wikipedia has given you at least %amount% worth of knowledge, please give today.",
+"Wikipedia is free to use, but not free to provide. An unprecedented rise in hardware costs is making the essential equipment needed to keep Wikipedia available to everyone much more expensive. Your donation helps our nonprofit meet those costs while keeping Wikipedia free and independent. Thank you."
+],
+"new": [
+"Like public libraries and food banks, we exist to serve everyone, not profit from your attention. That's why we don't run ads or put knowledge behind a paywall. Wikipedia's here to satisfy your curiosity and give you the facts you need.",
+"Wikipedia is free to use, but not free to provide. An unprecedented rise in hardware costs is making the essential equipment needed to keep Wikipedia available to everyone much more expensive. Your donation helps our nonprofit meet those costs while keeping Wikipedia free and independent. Please donate %amount% today. Thank you."
+]
+}
+},
+"B2627_092913_en6C_dsk_p2_sm_hdr": {
+"221": {
+"gone": [
+"%date%: Wikipedia still can't be sold"
+],
+"new": [
+"%date%: The internet's changing."
+]
+}
+},
+"B2627_092915_en6C_m_p2_sm_txt": {
+"435": {
+"gone": [
+"We're sorry we've made several attempts to reach you. But it's %weekday%, %date%, and Wikipedia's had fewer visitors and fewer new supporters this year. Most readers donate because Wikipedia is the internet we were promised: useful, totally free, and full of reliable, human-created knowledge. If you agree, please give %amount%."
+],
+"new": [
+"Please don't skip this. It's %weekday%, %date%, and Wikipedia's had fewer visitors this year, which means fewer people are seeing our messages. Most readers donate because Wikipedia is the internet we were promised: useful, totally free, and full of reliable, human-created knowledge. If you agree, please give %amount%."
+]
+}
+},
+"B2627_092919_en6C_m_p2_sm_txt": {
+"436": {
+"gone": [
+"We're sorry we've made several attempts to reach you. But it's %weekday%, %date%, and Wikipedia's had fewer visitors and fewer new supporters this year. Most readers donate because Wikipedia is the internet we were promised: useful, totally free, and full of reliable, human-created knowledge. If you agree, please give %amount%."
+],
+"new": [
+"We're sorry we've made several attempts to reach you. But it's %weekday%, %date%, and unprecedented hardware costs are making it more expensive to keep Wikipedia running. Most readers donate because Wikipedia is the internet we were promised: useful, totally free, and full of reliable, human-created knowledge. If you agree, please give %amount%."
+]
+}
+},
+"B2627_093014_en6C_m_p1_lg_acr": {
+"13anchorAmt": {
+"gone": [
+"{{{FR2015_translations,please-select-amount}}} (USD). {{{FR2025_translations,m-lg-many-give-average}}}",
+"We rely on readers who give what they can to keep Wikipedia thriving. This %weekday%, we ask you to join the 2% of readers who give. If everyone reading this right now gave just %amount%, we'd reach our goal quickly. %amount% is all we ask.",
+"This %weekday%, we ask you to join the 2% of readers who give. If everyone reading this right now gave just %amount%, we'd reach our goal quickly. %amount% is all we ask."
+],
+"new": [
+"{{{FR2015_translations,please-select-amount}}} (USD). The average donation in %country% is around %average%. Many first-time donors give less. All that matters is that you're choosing to stand up for free, open information; and for that, you have our gratitude.",
+"We rely on readers who give what they can to keep Wikipedia thriving. This %weekday%, we ask you to join the 2% of readers who give. If everyone reading this right now gave %amount%, we'd reach our goal quickly.",
+"This %weekday%, we ask you to join the 2% of readers who give. If everyone reading this right now gave %amount%, we'd reach our goal quickly."
+]
+}
+},
+"B2627_100112_en6C_m_p2_sm_bkg": {
+"randomColour": {
+"gone": [],
+"new": []
+}
+},
+"B2627_100114_en6C_dsk_p1_lg_dsn": {
+"designSystemMatch": {
+"gone": [
+"{{{FR2015_translations,link-problems}}} | {{{FR2015_translations,link-faq}}} | {{{FR2025_translations,wydg-title}}} | {{{FR2015_translations,link-otherways}}} | {{{FR2015_translations,iad-already-donated-cta}}}",
+"{{{FR2015_translations,no-maybe-later}}}"
+],
+"new": [
+"The internet's changing.",
+"{{{FR2015_translations,link-problems}}} {{{FR2015_translations,link-faq}}} {{{FR2025_translations,wydg-title}}} {{{FR2015_translations,link-otherways}}} {{{FR2015_translations,iad-already-donated-cta}}}",
+"No, but maybe later when I have more time.",
+"maybe later"
+]
+}
+},
+"B2627_100116_en6C_dsk_p2_sm_txt": {
+"222": {
+"gone": [
+"We're sorry we've made several attempts to reach you. It's %weekday%, %date%, and Wikipedia is seeing fewer readers this year so your visit means a lot. If everyone reading this gave %amount% today, we'd hit our goal quickly. Most readers don't donate; only 2% do. Wikipedia is run by a nonprofit, not by a billionaire. So if Wikipedia has given you %amount% worth of knowledge, please give. Any contribution helps, whether it's %amount% or %amount-3%."
+],
+"new": [
+"We're sorry we've made several attempts to reach you. It's %weekday%, %date%, we wanted to explain how changes on the internet impact Wikipedia. Wikipedia runs on servers, and the hardware to keep them running is getting much more expensive. Wikipedia's run by a nonprofit, not a billionaire, so your gift matters. Any amount, whether it's %amount% or %amount-3%, helps keep Wikipedia free and open to everyone."
+]
+}
+},
+"B2627_100116_en6C_m_p1_lg_acr": {
+"750Anchor": {
+"gone": [
+"{{{FR2015_translations,please-select-amount}}} (USD). {{{FR2025_translations,m-lg-many-give-average}}}",
+"We rely on readers who give what they can to keep Wikipedia thriving. This %weekday%, we ask you to join the 2% of readers who give. If everyone reading this right now gave just %amount%, we'd reach our goal quickly. %amount% is all we ask.",
+"This %weekday%, we ask you to join the 2% of readers who give. If everyone reading this right now gave just %amount%, we'd reach our goal quickly. %amount% is all we ask."
+],
+"new": [
+"{{{FR2015_translations,please-select-amount}}} (USD). The average donation in %country% is around %average%. Many first-time donors give less. All that matters is that you're choosing to stand up for free, open information; and for that, you have our gratitude.",
+"We rely on readers who give what they can to keep Wikipedia thriving. This %weekday%, we ask you to join the 2% of readers who give. If everyone reading this right now gave %amount%, we'd reach our goal quickly.",
+"This %weekday%, we ask you to join the 2% of readers who give. If everyone reading this right now gave %amount%, we'd reach our goal quickly."
+]
+}
+},
+"B2627_100513_en6C_dsk_p1_lg_fix": {
+"124": {
+"gone": [
+"Sorry to interrupt, but we can't show this to everyone. In fact, only a small fraction will see it. Please, donate %amount%."
+],
+"new": [
+"We know there are plenty of nonprofits worthy of your support. Wikipedia's one of them. Please, donate %amount%."
+]
+}
+},
+"B2627_100513_en6C_dsk_p2_sm_txt": {
+"223": {
+"gone": [
+"We're sorry we've made several attempts to reach you. It's %weekday%, %date%, and Wikipedia is seeing fewer readers this year so your visit means a lot. If everyone reading this gave %amount% today, we'd hit our goal quickly. Most readers don't donate; only 2% do. Wikipedia is run by a nonprofit, not by a billionaire. So if Wikipedia has given you %amount% worth of knowledge, please give. Any contribution helps, whether it's %amount% or %amount-3%."
+],
+"new": [
+"We're sorry we've made several attempts to reach you. It's %weekday%, %date%, and Wikipedia is seeing fewer readers this year so your visit means a lot. Wikipedia is run by a nonprofit, not by a billionaire. Every time someone donates %amount% it matters. Most people decide to donate because Wikipedia is the internet as it should be: useful, free, and filled with reliable, human-created knowledge. If you agree, consider giving %amount-3% or even %amount%."
+]
+}
+},
+"B2627_100513_en6C_m_p1_lg_txt": {
+"331": {
+"gone": [
+"Wikipedia is free to use, but not free to provide. An unprecedented rise in hardware costs is making the essential equipment needed to keep Wikipedia available to everyone much more expensive. Your donation helps our nonprofit meet those costs while keeping Wikipedia free and independent. Please donate %amount% today. Thank you."
+],
+"new": [
+"Wikipedia is free to use, but not free to provide. An unprecedented rise in hardware costs is making the essential equipment needed to keep Wikipedia available to everyone much more expensive. Your %amount% gift helps our nonprofit meet those costs while keeping Wikipedia free and independent. To help further, consider making it %amount% monthly. Thank you."
+]
+}
+},
+"B2627_100513_en6C_m_p2_sm_acr": {
+"437": {
+"gone": [
+"We're sorry we've made several attempts to reach you. But it's %weekday%, %date%, and Wikipedia's had fewer visitors and fewer new supporters this year. Most readers donate because Wikipedia is the internet we were promised: useful, totally free, and full of reliable, human-created knowledge. If you agree, please give %amount%."
+],
+"new": [
+"We're sorry we've made several attempts to reach you. But it's %weekday%, %date%, and Wikipedia's had fewer visitors and new supporters this year. Most readers donate because Wikipedia is the internet we were promised: useful, totally free, and full of reliable, human-created knowledge. If you agree, please give %amount-3% or even %amount%."
+]
+}
+},
+"B2627_100612_en6C_m_p1_lg_acr": {
+"5anchorDbl25": {
+"gone": [
+"Wikipedia is free to use, but not free to provide. An unprecedented rise in hardware costs is making the essential equipment needed to keep Wikipedia available to everyone much more expensive. Your donation helps our nonprofit meet those costs while keeping Wikipedia free and independent. Please donate %amount% today. Thank you.",
+"{{{FR2015_translations,please-select-amount}}} (USD). {{{FR2025_translations,m-lg-many-give-average}}}"
+],
+"new": [
+"Wikipedia is free to use, but not free to provide. An unprecedented rise in hardware costs is making the essential equipment needed to keep Wikipedia available to everyone much more expensive. Your donation helps our nonprofit meet those costs while keeping Wikipedia free and independent. Every donation helps, whether it's %amount% or %amount-3%. Thank you.",
+"{{{FR2015_translations,please-select-amount}}} (USD). The average donation in %country% is around %average%. Many first-time donors give less. All that matters is that you're choosing to stand up for free, open information; and for that, you have our gratitude."
+]
+}
+},
+"B2627_100613_en6C_m_p2_sm_acr": {
+"438": {
+"gone": [
+"We're sorry we've made several attempts to reach you. But it's %weekday%, %date%, and Wikipedia's had fewer visitors and fewer new supporters this year. Most readers donate because Wikipedia is the internet we were promised: useful, totally free, and full of reliable, human-created knowledge. If you agree, please give %amount%."
+],
+"new": [
+"We're sorry we've made several attempts to reach you. But it's %weekday%, %date%, and Wikipedia's had fewer visitors and fewer new supporters this year. Most readers donate because Wikipedia is the internet we were promised: useful, free, and full of reliable, human-created knowledge. Any amount helps, whether it's %amount% or %amount-3%."
+]
+}
+},
+"B2627_100613_en6C_dsk_p2_sm_acr": {
+"224": {
+"gone": [
+"We're sorry we've made several attempts to reach you. It's %weekday%, %date%, and Wikipedia is seeing fewer readers this year so your visit means a lot. If everyone reading this gave %amount% today, we'd hit our goal quickly. Most readers don't donate; only 2% do. Wikipedia is run by a nonprofit, not by a billionaire. So if Wikipedia has given you %amount% worth of knowledge, please give. Any contribution helps, whether it's %amount% or %amount-3%."
+],
+"new": [
+"We're sorry we've made several attempts to reach you. It's %weekday%, %date%, and Wikipedia is seeing fewer readers this year so your visit means a lot. If everyone reading this gave %amount% today, we'd hit our goal quickly. Most readers don't donate; only 2% do. Wikipedia is run by a nonprofit, not by a billionaire. So if Wikipedia has given you %amount% worth of knowledge, please give. Any contribution helps, whether it's %amount% monthly or %amount-3% today."
+]
+}
+},
+"B2627_100716_en6C_m_p1_lg_amt": {
+"25softer": {
+"gone": [
+"{{{FR2015_translations,please-select-amount}}} (USD). {{{FR2025_translations,m-lg-many-give-average}}}",
+"We rely on readers who give what they can to keep Wikipedia thriving. This %weekday%, we ask you to join the 2% of readers who give. If everyone reading this right now gave just %amount%, we'd reach our goal quickly. %amount% is all we ask.",
+"This %weekday%, we ask you to join the 2% of readers who give. If everyone reading this right now gave just %amount%, we'd reach our goal quickly. %amount% is all we ask.",
+"{{{FR2015_translations,donate-minimum}}}"
+],
+"new": [
+"{{{FR2015_translations,please-select-amount}}} (USD). We're asking for %amount% if you can, but many first-time donors give %amount-1%. If you've never given, all that matters is that you're choosing to stand up for free, open information. For that, you have our gratitude.",
+"We rely on readers who give what they can to keep Wikipedia thriving. This %weekday%, we ask you to join the 2% of readers who give, even if it's just %amount-1%. If everyone reading this right now gave just %amount-1%, we'd still reach our goal quickly.",
+"This %weekday%, we ask you to join the 2% of readers who give, even if it's just %amount-1%. If everyone reading this right now gave just %amount-1%, we'd still reach our goal quickly.",
+"Give %amount-1%"
+]
+}
+},
+"B2627_100719_en6C_m_p2_sm_txt": {
+"439": {
+"gone": [
+"We're sorry we've made several attempts to reach you. But it's %weekday%, %date%, and Wikipedia's had fewer visitors and fewer new supporters this year. Most readers donate because Wikipedia is the internet we were promised: useful, totally free, and full of reliable, human-created knowledge. If you agree, please give %amount%."
+],
+"new": [
+"We're sorry we've made several attempts to reach you. But it's %weekday%, %date%, and Wikipedia's had fewer visitors and fewer new supporters this year. Most readers donate because Wikipedia still delivers what the internet originally promised us: useful knowledge, totally free, created by humans. If you agree, please give %amount%."
+]
+}
+},
+"B2627_100815_en6C_m_p2_sm_txt": {
+"440": {
+"gone": [
+"We're sorry we've made several attempts to reach you. But it's %weekday%, %date%, and Wikipedia's had fewer visitors and fewer new supporters this year. Most readers donate because Wikipedia is the internet we were promised: useful, totally free, and full of reliable, human-created knowledge. If you agree, please give %amount%."
+],
+"new": [
+"We're sorry we've made several attempts to reach you. But it's %weekday%, %date%, and Wikipedia's had fewer visitors and fewer new supporters in 2026. Most readers donate because Wikipedia is the internet we were promised: useful, totally free, and full of reliable, human-created knowledge. If you agree, please give %amount%."
+]
+}
+},
+"B2627_100816_en6C_m_p1_lg_acr": {
+"332": {
+"gone": [
+"Thank you for visiting Wikipedia this %weekday%, %date%. This year, Wikipedia has seen fewer visitors and fewer new supporters, so your visit today means a lot. You only had a small chance of seeing our message. We don't take your attention for granted, but today we're asking you to give %amount% if you can."
+],
+"new": [
+"Thank you for visiting Wikipedia this %weekday%, %date%. This year, Wikipedia has seen fewer visitors and fewer new supporters, so your visit today means a lot. You only had a small chance of seeing our message and we don't take your attention for granted. The average donation %in-country% is around %average%, but today we're asking you to give just %amount% if you can."
+]
+}
+},
+"B2627_100816_en6C_dsk_p1_lg_hdr": {
+"125": {
+"gone": [],
+"new": []
+}
+},
+"B2627_100816_en6C_dsk_p2_sm_hdr": {
+"225": {
+"gone": [
+"%date%: The internet's changing."
+],
+"new": [
+"%date%: The internet is changing."
+]
+}
+},
+"B2627_100914_en6C_m_p2_sm_txt": {
+"441": {
+"gone": [
+"We're sorry we've made several attempts to reach you. But it's %weekday%, %date%, and Wikipedia's had fewer visitors and fewer new supporters this year. Most readers donate because Wikipedia is the internet we were promised: useful, totally free, and full of reliable, human-created knowledge. If you agree, please give %amount%."
+],
+"new": [
+"If you're here this %weekday%, %date%, it's special, because Wikipedia has had fewer visitors this year. And that means fewer supporters too. When we ask readers why they donate, they say it's because Wikipedia is totally free and full of reliable, human-created knowledge. That's special too. If you agree, please give %amount%."
+]
+}
+},
+"B2627_100916_en6C_dsk_p1_lg_dsn": {
+"designSystemFonts": {
+"gone": [
+"{{{FR2015_translations,link-problems}}} | {{{FR2015_translations,link-faq}}} | {{{FR2025_translations,wydg-title}}} | {{{FR2015_translations,link-otherways}}} | {{{FR2015_translations,iad-already-donated-cta}}}",
+"{{{FR2015_translations,no-maybe-later}}}"
+],
+"new": [
+"The internet is changing.",
+"{{{FR2015_translations,link-problems}}} {{{FR2015_translations,link-faq}}} {{{FR2025_translations,wydg-title}}} {{{FR2015_translations,link-otherways}}} {{{FR2015_translations,iad-already-donated-cta}}}",
+"No, but maybe later when I have more time.",
+"maybe later"
+]
+}
+},
+"B2627_100915_en6C_m_p1_lg_acr": {
+"10anchor": {
+"gone": [],
+"new": []
+}
+},
+"B2627_100915_en6C_m_p2_sm_txt": {
+"442": {
+"gone": [
+"We're sorry we've made several attempts to reach you. But it's %weekday%, %date%, and Wikipedia's had fewer visitors and fewer new supporters this year. Most readers donate because Wikipedia is the internet we were promised: useful, totally free, and full of reliable, human-created knowledge. If you agree, please give %amount%."
+],
+"new": [
+"Happy %weekday%, we've made several attempts to reach you. It's %date% and Wikipedia's had fewer visitors and fewer new supporters this year. Most readers donate because Wikipedia is the internet we were promised: useful, totally free, and full of reliable, human-created knowledge. If you agree, please give %amount%."
+]
+}
+},
+"B2627_100916_en6C_m_p2_sm_acr": {
+"10anchor": {
+"gone": [],
+"new": []
+}
+},
+"B2627_100919_en6C_m_p1_lg_hdr": {
+"333": {
+"gone": [],
+"new": []
+}
+},
+"B2627_100919_en6C_m_p2_sm_hdr": {
+"443": {
+"gone": [
+"The internet's changing."
+],
+"new": [
+"The internet is changing."
+]
+}
+},
+"B2627_101321_en6C_dsk_p1_lg_hdr": {
+"126": {
+"gone": [],
+"new": []
+}
+},
+"B2627_101321_en6C_dsk_p2_sm_hdr": {
+"226": {
+"gone": [
+"%date%: The internet is changing."
+],
+"new": [
+"%date%: The internet is still changing."
+]
+}
+},
+"B2627_101321_en6C_m_p1_lg_hdr": {
+"334": {
+"gone": [],
+"new": []
+}
+},
+"B2627_101321_en6C_m_p2_sm_hdr": {
+"444": {
+"gone": [
+"The internet is changing."
+],
+"new": [
+"The internet is still changing."
+]
+}
+},
+"B2627_101413_en6C_m_p1_lg_bkg": {
+"Amber": {
+"gone": [],
+"new": []
+},
+"Plum": {
+"gone": [],
+"new": []
+},
+"Pine": {
+"gone": [],
+"new": []
+}
+},
+"B2627_101414_en6C_m_p2_sm_txt": {
+"445": {
+"gone": [
+"We're sorry we've made several attempts to reach you. But it's %weekday%, %date%, and Wikipedia's had fewer visitors and fewer new supporters this year. Most readers donate because Wikipedia is the internet we were promised: useful, totally free, and full of reliable, human-created knowledge. If you agree, please give %amount%."
+],
+"new": [
+"We're sorry we've made several attempts to reach you. But it's %weekday%, %date%, and fewer people are visiting Wikipedia and seeing our messages. Most readers donate because Wikipedia is the internet we were promised: useful, totally free, and full of reliable, human-created knowledge. If you agree, please give %amount%."
+]
+}
+},
+"B2627_101414_en6C_dsk_p1_lg_fix": {
+"127": {
+"gone": [
+"Sorry to interrupt, but we can't show this to everyone. In fact, only a small fraction will see it. Please, donate %amount%."
+],
+"new": [
+"Most people donate because Wikipedia is filled with reliable facts. If you find this article useful, please donate %amount%."
+]
+}
+},
+"B2627_101417_en6C_m_p2_sm_txt": {
+"446": {
+"gone": [
+"We're sorry we've made several attempts to reach you. But it's %weekday%, %date%, and Wikipedia's had fewer visitors and fewer new supporters this year. Most readers donate because Wikipedia is the internet we were promised: useful, totally free, and full of reliable, human-created knowledge. If you agree, please give %amount%."
+],
+"new": [
+"%weekday%, %date%: We all know the internet looks different today than it did a few years ago. There are more ways to get answers online, but Wikipedia is still the one you can trust. Most readers donate because Wikipedia is the internet as it should be: useful, free, and written by people, for people. If you agree, please give %amount%."
+]
+}
+},
+"B2627_101418_en6C_dsk_p2_sm_txt": {
+"227": {
+"gone": [
+"Your donation isn't just supporting a website; it's investing in the world's largest collaborative project of human intelligence—written by humans, for humans. Please join the small percentage of readers who give what they can to help keep Wikipedia strong and growing. Thank you."
+],
+"new": [
+"There are different ways to support Wikipedia. A %amount-2% one-time gift helps us respond to urgent needs, while a %amount% monthly gift provides steady support. If you've never donated, all that matters is that you're choosing to stand up for free, open information. Thank you."
+]
+}
+},
+"B2627_101514_en6C_m_p2_sm_txt": {
+"447": {
+"gone": [
+"We're sorry we've made several attempts to reach you. But it's %weekday%, %date%, and Wikipedia's had fewer visitors and fewer new supporters this year. Most readers donate because Wikipedia is the internet we were promised: useful, totally free, and full of reliable, human-created knowledge. If you agree, please give %amount%."
+],
+"new": [
+"We're sorry we've made several attempts to reach you. It's %weekday%, %date%, and an enormous rise in hardware costs is making the essential equipment needed to keep Wikipedia available to everyone much more expensive. Your donation helps our nonprofit meet those costs while keeping Wikipedia free and independent. Please donate %amount% today."
+]
+}
+},
+"B2627_101515_en6C_dsk_p1_lg_bkg": {
+"Amber": {
+"gone": [],
+"new": []
+},
+"Pine": {
+"gone": [],
+"new": []
+},
+"Plum": {
+"gone": [],
+"new": []
+}
+},
+"B2627_101518_en6C_m_p2_sm_txt": {
+"448": {
+"gone": [
+"We're sorry we've made several attempts to reach you. But it's %weekday%, %date%, and Wikipedia's had fewer visitors and fewer new supporters this year. Most readers donate because Wikipedia is the internet we were promised: useful, totally free, and full of reliable, human-created knowledge. If you agree, please give %amount%."
+],
+"new": [
+"The internet's at a turning point. It's %weekday%, %date%, and the rise of AI is dramatically disrupting our access to information. It's a time of anxiety for some, excitement for others, or maybe a mix of both. Wikipedia's priority is still the same: share knowledge created by humans, for humans. If that's valuable to you, please give %amount%."
+]
+}
+},
+"B2627_101612_en6C_m_p2_sm_fix": {
+"pinkMini": {
+"gone": [],
+"new": []
+}
+},
+"B2627_102315_en6C_m_p2_sm_txt": {
+"449": {
+"gone": [
+"We're sorry we've made several attempts to reach you. But it's %weekday%, %date%, and Wikipedia's had fewer visitors and fewer new supporters this year. Most readers donate because Wikipedia is the internet we were promised: useful, totally free, and full of reliable, human-created knowledge. If you agree, please give %amount%."
+],
+"new": [
+"We'd like to be transparent with you. It's %weekday%, %date%, and less people are visiting Wikipedia this year. More than ever, Wikipedia needs readers who value it. Most readers donate because Wikipedia is the internet we were promised: useful, totally free, and full of reliable, human-created knowledge. If you agree, please give %amount%."
+]
+}
+},
+"B2627_102315_en6C_m_p1_lg_txt": {
+"335": {
+"gone": [
+"Thank you for visiting Wikipedia this %weekday%, %date%. This year, Wikipedia has seen fewer visitors and fewer new supporters, so your visit today means a lot. You only had a small chance of seeing our message. We don't take your attention for granted, but today we're asking you to give %amount% if you can."
+],
+"new": [
+"Thank you for visiting Wikipedia this %weekday%, %date%. This year, the way people find information is changing and less people are visiting Wikipedia. You only had a small chance of seeing our message. We don't take your attention for granted, but today we're asking you to give %amount% if you can."
+]
+}
+},
+"B2627_102316_en6C_m_p2_sm_txt": {
+"450": {
+"gone": [
+"We're sorry we've made several attempts to reach you. But it's %weekday%, %date%, and Wikipedia's had fewer visitors and fewer new supporters this year. Most readers donate because Wikipedia is the internet we were promised: useful, totally free, and full of reliable, human-created knowledge. If you agree, please give %amount%."
+],
+"new": [
+"We're sorry we've made several attempts to reach you. But it's %weekday%, %date%, and fewer people are visiting Wikipedia and seeing our messages this year. Most readers donate because Wikipedia is the internet we were promised: useful, totally free, and full of reliable, human-created knowledge. If you agree, please give %amount%."
+]
+}
+},
+"B2627_102318_en6C_m_p1_lg_txt": {
+"336": {
+"gone": [
+"Thank you for visiting Wikipedia this %weekday%, %date%. This year, Wikipedia has seen fewer visitors and fewer new supporters, so your visit today means a lot. You only had a small chance of seeing our message. We don't take your attention for granted, but today we're asking you to give %amount% if you can."
+],
+"new": [
+"Thank you for visiting Wikipedia this %weekday%, %date%. This year, fewer people are visiting Wikipedia and you only had a small chance of seeing our message. Your visit today means a lot. We don't take your attention for granted, but today we're asking you to give %amount% if you can."
+]
+}
+},
+"B2627_102613_en6C_m_p2_sm_txt": {
+"451": {
+"gone": [
+"We're sorry we've made several attempts to reach you. But it's %weekday%, %date%, and Wikipedia's had fewer visitors and fewer new supporters this year. Most readers donate because Wikipedia is the internet we were promised: useful, totally free, and full of reliable, human-created knowledge. If you agree, please give %amount%."
+],
+"new": [
+"We're sorry we've made several attempts to reach you. But it's %weekday%, %date%, and Wikipedia's had fewer visitors this year. Most readers donate because Wikipedia is the internet we were promised: useful, totally free, and full of reliable, human-created knowledge. If you agree, please give %amount%."
+]
+}
+},
+"B2627_102613_en6C_m_p1_lg_txt": {
+"337": {
+"gone": [
+"Thank you for visiting Wikipedia this %weekday%, %date%. This year, Wikipedia has seen fewer visitors and fewer new supporters, so your visit today means a lot. You only had a small chance of seeing our message. We don't take your attention for granted, but today we're asking you to give %amount% if you can."
+],
+"new": [
+"Thank you for visiting Wikipedia this %weekday%, %date%. This year, Wikipedia has seen fewer visitors because the way people find information is changing. Your visit today means a lot, and you only had a small chance of seeing our message. We don't take your attention for granted, but today we're asking you to give %amount% if you can."
+]
+}
+},
+"B2627_102613_en6C_dsk_p1_lg_txt": {
+"128": {
+"gone": [
+"Thank you for visiting Wikipedia this %weekday%, %date%. This year, Wikipedia has seen fewer visitors and fewer new supporters, so your visit today means a lot. You only had a small chance of seeing our message. We don't take your attention for granted, but today we're asking you to give %amount% if you can."
+],
+"new": [
+"Thank you for visiting Wikipedia this %weekday%, %date%. Wikipedia is seeing fewer readers this year, so your visit means a lot. You only had a small chance of seeing our message. We don't take your attention for granted, but today we're asking you to give %amount% if you can."
+]
+}
+},
+"B2627_102617_en6C_dsk_p2_sm_txt": {
+"228": {
+"gone": [
+"We're sorry we've made several attempts to reach you. It's %weekday%, %date%, and Wikipedia is seeing fewer readers this year so your visit means a lot. If everyone reading this gave %amount% today, we'd hit our goal quickly. Most readers don't donate; only 2% do. Wikipedia is run by a nonprofit, not by a billionaire. So if Wikipedia has given you %amount% worth of knowledge, please give. Any contribution helps, whether it's %amount% or %amount-3%."
+],
+"new": [
+"We're sorry we've made several attempts to reach you. It's %weekday%, %date%, and Wikipedia is seeing fewer readers this year so your visit means a lot. Wikipedia is run by a nonprofit, not by a billionaire. Most readers donate because Wikipedia is useful, totally free, and full of reliable, human-created knowledge. If that sounds like you, please give. Any contribution helps, whether it's %amount% or %amount-3%."
+]
+}
+},
+"B2627_102712_en6C_m_p2_sm_txt": {
+"452A": {
+"gone": [
+"We're sorry we've made several attempts to reach you. But it's %weekday%, %date%, and Wikipedia's had fewer visitors and fewer new supporters this year. Most readers donate because Wikipedia is the internet we were promised: useful, totally free, and full of reliable, human-created knowledge. If you agree, please give %amount%."
+],
+"new": [
+"We're sorry we've made several attempts to reach you. But it's %weekday%, %date%, and Wikipedia's had fewer readers visiting this year. Most new supporters donate because Wikipedia is the internet we were promised: useful, totally free, and full of reliable, human-created knowledge. If you agree, please give %amount%."
+]
+},
+"452B": {
+"gone": [
+"We're sorry we've made several attempts to reach you. But it's %weekday%, %date%, and Wikipedia's had fewer visitors and fewer new supporters this year. Most readers donate because Wikipedia is the internet we were promised: useful, totally free, and full of reliable, human-created knowledge. If you agree, please give %amount%."
+],
+"new": [
+"We're sorry we've made several attempts to reach you. But it's %weekday%, %date%, and Wikipedia's had fewer new readers this year. Most supporters donate because Wikipedia is the internet we were promised: useful, totally free, and full of reliable, human-created knowledge. If you agree, please give %amount%."
+]
+},
+"452C": {
+"gone": [
+"We're sorry we've made several attempts to reach you. But it's %weekday%, %date%, and Wikipedia's had fewer visitors and fewer new supporters this year. Most readers donate because Wikipedia is the internet we were promised: useful, totally free, and full of reliable, human-created knowledge. If you agree, please give %amount%."
+],
+"new": [
+"We're sorry we've made several attempts to reach you. But it's %weekday%, %date%, and fewer supporters are visiting Wikipedia this year. Most readers donate because Wikipedia is the internet we were promised: useful, totally free, and full of reliable, human-created knowledge. If you agree, please give %amount%."
+]
+}
+},
+"B2627_102712_en6C_dsk_p1_lg_txt": {
+"129": {
+"gone": [
+"Thank you for visiting Wikipedia this %weekday%, %date%. This year, Wikipedia has seen fewer visitors and fewer new supporters, so your visit today means a lot. You only had a small chance of seeing our message. We don't take your attention for granted, but today we're asking you to give %amount% if you can."
+],
+"new": [
+"Thank you for visiting Wikipedia this %weekday%, %date%. This year, Wikipedia has seen fewer visitors and fewer new readers, so your visit today means a lot. You only had a small chance of seeing our message. We don't take your attention for granted, but today we're asking you to give %amount% if you can."
+]
+}
+},
+"B2627_102713_en6C_m_p1_lg_txt": {
+"338": {
+"gone": [
+"Thank you for visiting Wikipedia this %weekday%, %date%. This year, Wikipedia has seen fewer visitors because the way people find information is changing. Your visit today means a lot, and you only had a small chance of seeing our message. We don't take your attention for granted, but today we're asking you to give %amount% if you can."
+],
+"new": [
+"Thank you for visiting Wikipedia this %weekday%, %date%. This year, Wikipedia has seen fewer visitors because the way people find information is changing. We don't take your visit or attention for granted, but today we're asking you to give %amount% if you can."
+]
+}
+},
+"B2627_102812_en6C_m_p1_lg_txt": {
+"339": {
+"gone": [
+"Thank you for visiting Wikipedia this %weekday%, %date%. This year, Wikipedia has seen fewer visitors because the way people find information is changing. Your visit today means a lot, and you only had a small chance of seeing our message. We don't take your attention for granted, but today we're asking you to give %amount% if you can."
+],
+"new": [
+"Thank you for visiting Wikipedia this %weekday%, %date%. This year, Wikipedia has seen fewer visitors and fewer new readers, so your visit today means a lot. You only had a small chance of seeing our message. We don't take your attention for granted, but today we're asking you to give %amount% if you can."
+]
+}
+},
+"B2627_102812_en6C_dsk_p2_sm_txt": {
+"229": {
+"gone": [
+"We're sorry we've made several attempts to reach you. It's %weekday%, %date%, and Wikipedia is seeing fewer readers this year so your visit means a lot. If everyone reading this gave %amount% today, we'd hit our goal quickly. Most readers don't donate; only 2% do. Wikipedia is run by a nonprofit, not by a billionaire. So if Wikipedia has given you %amount% worth of knowledge, please give. Any contribution helps, whether it's %amount% or %amount-3%."
+],
+"new": [
+"We're sorry we've made several attempts to reach you. It's %weekday%, %date%, and Wikipedia is seeing fewer readers this year so your visit means a lot. We don't take your attention for granted, but today we're asking you to give %amount% if you can. Many readers choose to donate because Wikipedia is useful, totally free, and full of reliable, human-created knowledge. Any contribution helps, whether it's %amount% or %amount-3%."
+]
+}
+},
+"B2627_110214_en6C_m_p2_sm_dsn": {
+"swapButton": {
+"gone": [
+"{{{FR2015_translations,give-another-amount}}}"
+],
+"new": [
+"Donate now",
+"Give %amount%"
+]
+}
+},
+"B2627_110215_en6C_dsk_p2_sm_frq": {
+"initialMonthly": {
+"gone": [
+"{{{FR2015_translations,give-another-amount}}}"
+],
+"new": [
+"or give %amount% a month ›"
+]
+}
+},
+"B2627_110217_en6C_dsk_p1_lg_txt": {
+"130": {
+"gone": [
+"{{{FR2015_translations,please-select-amount}}} (USD). {{{FR2025_translations,m-lg-many-give-average}}}",
+"{{{FR2025_translations,m-lg-many-give-average}}}"
+],
+"new": [
+"Please select an amount that fits how you'd like to donate (USD). A %amount-2% one-time gift helps us respond to urgent needs, while a %amount% monthly gift provides steady support. All that matters is that you're choosing to stand up for free, open information. For that, you have our gratitude.",
+"A %amount-2% one-time gift helps us respond to urgent needs, while a %amount% monthly gift provides steady support. All that matters is that you're choosing to stand up for free, open information. For that, you have our gratitude."
+]
+}
+},
+"B2627_110220_en6C_m_p1_lg_txt": {
+"340": {
+"gone": [
+"{{{FR2015_translations,please-select-amount}}} (USD). {{{FR2025_translations,m-lg-many-give-average}}}"
+],
+"new": [
+"{{{FR2015_translations,please-select-amount}}} (USD). Many first-time donors give between %amount-2% and %amount%. The average donation in %country% is around %average%. If you've never given, all that matters is that you're choosing to stand up for free, open information. For that, you have our gratitude."
+]
+}
+},
+"B2627_110316_en6C_dsk_p1_lg_cad": {
+"FrequencyFirstStepTwo": {
+"gone": [
+"{{{FR2015_translations,please-select-amount}}} (USD). {{{FR2025_translations,m-lg-many-give-average}}}",
+"USD",
+"{{{FR2025_translations,m-lg-many-give-average}}}",
+"%amount-1%",
+"%amount-2%",
+"%amount-3%",
+"%amount-4%",
+"%amount-5%"
+],
+"new": [
+"There are different ways to support Wikipedia. A one-time gift helps us deal with urgent needs, while a monthly recurring donation is a reliable, sustaining way to help.",
+"A one-time gift helps us deal with urgent needs, while a monthly recurring donation is a reliable, sustaining way to help.",
+"Make a one-time donation",
+"Set up a monthly donation",
+"Set up a yearly donation"
+]
+}
+},
+"B2627_111616_en6C_dsk_p1_lg_acr": {
+"removeAnchors": {
+"gone": [
+"Thank you for visiting Wikipedia this %weekday%, %date%. This year, Wikipedia has seen fewer visitors and fewer new readers, so your visit today means a lot. You only had a small chance of seeing our message. We don't take your attention for granted, but today we're asking you to give %amount% if you can.",
+"Wikipedia is free to use, but not free to provide. An unprecedented rise in hardware costs is making the essential equipment needed to keep Wikipedia available to everyone much more expensive. Your donation helps our nonprofit meet those costs while keeping Wikipedia free and independent. Please donate %amount% today. Thank you.",
+"{{{FR2015_translations,please-select-amount}}} (USD). {{{FR2025_translations,m-lg-many-give-average}}}",
+"{{{FR2025_translations,m-lg-many-give-average}}}"
+],
+"new": [
+"Thank you for visiting Wikipedia this %weekday%, %date%. This year, Wikipedia has seen fewer visitors and fewer new readers, so your visit today means a lot. You only had a small chance of seeing our message. We don't take your attention for granted, but today we're asking you to donate if you can.",
+"Wikipedia is free to use, but not free to provide. An unprecedented rise in hardware costs is making the essential equipment needed to keep Wikipedia available to everyone much more expensive. Your donation helps our nonprofit meet those costs while keeping Wikipedia free and independent. Please donate today. Thank you.",
+"{{{FR2015_translations,please-select-amount}}} (USD). The average donation in %country% is around %average%. Many first-time donors give less. If you've never given, all that matters is that you're choosing to stand up for free, open information. For that, you have our gratitude.",
+"The average donation in %country% is around %average%. Many first-time donors give less. If you've never given, all that matters is that you're choosing to stand up for free, open information. For that, you have our gratitude."
+]
+}
+},
+"B2627_111616_en6C_m_p1_lg_amt": {
+"removeAnchors": {
+"gone": [
+"Thank you for visiting Wikipedia this %weekday%, %date%. This year, Wikipedia has seen fewer visitors and fewer new readers, so your visit today means a lot. You only had a small chance of seeing our message. We don't take your attention for granted, but today we're asking you to give %amount% if you can.",
+"Wikipedia is free to use, but not free to provide. An unprecedented rise in hardware costs is making the essential equipment needed to keep Wikipedia available to everyone much more expensive. Your donation helps our nonprofit meet those costs while keeping Wikipedia free and independent. Please donate %amount% today. Thank you.",
+"{{{FR2015_translations,please-select-amount}}} (USD). {{{FR2025_translations,m-lg-many-give-average}}}"
+],
+"new": [
+"Thank you for visiting Wikipedia this %weekday%, %date%. This year, Wikipedia has seen fewer visitors and fewer new readers, so your visit today means a lot. You only had a small chance of seeing our message. We don't take your attention for granted, but today we're asking you to donate if you can.",
+"Wikipedia is free to use, but not free to provide. An unprecedented rise in hardware costs is making the essential equipment needed to keep Wikipedia available to everyone much more expensive. Your donation helps our nonprofit meet those costs while keeping Wikipedia free and independent. Please donate today. Thank you.",
+"{{{FR2015_translations,please-select-amount}}} (USD). The average donation in %country% is around %average%. Many first-time donors give less. If you've never given, all that matters is that you're choosing to stand up for free, open information. For that, you have our gratitude."
+]
+}
+},
+"B2627_111617_en6C_m_p2_sm_acr": {
+"removeAnchor": {
+"gone": [
+"We're sorry we've made several attempts to reach you. But it's %weekday%, %date%, and Wikipedia's had fewer new readers this year. Most supporters donate because Wikipedia is the internet we were promised: useful, totally free, and full of reliable, human-created knowledge. If you agree, please give %amount%."
+],
+"new": [
+"We're sorry we've made several attempts to reach you. But it's %weekday%, %date%, and Wikipedia's had fewer new readers this year. Most supporters donate because Wikipedia is the internet we were promised: useful, totally free, and full of reliable, human-created knowledge. If you agree, please donate today."
+]
+}
+},
+"B2627_111814_en6C_dsk_p1_lg_hdr": {
+"131": {
+"gone": [
+"Like public libraries and food banks, we exist to serve everyone, not profit from your attention. That's why we don't run ads or put knowledge behind a paywall. Wikipedia's here to satisfy your curiosity and give you the facts you need.",
+"Wikipedia is free to use, but not free to provide. An unprecedented rise in hardware costs is making the essential equipment needed to keep Wikipedia available to everyone much more expensive. Your donation helps our nonprofit meet those costs while keeping Wikipedia free and independent. Please donate %amount% today. Thank you."
+],
+"new": [
+"Like public libraries and food banks, Wikipedia exists to serve everyone, not profit from your attention. Created by volunteers and funded by readers, it's an example of the best in us—living proof that we can work together for something bigger than any one of us.",
+"Wikipedia is free to use, but not free to provide. An unprecedented rise in hardware costs is making the essential equipment needed to keep Wikipedia available to everyone more expensive. Your donation helps our nonprofit meet those costs while keeping Wikipedia free and independent. Please donate %amount% today."
+]
+}
+},
+"B2627_111814_en6C_m_p1_lg_hdr": {
+"340": {
+"gone": [
+"Like public libraries and food banks, we exist to serve everyone, not profit from your attention. That's why we don't run ads or put knowledge behind a paywall. Wikipedia's here to satisfy your curiosity and give you the facts you need."
+],
+"new": [
+"Information is everywhere. Reliable knowledge is rare. No wonder it's hard to trust what you read online. But Wikipedia's different: every claim needs a source, every edit is public. It's here to satisfy your curiosity and help you find the facts you need."
+]
+}
+},
+"B2627_111819_en6C_dsk_p2_sm_dsn": {
+"flipButtons": {
+"gone": [
+"{{{FR2015_translations,give-another-amount}}}"
+],
+"new": [
+"Donate now"
+]
+}
+},
+"B2627_111914_en6C_dsk_p1_lg_amt": {
+"325amount1": {
+"gone": [],
+"new": []
+}
+},
+"B2627_111914_en6C_m_p1_lg_twn": {
+"341": {
+"gone": [
+"Thank you for visiting Wikipedia this %weekday%, %date%. This year, Wikipedia has seen fewer visitors and fewer new readers, so your visit today means a lot. You only had a small chance of seeing our message. We don't take your attention for granted, but today we're asking you to donate if you can."
+],
+"new": [
+"Thank you for visiting Wikipedia this %weekday%, %date%. This year, Wikipedia has seen fewer visitors and fewer new readers, so your visit today means a lot. You only had a small chance of seeing our message. We don't take your attention for granted, but today we're asking you to support Wikipedia if you can."
+]
+}
+},
+"B2627_111914_en6C_m_p2_sm_dsn": {
+"removeButton": {
+"gone": [
+"Give %amount%"
+],
+"new": []
+}
+},
+"B2627_1123_en6C_dsk_p1_lg_pwk": {
+"combo": {
+"gone": [],
+"new": []
+}
+},
+"B2627_1123_en6C_dsk_p2_sm_pwk": {
+"combo": {
+"gone": [],
+"new": []
+}
+},
+"B2627_1123_en6C_m_p1_lg_pwk": {
+"combo": {
+"gone": [],
+"new": []
+}
+},
+"B2627_1123_en6C_m_p2_sm_pwk": {
+"combo": {
+"gone": [],
+"new": []
+}
+},
+"B2627_112013_en6C_m_p1_lg_amt": {
+"325amount1": {
+"gone": [],
+"new": []
+}
+},
+"B2627_112318_en6C_dsk_p2_sm_amt": {
+"annualDiffAmounts": {
+"gone": [],
+"new": []
+}
+},
+"B2627_112414_en6C_m_p1_lg_hdr": {
+"344": {
+"gone": [
+"Like public libraries and food banks, we exist to serve everyone, not profit from your attention. That's why we don't run ads or put knowledge behind a paywall. Wikipedia's here to satisfy your curiosity and give you the facts you need."
+],
+"new": [
+"Information is everywhere. Reliable knowledge is rare. No wonder it's hard to trust what you read online. But Wikipedia's different: every claim needs a source, every edit is public. It's here to satisfy your curiosity and help you find the facts you need."
+]
+}
+},
+"B2627_112417_en6C_dsk_p1_lg_txt": {
+"132": {
+"gone": [
+"Thank you for visiting Wikipedia this %weekday%, %date%. This year, Wikipedia has seen fewer visitors and fewer new readers, so your visit today means a lot. You only had a small chance of seeing our message. We don't take your attention for granted, but today we're asking you to donate if you can.",
+"Sorry to interrupt, but we can't show this to everyone. In fact, only a small fraction will see it. Please, donate %amount%."
+],
+"new": [
+"Thank you for visiting Wikipedia this %weekday%, %date%. This year, Wikipedia has seen fewer visitors and fewer new readers. That makes every reader who sees this message important. We don't take your attention for granted, but today we're asking you to donate if you can.",
+"Sorry to interrupt, but we can't show this message to everyone. Please, donate %amount% if you can."
+]
+}
+},
+"B2627_112515_en6C_m_p2_sm_amt": {
+"325Anchor": {
+"gone": [],
+"new": []
+}
+},
+"B2627_113013_en6C_dsk_p1_lg_bkg": {
+"burgundyBG": {
+"gone": [],
+"new": []
+},
+"chocolateBG": {
+"gone": [],
+"new": []
+},
+"tealBG": {
+"gone": [],
+"new": []
+}
+},
+"B2627_113013_en6C_dsk_p2_sm_bkg": {
+"randomizedBG": {
+"gone": [],
+"new": []
+}
+},
+"B2627_113013_en6C_m_p2_sm_bkg": {
+"randomizedBG": {
+"gone": [],
+"new": []
+}
+},
+"B2627_113015_en6C_m_p1_lg_bkg": {
+"burgundyBG": {
+"gone": [],
+"new": []
+},
+"chocolateBG": {
+"gone": [],
+"new": []
+},
+"tealBG": {
+"gone": [],
+"new": []
+}
+},
+"B2627_120114_en6C_m_p1_lg_hdr": {
+"342": {
+"gone": [],
+"new": []
+}
+},
+"B2627_120113_en6C_dsk_p1_lg_dsn": {
+"moveSmallPrint": {
+"gone": [],
+"new": []
+}
+},
+"B2627_120115_en6C_m_p1_lg_txt": {
+"343A": {
+"gone": [
+"Thank you for visiting Wikipedia this %weekday%, %date%. This year, Wikipedia has seen fewer visitors and fewer new readers, so your visit today means a lot. You only had a small chance of seeing our message. We don't take your attention for granted, but today we're asking you to donate if you can."
+],
+"new": [
+"Thank you for visiting Wikipedia this %weekday%, %date%. This year, Wikipedia has seen fewer visitors and fewer new readers, so your visit today means a lot. The internet is changing fast, but we want to remind our loyal readers that it's not too late to support this unique resource."
+]
+},
+"343B": {
+"gone": [
+"Like public libraries and food banks, we exist to serve everyone, not profit from your attention. That's why we don't run ads or put knowledge behind a paywall. Wikipedia's here to satisfy your curiosity and give you the facts you need."
+],
+"new": [
+"Like public libraries and food banks, Wikipedia exists to serve everyone, not profit from your attention. It's never made anyone a billionaire. It's not funded by ads or subscriptions. It's powered by people like you—individuals who donate and edit to keep it growing. Can you name anywhere else online quite like it?"
+]
+},
+"343C": {
+"gone": [
+"Wikipedia is free to use, but not free to provide. An unprecedented rise in hardware costs is making the essential equipment needed to keep Wikipedia available to everyone much more expensive. Your donation helps our nonprofit meet those costs while keeping Wikipedia free and independent. Please donate today. Thank you."
+],
+"new": [
+"Whether you visit often or only when you need an in-depth answer, Wikipedia is here when you need it. Rising hardware costs make it more expensive to serve everyone, but with the help of those who give what they can, our nonprofit can still meet those costs. So if you believe Wikipedia is unique and worth protecting, please join them to help keep it growing. Thank you."
+]
+}
+},
+"B2627_120116_en6C_m_p2_sm_txt": {
+"453": {
+"gone": [
+"Your donation isn't just supporting a website; it's investing in the world's largest collaborative project of human intelligence—written by humans, for humans. Please join the small percentage of readers who give what they can to help keep Wikipedia strong and growing. Thank you."
+],
+"new": [
+"We hope you'll agree that Wikipedia feels different to the rest of the internet. It's a space to satisfy your curiosity and find the facts you need—no addictive algorithms, no paywalls, no slop. Like public libraries and food banks, it exists to serve everyone, not profit from your attention. Please help keep it growing."
+]
+}
+},
+"B2627_120117_en6C_m_p1_lg_txt": {
+"345": {
+"gone": [
+"Thank you for visiting Wikipedia this %weekday%, %date%. This year, Wikipedia has seen fewer visitors and fewer new readers, so your visit today means a lot. You only had a small chance of seeing our message. We don't take your attention for granted, but today we're asking you to donate if you can.",
+"Like public libraries and food banks, we exist to serve everyone, not profit from your attention. That's why we don't run ads or put knowledge behind a paywall. Wikipedia's here to satisfy your curiosity and give you the facts you need.",
+"Wikipedia is free to use, but not free to provide. An unprecedented rise in hardware costs is making the essential equipment needed to keep Wikipedia available to everyone much more expensive. Your donation helps our nonprofit meet those costs while keeping Wikipedia free and independent. Please donate today. Thank you."
+],
+"new": [
+"Thank you for visiting Wikipedia this %weekday%, %date%. This year, Wikipedia has seen fewer visitors and fewer new readers, so your visit today means a lot. The internet is changing fast, but we want to remind our loyal readers that it’s not too late to support this unique resource.",
+"Like public libraries and food banks, Wikipedia exists to serve everyone, not profit from your attention. It's never made anyone a billionaire. It's not funded by ads or subscriptions. It's powered by people like you who donate and edit to keep it growing. Can you name anywhere else online quite like it?",
+"Whether you visit often or only when you need an in-depth answer, Wikipedia is here when you need it. Rising hardware costs make it more expensive to serve everyone, but with the help of those who support us, our nonprofit can still meet those costs. So if you believe Wikipedia is unique and worth protecting, please join them."
+]
+}
+},
+"B2627_120214_en6C_dsk_p1_lg_dsn": {
+"recurringFirst": {
+"gone": [
+"%amount-1%",
+"%amount-2%",
+"%amount-3%",
+"%amount-4%",
+"%amount-5%",
+"%amount-6%",
+"%amount-7%",
+"Other"
+],
+"new": [
+"Donate %amount-2% once",
+"Donate %amount-1% once",
+"Donate %amount-1% monthly",
+"Custom amount"
+]
+}
+},
+"B2627_120215_en6C_m_p1_lg_hdr": {
+"346": {
+"gone": [
+"Like public libraries and food banks, we exist to serve everyone, not profit from your attention. That's why we don't run ads or put knowledge behind a paywall. Wikipedia's here to satisfy your curiosity and give you the facts you need.",
+"Wikipedia is free to use, but not free to provide. An unprecedented rise in hardware costs is making the essential equipment needed to keep Wikipedia available to everyone much more expensive. Your donation helps our nonprofit meet those costs while keeping Wikipedia free and independent. Please donate today. Thank you."
+],
+"new": [
+"Like public libraries and food banks, we exist to serve everyone, not profit from your attention. In a world of doomscrolling and AI slop, Wikipedia is a quieter corner of the internet—where you can follow your curiosity without the distraction of ads or addictive algorithms. We hope you'll agree that this quieter space is worth defending.",
+"Wikipedia is free to use, but not free to provide. An unprecedented rise in hardware costs is making the essential equipment needed to keep Wikipedia available to everyone much more expensive. Your donation helps our nonprofit meet those costs while keeping Wikipedia free and independent. Please donate today."
+]
+}
+},
+"B2627_120216_en6C_m_p2_sm_txt": {
+"454": {
+"gone": [
+"We're sorry we've made several attempts to reach you. But it's %weekday%, %date%, and Wikipedia's had fewer new readers this year. Most supporters donate because Wikipedia is the internet we were promised: useful, totally free, and full of reliable, human-created knowledge. If you agree, please give %amount%."
+],
+"new": [
+"We're sorry we've made several attempts to reach you. But it's %weekday%, %date%, and Wikipedia's had fewer new readers this year. Most supporters donate because Wikipedia's a quiet space to satisfy their curiosity. No addictive algorithms, no paywalls, no slop–just human-created knowledge. If you agree, please give %amount%."
+]
+}
+},
+"B2627_120217_en6C_dsk_p2_sm_txt": {
+"230": {
+"gone": [
+"We're sorry we've made several attempts to reach you. It's %weekday%, %date%, and Wikipedia is seeing fewer readers this year so your visit means a lot. We don't take your attention for granted, but today we're asking you to give %amount% if you can. Many readers choose to donate because Wikipedia is useful, totally free, and full of reliable, human-created knowledge. Any contribution helps, whether it's %amount% or %amount-3%."
+],
+"new": [
+"We're sorry we've made several attempts to reach you. It's %weekday%, %date%, and Wikipedia is seeing fewer readers this year so your visit means a lot. We don't take your attention for granted, but we're asking you to give %amount% if you can. Many readers donate because Wikipedia's a quiet space. No addictive algorithms, no paywalls, no slop–just human-created knowledge. Any contribution helps, whether it's %amount% or %amount-3%."
+]
+}
+},
+"B2627_120217_en6C_m_p1_lg_txt": {
+"347": {
+"gone": [
+"Like public libraries and food banks, we exist to serve everyone, not profit from your attention. That's why we don't run ads or put knowledge behind a paywall. Wikipedia's here to satisfy your curiosity and give you the facts you need."
+],
+"new": [
+"Like public libraries and food banks, we exist to serve everyone, not profit from your attention. In a world of doomscrolling and AI slop, Wikipedia is a quieter corner of the internet—where you can follow your curiosity without the distraction of ads or addictive algorithms. We hope you'll agree that this quieter space is worth defending."
+]
+}
+},
+"B2627_120217_en6C_dsk_p1_lg_twn": {
+"freqFirstV2": {
+"gone": [
+"%amount-1%",
+"%amount-2%",
+"%amount-3%",
+"%amount-4%",
+"%amount-5%",
+"%amount-6%",
+"%amount-7%",
+"Other"
+],
+"new": [
+"Make a one-time donation",
+"Set up a monthly donation",
+"Set up a yearly donation"
+]
+}
+},
+"B2627_120314_en6C_dsk_p1_lg_txt": {
+"133": {
+"gone": [
+"{{{FR2015_translations,please-select-amount}}} (USD). The average donation in %country% is around %average%. Many first-time donors give less. If you've never given, all that matters is that you're choosing to stand up for free, open information. For that, you have our gratitude.",
+"The average donation in %country% is around %average%. Many first-time donors give less. If you've never given, all that matters is that you're choosing to stand up for free, open information. For that, you have our gratitude."
+],
+"new": [
+"{{{FR2015_translations,please-select-amount}}} (USD). Whether this is your first gift or you've given before, thank you for standing up for free, open information. The average gift in %country% is around %average%, but many first-time donors give less. Whatever you choose, you have our gratitude.",
+"Whether this is your first gift or you've given before, thank you for standing up for free, open information. The average gift in %country% is around %average%, but many first-time donors give less. Whatever you choose, you have our gratitude."
+]
+}
+},
+"B2627_120317_en6C_m_p1_lg_txt": {
+"348": {
+"gone": [
+"Wikipedia is free to use, but not free to provide. An unprecedented rise in hardware costs is making the essential equipment needed to keep Wikipedia available to everyone much more expensive. Your donation helps our nonprofit meet those costs while keeping Wikipedia free and independent. Please donate today. Thank you."
+],
+"new": [
+"Wikipedia is free to use, but not free to provide. An unprecedented rise in hardware costs is making the essential equipment needed to keep Wikipedia available to everyone much more expensive. Your donation helps our nonprofit meet those costs while keeping Wikipedia available for all. Please donate today. Thank you."
+]
+}
+},
+"B2627_120414_en6C_dsk_p1_lg_frq": {
+"animateHandwriting": {
+"gone": [],
+"new": []
+}
+},
+"B2627_120414_en6C_dsk_p2_sm_frq": {
+"animateHandwriting": {
+"gone": [],
+"new": []
+}
+},
+"B2627_120414_en6C_m_p1_lg_frq": {
+"animateHandwriting": {
+"gone": [],
+"new": []
+}
+},
+"B2627_120414_en6C_m_p2_sm_frq": {
+"animateHandwriting": {
+"gone": [],
+"new": []
+}
+},
+"B2627_120518_en6C_m_p1_lg_txt": {
+"349": {
+"gone": [
+"Thank you for visiting Wikipedia this %weekday%, %date%. This year, Wikipedia has seen fewer visitors and fewer new readers, so your visit today means a lot. You only had a small chance of seeing our message. We don't take your attention for granted, but today we're asking you to donate if you can."
+],
+"new": [
+"Thank you for visiting Wikipedia this %weekday%, %date%. This year, Wikipedia has seen fewer visitors and fewer new readers, so your visit today means a lot. You only had a small chance of seeing our message. We have just a few seconds to make our case for why you should donate, so here goes."
+]
+}
+},
+"B2627_120518_en6C_dsk_p1_lg_txt": {
+"134": {
+"gone": [
+"Thank you for visiting Wikipedia this %weekday%, %date%. This year, Wikipedia has seen fewer visitors and fewer new readers, so your visit today means a lot. You only had a small chance of seeing our message. We don't take your attention for granted, but today we're asking you to donate if you can."
+],
+"new": [
+"Thank you for visiting Wikipedia this %weekday%, %date%. This year, Wikipedia has seen fewer visitors and fewer new readers, so your visit today means a lot. You only had a small chance of seeing our message. We don't take your attention for granted, but today we're asking you to give back if you can."
+]
+}
+},
+"B2627_120518_en6C_m_p2_sm_txt": {
+"455": {
+"gone": [
+"We're sorry we've made several attempts to reach you. But it's %weekday%, %date%, and Wikipedia's had fewer new readers this year. Most supporters donate because Wikipedia is a quiet space to satisfy their curiosity. No addictive algorithms, no paywalls, no slop–just human-created knowledge. If you agree, please give %amount%."
+],
+"new": [
+"We're sorry we've been asking so often lately. But it's %weekday%, %date%, and Wikipedia's had fewer new readers this year. Most supporters donate because Wikipedia is a quiet space to satisfy their curiosity. No addictive algorithms, no paywalls, no slop–just human-created knowledge. If you agree, please give %amount%."
+]
+}
+},
+"B2627_120518_en6C_dsk_p2_sm_txt": {
+"231": {
+"gone": [
+"We're sorry we've made several attempts to reach you. It's %weekday%, %date%, and Wikipedia is seeing fewer readers this year so your visit means a lot. We don't take your attention for granted, but we're asking you to give %amount% if you can. Many readers donate because Wikipedia's a quiet space. No addictive algorithms, no paywalls, no slop–just human-created knowledge. Any contribution helps, whether it's %amount% or %amount-3%."
+],
+"new": [
+"We're sorry we've made several attempts to reach you. It's %weekday%, %date%, and Wikipedia has seen fewer readers in 2026 so your visit today means a lot. We don't take your attention for granted, but we're asking you to give %amount% if you can. Many readers donate because Wikipedia's a quiet space. No addictive algorithms, no paywalls, no slop–just human-created knowledge. Any contribution helps, whether it's %amount% or %amount-3%."
+]
+}
+},
+"B2627_120613_en6C_dsk_p1_lg_txt": {
+"135": {
+"gone": [
+"Thank you for visiting Wikipedia this %weekday%, %date%. This year, Wikipedia has seen fewer visitors and fewer new readers, so your visit today means a lot. You only had a small chance of seeing our message. We don't take your attention for granted, but today we're asking you to donate if you can."
+],
+"new": [
+"Thank you for visiting Wikipedia this %weekday%, %date%. This year, Wikipedia has seen fewer visitors and fewer new readers, so your visit today means a lot. You only had a small chance of seeing our message. We have just a few seconds to make our case for why you should donate, so here goes."
+]
+}
+},
+"B2627_120714_en6C_m_p1_lg_txt": {
+"350": {
+"gone": [
+"Thank you for visiting Wikipedia this %weekday%, %date%. This year, Wikipedia has seen fewer visitors and fewer new readers, so your visit today means a lot. You only had a small chance of seeing our message. We have just a few seconds to make our case for why you should donate, so here goes."
+],
+"new": [
+"Thank you for visiting Wikipedia this %weekday%, %date%. This year, because more people are relying on AI for answers, Wikipedia is seeing fewer visitors—and fewer new readers. You only had a small chance of seeing our message. We have just a few seconds to make our case for why you should donate, so here goes."
+]
+}
+},
+"B2627_120714_en6C_m_p2_sm_txt": {
+"456": {
+"gone": [
+"We're sorry we've made several attempts to reach you. But it's %weekday%, %date%, and Wikipedia's had fewer new readers this year. Most supporters donate because Wikipedia is a quiet space to satisfy their curiosity. No addictive algorithms, no paywalls, no slop–just human-created knowledge. If you agree, please give %amount%."
+],
+"new": [
+"As more people turn to AI for answers, fewer are visiting Wikipedia. Your visit this %weekday%, %date%, shows you value this incredible resource. Most supporters donate because Wikipedia is a quiet space to satisfy their curiosity. No addictive algorithms, no paywalls, no slop–just human-created knowledge. If you agree, please give %amount%."
+]
+}
+},
+"B2627_120714_en6C_dsk_p2_sm_txt": {
+"232": {
+"gone": [
+"We're sorry we've made several attempts to reach you. It's %weekday%, %date%, and Wikipedia is seeing fewer readers this year so your visit means a lot. We don't take your attention for granted, but we're asking you to give %amount% if you can. Many readers donate because Wikipedia's a quiet space. No addictive algorithms, no paywalls, no slop–just human-created knowledge. Any contribution helps, whether it's %amount% or %amount-3%."
+],
+"new": [
+"We're sorry we've made several attempts to reach you. It's %weekday%, %date%, and Wikipedia is seeing fewer readers this year so your visit means a lot. We don't take your attention for granted, but we're asking you to give %amount% if you can. Many readers become supporters because Wikipedia's a quiet space. No addictive algorithms, no paywalls, no slop–just human-created knowledge. Any contribution helps, whether it's %amount% or %amount-3%."
+]
+}
+},
+"B2627_120714_en6C_dsk_p1_lg_txt": {
+"136": {
+"gone": [
+"Thank you for visiting Wikipedia this %weekday%, %date%. This year, Wikipedia has seen fewer visitors and fewer new readers, so your visit today means a lot. You only had a small chance of seeing our message. We have just a few seconds to make our case for why you should donate, so here goes."
+],
+"new": [
+"Thank you for visiting Wikipedia this %weekday%, %date%. As more people turn to AI, Wikipedia has seen fewer visitors and fewer new readers. Your visit shows people still value this quiet space and we don't take that for granted. We have just a few seconds to make our case for why you should donate, so here goes."
+]
+}
+},
+"B2627_120717_en6C_m_p2_sm_txt": {
+"457": {
+"gone": [
+"We're sorry we've made several attempts to reach you. But it's %weekday%, %date%, and Wikipedia's had fewer new readers this year. Most supporters donate because Wikipedia is a quiet space to satisfy their curiosity. No addictive algorithms, no paywalls, no slop–just human-created knowledge. If you agree, please give %amount%."
+],
+"new": [
+"We're sorry we've made several attempts to reach you. This year, more people are relying on AI and Wikipedia is seeing fewer visitors—and fewer new readers. Most supporters donate because Wikipedia is a quiet space. No addictive algorithms, no paywalls, no slop–just human-created knowledge. If you agree, please give %amount%."
+]
+}
+},
+"B2627_120719_en6C_dsk_p1_lg_txt": {
+"137": {
+"gone": [
+"Thank you for visiting Wikipedia this %weekday%, %date%. This year, Wikipedia has seen fewer visitors and fewer new readers, so your visit today means a lot. You only had a small chance of seeing our message. We have just a few seconds to make our case for why you should donate, so here goes."
+],
+"new": [
+"Thank you for visiting Wikipedia this %weekday%, %date%. This year, because more people are relying on AI for answers, Wikipedia is seeing fewer visitors—and fewer new readers. You only had a small chance of seeing our message. We have just a few seconds to make our case for why you should donate, so here goes."
+]
+}
+},
+"B2627_120719_en6C_m_p1_lg_txt": {
+"351": {
+"gone": [
+"Wikipedia is free to use, but not free to provide. An unprecedented rise in hardware costs is making the essential equipment needed to keep Wikipedia available to everyone much more expensive. Your donation helps our nonprofit meet those costs while keeping Wikipedia free and independent. Please donate today. Thank you."
+],
+"new": [
+"Wikipedia is free to use, but not free to provide. An unprecedented rise in hardware costs is making the essential equipment needed to keep Wikipedia available to everyone much more expensive. Your donation helps our nonprofit meet those costs and keeps Wikipedia thriving. Please donate today. Thank you."
+]
+}
+},
+"B2627_120814_en6C_m_p1_lg_txt": {
+"352": {
+"gone": [
+"Thank you for visiting Wikipedia this %weekday%, %date%. This year, because more people are relying on AI for answers, Wikipedia is seeing fewer visitors—and fewer new readers. You only had a small chance of seeing our message. We have just a few seconds to make our case for why you should donate, so here goes."
+],
+"new": [
+"The fact that you're on Wikipedia matters this %weekday%, %date%, and you're in a smaller group than you may realize. This year, because more people are relying on AI for answers, Wikipedia is seeing fewer visitors—and fewer new readers. We have just a few seconds to make our case for why you should donate, so here goes."
+]
+}
+},
+"B2627_120814_en6C_m_p2_sm_txt": {
+"458": {
+"gone": [
+"We're sorry we've made several attempts to reach you. But it's %weekday%, %date%, and Wikipedia's had fewer new readers this year. Most supporters donate because Wikipedia is a quiet space to satisfy their curiosity. No addictive algorithms, no paywalls, no slop–just human-created knowledge. If you agree, please give %amount%."
+],
+"new": [
+"Thank you for visiting Wikipedia this %weekday%, %date%. This year, because more people are relying on AI, Wikipedia is seeing fewer visitors—and fewer new readers. Most supporters donate because Wikipedia is a quiet space. No addictive algorithms, no paywalls, no slop–just human-created knowledge. If you agree, please give %amount%."
+]
+}
+},
+"B2627_120815_en6C_m_p2_sm_txt": {
+"459": {
+"gone": [
+"Your donation isn't just supporting a website; it's investing in the world's largest collaborative project of human intelligence—written by humans, for humans. Please join the small percentage of readers who give what they can to help keep Wikipedia strong and growing. Thank you."
+],
+"new": [
+"The average donation in %country% is around %average%. Many first-time donors give less. If you've never given, all that matters is that you're choosing to stand up for free, open information. For that, you have our gratitude. Thank you."
+]
+}
+},
+"B2627_120815_en6C_dsk_p1_lg_txt": {
+"138": {
+"gone": [
+"Wikipedia is free to use, but not free to provide. An unprecedented rise in hardware costs is making the essential equipment needed to keep Wikipedia available to everyone much more expensive. Your donation helps our nonprofit meet those costs. Please donate today. Thank you."
+],
+"new": [
+"Wikipedia is free to use, but not free to provide. An unprecedented rise in hardware costs is making the essential equipment needed to keep Wikipedia available to everyone much more expensive. Your donation helps our nonprofit meet those costs and ensures we're prepared for the future. Please donate today. Thank you."
+]
+}
+},
+"B2627_120817_en6C_dsk_p2_sm_txt": {
+"233": {
+"gone": [
+"Your donation isn't just supporting a website; it's investing in the world's largest collaborative project of human intelligence—written by humans, for humans. Please join the small percentage of readers who give what they can to help keep Wikipedia strong and growing. Thank you."
+],
+"new": [
+"The average donation in %country% is around %average%. Many first-time donors give less. If you've never given, all that matters is that you're choosing to stand up for free, open information. For that, you have our gratitude."
+]
+}
+},
+"B2627_120820_en6C_m_p1_lg_txt": {
+"353": {
+"gone": [
+"Wikipedia is free to use, but not free to provide. An unprecedented rise in hardware costs is making the essential equipment needed to keep Wikipedia available to everyone much more expensive. Your donation helps our nonprofit meet those costs and keeps Wikipedia thriving. Please donate today. Thank you."
+],
+"new": [
+"Wikipedia is free to use, but not free to provide. An unprecedented rise in hardware costs is making the essential equipment needed to keep Wikipedia available to everyone much more expensive. Your donation helps our nonprofit meet those costs and prepare for the future. Please donate today. Thank you."
+]
+}
+},
+"B2627_120914_en6C_dsk_p1_lg_txt": {
+"139": {
+"gone": [
+"Thank you for visiting Wikipedia this %weekday%, %date%. This year, because more people are relying on AI for answers, Wikipedia is seeing fewer visitors—and fewer new readers. You only had a small chance of seeing our message. We have just a few seconds to make our case for why you should donate, so here goes."
+],
+"new": [
+"Thank you for visiting Wikipedia this %weekday%, %date%. This year, because more people are relying on AI for answers, Wikipedia is seeing fewer visitors—and fewer new readers. Whether you visit often or only when searching for an in-depth answer, Wikipedia's always here thanks to people who give what they can. Today we're asking if you'll be one of them."
+]
+}
+},
+"B2627_120914_en6C_m_p1_lg_txt": {
+"354": {
+"gone": [
+"Like public libraries and food banks, we exist to serve everyone, not profit from your attention. That's why we don't run ads here or put knowledge behind a paywall. Wikipedia's here to satisfy your curiosity and give you the facts you need."
+],
+"new": [
+"Maybe you're excited by how fast the online world is changing. Maybe you're concerned—or maybe it's a mix of both. Wherever you stand, we want to remind and reassure you of Wikipedia’s priority: to share knowledge created by humans, for humans."
+]
+}
+},
+"B2627_120915_en6C_dsk_p2_sm_txt": {
+"234": {
+"gone": [
+"We're sorry we've made several attempts to reach you. It's %weekday%, %date%, and Wikipedia is seeing fewer readers this year so your visit means a lot. We don't take your attention for granted, but we're asking you to give %amount% if you can. Many readers donate because Wikipedia's a quiet space. No addictive algorithms, no paywalls, no slop–just human-created knowledge. Any contribution helps, whether it's %amount% or %amount-3%."
+],
+"new": [
+"We're sorry we've made several attempts to reach you. It's %weekday%, %date%, and Wikipedia is seeing fewer readers this year so your visit means a lot. We hope you'll agree that Wikipedia feels different to the rest of the internet. It's a space to satisfy your curiosity and find the facts you need–no addictive algorithms, no paywalls, no slop–just human-created knowledge. Your donation helps, whether it's %amount% or %amount-3%."
+]
+}
+},
+"B2627_120916_en6C_m_p1_lg_txt": {
+"355": {
+"gone": [
+"Like public libraries and food banks, we exist to serve everyone, not profit from your attention. That's why we don't run ads here or put knowledge behind a paywall. Wikipedia's here to satisfy your curiosity and give you the facts you need."
+],
+"new": [
+"The internet is changing, but our goal is still the same: to share knowledge created by humans, for humans. That's why we don't run ads here or put knowledge behind a paywall. Wikipedia's here to satisfy your curiosity and give you the facts you need."
+]
+}
+},
+"B2627_120915_en6C_m_p2_sm_txt": {
+"460": {
+"gone": [
+"We're sorry we've made several attempts to reach you. But it's %weekday%, %date%, and Wikipedia's had fewer new readers this year. Most supporters donate because Wikipedia is a quiet space to satisfy their curiosity. No addictive algorithms, no paywalls, no slop–just human-created knowledge. If you agree, please give %amount%."
+],
+"new": [
+"We're sorry we've made several attempts to reach you. But it's %weekday%, %date%, and Wikipedia's had fewer new readers this year. The internet is changing, but Wikipedia is still a quiet space. No addictive algorithms, no paywalls, no slop–just human-created knowledge. If you agree, please give %amount%."
+]
+}
+},
+"B2627_120919_en6C_dsk_p1_lg_dsn": {
+"formIconHeart": {
+"gone": [
+"%amount-3%"
+],
+"new": [
+"💝 %amount-3%"
+]
+}
+},
+"B2627_121014_en6C_dsk_p2_sm_dsn": {
+"formIconHeart": {
+"gone": [],
+"new": []
+}
+},
+"B2627_121014_en6C_m_p1_lg_dsn": {
+"formIconHeart": {
+"gone": [
+"%amount-2%"
+],
+"new": [
+"💝 %amount-2%"
+]
+}
+},
+"B2627_121015_en6C_m_p2_sm_txt": {
+"461": {
+"gone": [
+"We're sorry we've made several attempts to reach you. But it's %weekday%, %date%, and Wikipedia's had fewer new readers this year. Most supporters donate because Wikipedia is a quiet space to satisfy their curiosity. No addictive algorithms, no paywalls, no slop–just human-created knowledge. If you agree, please give %amount%."
+],
+"new": [
+"We're sorry we've made several attempts to reach you. But it's %weekday%, %date%, and Wikipedia's had fewer new readers this year. Many supporters make their first donation because Wikipedia is a quiet space. No addictive algorithms, no paywalls, no slop–just human-created knowledge. If you agree, please give %amount%."
+]
+}
+},
+"B2627_121021_en6C_m_p1_lg_dsn": {
+"formIconHeart": {
+"gone": [
+"%amount-3%"
+],
+"new": [
+"💝 %amount-3%"
+]
+}
+},
+"B2627_121113_en6C_m_p2_sm_dsn": {
+"formIconHeart": {
+"gone": [],
+"new": []
+}
+},
+"B2627_121414_en6C_dsk_p1_lg_fix": {
+"140": {
+"gone": [
+"Sorry to interrupt, but we can't show this to everyone. In fact, only a small fraction will see it. Please, donate %amount%."
+],
+"new": [
+"We don't take your attention for granted, but we're asking you to donate %amount% this %weekday% if you can. Thank you."
+]
+}
+},
+"B2627_121414_en6C_m_p1_lg_fix": {
+"356": {
+"gone": [
+"We rely on readers who give what they can to keep Wikipedia thriving. This %weekday%, we ask you to join the 2% of readers who give. If everyone reading this right now gave just %amount%, we'd reach our goal quickly. %amount% is all we ask.",
+"This %weekday%, we ask you to join the 2% of readers who give. If everyone reading this right now gave just %amount%, we'd reach our goal quickly. %amount% is all we ask."
+],
+"new": [
+"Please donate %amount% this %weekday%. Your donation today makes you part of a small community of people who sustain Wikipedia with what they can. Thank you.",
+"Your donation today makes you part of a small community of people who sustain Wikipedia with what they can. Thank you."
+]
+}
+},
+"B2627_121416_en6C_dsk_p2_sm_twn": {
+"236": {
+"gone": [
+"We're sorry we've made several attempts to reach you. It's %weekday%, %date%, and Wikipedia is seeing fewer readers this year so your visit means a lot. We don't take your attention for granted, but we're asking you to give %amount% if you can. Many readers donate because Wikipedia is a quiet space. No addictive algorithms, no paywalls, no slop–just human-created knowledge. Any contribution helps, whether it's %amount% or %amount-3%."
+],
+"new": [
+"We're sorry we've made several attempts to reach you. It's %weekday%, %date%, and Wikipedia is seeing fewer readers this year so your visit means a lot. We don't take your attention for granted, but we're asking you to donate today if you can. Many readers donate because Wikipedia is a quiet space. No addictive algorithms, no paywalls, no slop–just human-created knowledge. Any contribution helps, whether it's %amount% or %amount-3%."
+]
+}
+},
+"B2627_121417_en6C_m_p2_sm_acr": {
+"462": {
+"gone": [
+"We're sorry we've made several attempts to reach you. But it's %weekday%, %date%, and Wikipedia's had fewer new readers this year. Most supporters donate because Wikipedia is a quiet space to satisfy their curiosity. No addictive algorithms, no paywalls, no slop–just human-created knowledge. If you agree, please give %amount%."
+],
+"new": [
+"We're sorry we've made several attempts to reach you. But it's %weekday%, %date%, and Wikipedia's had fewer new readers this year. Most supporters donate because Wikipedia is a quiet space. No addictive algorithms, no paywalls, no slop–just human-created knowledge. If you agree, please give what you can today."
+]
+}
+},
+"B2627_121514_en6C_dsk_p1_lg_fix": {
+"141": {
+"gone": [
+"Sorry to interrupt, but we can't show this to everyone. In fact, only a small fraction will see it. Please, donate %amount%."
+],
+"new": [
+"Please donate %amount% this %weekday%. Join the small community of supporters who sustain Wikipedia. Thank you.",
+"Please donate %amount% this %weekday%."
+]
+}
+},
+"B2627_121514_en6C_dsk_p2_sm_fix": {
+"237": {
+"gone": [
+"Please donate %amount% this %weekday%. We know there are plenty of nonprofits worthy of your support. We wanted to remind you that Wikipedia is one of them."
+],
+"new": [
+"Please donate this %weekday% if you can. We know there are plenty of nonprofits worthy of your support. We wanted to remind you that Wikipedia is one of them."
+]
+}
+},
+"B2627_121514_en6C_m_p1_lg_txt": {
+"357": {
+"gone": [
+"Thank you for visiting Wikipedia this %weekday%, %date%. This year, because more people are relying on AI for answers, Wikipedia is seeing fewer visitors—and fewer new readers. You only had a small chance of seeing our message. We have just a few seconds to make our case for why you should donate, so here goes."
+],
+"new": [
+"Thank you for visiting Wikipedia this %weekday%, %date%. This year, because more people are relying on AI for answers, Wikipedia is seeing fewer visitors—and fewer new readers. We have just a few seconds to make our case for why you should donate, so here goes."
+]
+}
+},
+"B2627_121514_en6C_m_p2_sm_fix": {
+"463": {
+"gone": [
+"Please donate %amount% today."
+],
+"new": [
+"Please donate %amount% this %weekday%."
+]
+}
+},
+"B2627_121613_en6C_dsk_p1_lg_frm": {
+"NoAmount1": {
+"gone": [
+"%amount-1%",
+"3"
+],
+"new": []
+}
+},
+"B2627_121614_en6C_m_p1_lg_dsn": {
+"imageInBanner": {
+"gone": [
+"{{{FR2015_translations,legal-non-us}}} {{{FR2015_translations,legal-us}}} {{{FR2015_translations,legal-nl}}} {{{FR2015_translations,recurring-details}}}"
+],
+"new": [
+"{{{FR2015_translations,legal-non-us}}} {{{FR2015_translations,legal-us}}} {{{FR2015_translations,legal-nl}}} {{{FR2015_translations,recurring-details}}} Mini Wikipedia globe at the Wikimedia Foundation offices, San Francisco, California by Lane Hartwell on behalf of the Wikimedia Foundation is licensed under CC BY SA 3.0",
+"Mini Wikipedia globe at the Wikimedia Foundation offices, San Francisco, California by Lane Hartwell on behalf of the Wikimedia Foundation is licensed under CC BY SA 3.0",
+"Mini Wikipedia globe at the Wikimedia Foundation offices, San Francisco, California",
+"CC BY SA 3.0"
+]
+}
+},
+"B2627_121614_en6C_dsk_p2_sm_txt": {
+"238": {
+"gone": [
+"We're sorry we've made several attempts to reach you. It's %weekday%, %date%, and Wikipedia is seeing fewer readers this year so your visit means a lot. We don't take your attention for granted, but we're asking you to give %amount% if you can. Many readers donate because Wikipedia is a quiet space. No addictive algorithms, no paywalls, no slop–just human-created knowledge. Any contribution helps, whether it's %amount% or %amount-3%."
+],
+"new": [
+"We're sorry we've made several attempts to reach you. It's %weekday%, %date%, and Wikipedia is seeing fewer readers this year so your visit means a lot. As things change, our goal is still the same: share knowledge created by humans, for humans. Many readers donate because Wikipedia is a quiet space. No addictive algorithms, no paywalls, no slop–just human-created knowledge. Any contribution helps, whether it's %amount% or %amount-3%."
+]
+}
+},
+"B2627_121617_en6C_m_p1_lg_dsn": {
+"giftEmojiButton": {
+"gone": [
+"💝 %amount-3%"
+],
+"new": [
+"🎁 %amount-3%"
+]
+}
+},
+"B2627_121619_en6C_m_p2_sm_txt": {
+"464": {
+"gone": [
+"We're sorry we've made several attempts to reach you. But it's %weekday%, %date%, and Wikipedia has had fewer new readers this year. Most supporters donate because Wikipedia is a quiet space to satisfy their curiosity. No addictive algorithms, no paywalls, no slop–just human-created knowledge. If you agree, please give %amount%."
+],
+"new": [
+"We're sorry we've made several attempts to reach you. But it's %weekday%, %date%, and Wikipedia has had fewer new readers this year. Most supporters donate because Wikipedia is a quiet space. No addictive algorithms, no paywalls, no slop–just human-created knowledge. If you agree, please give %amount%."
+]
+}
+},
+"B2627_121619_en6C_dsk_p1_lg_fix": {
+"142": {
+"gone": [
+"Sorry to interrupt, but we can't show this to everyone. In fact, only a small fraction will see it. Please, donate %amount%."
+],
+"new": [
+"Please donate %amount% this %weekday%. We know there are plenty of nonprofits worthy of your support. Wikipedia is one of them.",
+"Please donate %amount% this %weekday%."
+]
+}
+},
+"B2627_121713_en6C_dsk_p1_lg_amt": {
+"amt1Is5": {
+"gone": [],
+"new": []
+}
+},
+"B2627_121713_en6C_dsk_p2_sm_txt": {
+"239": {
+"gone": [
+"Your donation isn't just supporting a website; it's investing in the world's largest collaborative project of human intelligence—written by humans, for humans. Please join the small percentage of readers who give what they can to help keep Wikipedia strong and growing. Thank you."
+],
+"new": [
+"We hope you'll agree that Wikipedia feels different to the rest of the internet. It's a space to satisfy your curiosity and find the facts you need. Like public libraries and food banks, it exists to serve everyone, not profit from your attention. Please help keep it growing."
+]
+}
+},
+"B2627_121716_en6C_dsk_p1_lg_pwk": {
+"combo": {
+"gone": [],
+"new": []
+}
+},
+"B2627_121713_en6C_m_p1_lg_txt": {
+"358": {
+"gone": [],
+"new": [
+"%date%: An important update for readers %in-country%. %date%: An important update for donors %in-country%.",
+"%date%: An important update for donors %in-country%."
+]
+}
+},
+"B2627_121716_en6C_dsk_p2_sm_pwk": {
+"combo": {
+"gone": [],
+"new": []
+}
+},
+"B2627_121716_en6C_m_p1_lg_pwk": {
+"combo": {
+"gone": [],
+"new": []
+}
+},
+"B2627_121716_en6C_m_p2_sm_pwk": {
+"combo": {
+"gone": [],
+"new": []
+}
+},
+"B2627_121718_en6C_m_p2_sm_txt": {
+"465": {
+"gone": [
+"We're sorry we've made several attempts to reach you. But it's %weekday%, %date%, and Wikipedia has had fewer new readers this year. Most supporters donate because Wikipedia is a quiet space. No addictive algorithms, no paywalls, no slop–just human-created knowledge. If you agree, please give %amount%."
+],
+"new": [
+"We're sorry we've made several attempts to reach you. But it's %weekday%, %date%, and right now, many profit-driven tech companies want to monetize your access to reliable information. If you believe the world still needs a place like Wikipedia—human-created, no addictive algorithms, no paywalls—please support its future. Donate %amount% today."
+]
+}
+},
+"B2627_121718_en6C_dsk_p1_lg_txt": {
+"143": {
+"gone": [
+"Like public libraries and food banks, we exist to serve everyone, not profit from your attention. That's why we don't run ads here or put knowledge behind a paywall. Wikipedia is here to satisfy your curiosity and give you the facts you need."
+],
+"new": [
+"The internet is changing, but our goal is still the same: share knowledge created by humans, for humans. That's why we don't run ads here or put knowledge behind a paywall. Wikipedia is here to satisfy your curiosity and give you the facts you need."
+]
+}
+},
+"B2627_121814_en6C_dsk_p1_lg_txt": {
+"144": {
+"gone": [
+"{{{FR2015_translations,no-maybe-later}}}",
+"{{{FR2015_translations,yes-donate-now}}}"
+],
+"new": [
+"Maybe later",
+"Give %amount%"
+]
+}
+},
+"B2627_121814_en6C_m_p2_sm_bkg": {
+"aquaSplashBg": {
+"gone": [],
+"new": []
+}
+},
+"B2627_121814_en6C_m_p1_lg_txt": {
+"359": {
+"gone": [
+"Thank you for visiting Wikipedia this %weekday%, %date%. This year, because more people are relying on AI for answers, Wikipedia is seeing fewer visitors—and fewer new readers. You only had a small chance of seeing our message. We have just a few seconds to make our case for why you should donate, so here goes."
+],
+"new": [
+"Thank you for visiting Wikipedia this %weekday%, %date%. This year, because more people are relying on AI for answers, Wikipedia is seeing fewer visitors—and fewer new readers. Not everyone will see our message, so your visit means a lot. We have just a few seconds to make our case for why you should donate, so here goes."
+]
+}
+},
+"B2627_121815_en6C_dsk_p2_sm_bkg": {
+"aquaSplashBg": {
+"gone": [],
+"new": []
+}
+},
+"B2627_122114_en6C_m_p1_lg_txt": {
+"359A": {
+"gone": [
+"Thank you for visiting Wikipedia this %weekday%, %date%. This year, because more people are relying on AI for answers, Wikipedia is seeing fewer visitors—and fewer new readers. You only had a small chance of seeing our message. We have just a few seconds to make our case for why you should donate, so here goes."
+],
+"new": [
+"Thank you for being a supporter and for visiting Wikipedia this %weekday%, %date%. This year, because more people are relying on AI for answers, Wikipedia is seeing fewer visitors—and fewer new readers. You only had a small chance of seeing our message. We have just a few seconds to make our case for why you should donate, so here goes.",
+"being a supporter and for"
+]
+},
+"359B": {
+"gone": [],
+"new": [
+"Thank you for being a supporter and for visiting Wikipedia this %weekday%, %date%. This year, because more people are relying on AI for answers, Wikipedia is seeing fewer visitors—and fewer new readers. Most of our funding comes from donors like yourself and we have just a few seconds to make our case for why you should donate again, so here goes."
+]
+},
+"359C": {
+"gone": [],
+"new": [
+"Thank you for being a supporter and for visiting Wikipedia this %weekday%, %date%. This year, because more people are relying on AI for answers, Wikipedia is seeing fewer visitors—and fewer new readers. Most of our funding comes from donors like yourself and we have just a few seconds to make our case for why you should donate again, so here goes.",
+"Wikipedia is free to use, but not free to provide. An unprecedented rise in hardware costs is making the essential equipment needed to keep Wikipedia available to everyone much more expensive. Your renewed support will help our nonprofit meet those costs and keep Wikipedia thriving. Please donate. Thank you."
+]
+}
+},
+"B2627_122115_en6C_dsk_p1_lg_txt": {
+"145A": {
+"gone": [
+"Thank you for visiting Wikipedia this %weekday%, %date%. This year, because more people are relying on AI for answers, Wikipedia is seeing fewer visitors—and fewer new readers. You only had a small chance of seeing our message. We have just a few seconds to make our case for why you should donate, so here goes."
+],
+"new": [
+"Thank you for visiting Wikipedia this %weekday%, %date%. This year, because more people are relying on AI for answers, Wikipedia is seeing fewer visitors—and fewer new readers. That means fewer people will see our message. We have just a few seconds to make our case for why you should donate, so here goes."
+]
+},
+"145B": {
+"gone": [
+"Thank you for visiting Wikipedia this %weekday%, %date%. This year, because more people are relying on AI for answers, Wikipedia is seeing fewer visitors—and fewer new readers. You only had a small chance of seeing our message. We have just a few seconds to make our case for why you should donate, so here goes."
+],
+"new": [
+"Thank you for visiting Wikipedia this %weekday%, %date%. This year, because more people are relying on AI for answers, Wikipedia is seeing fewer visitors—and fewer new readers. With fewer people seeing our message, your visit means a lot. We have just a few seconds to make our case for why you should donate, so here goes."
+]
+},
+"145C": {
+"gone": [
+"Thank you for visiting Wikipedia this %weekday%, %date%. This year, because more people are relying on AI for answers, Wikipedia is seeing fewer visitors—and fewer new readers. You only had a small chance of seeing our message. We have just a few seconds to make our case for why you should donate, so here goes."
+],
+"new": [
+"Thank you for visiting Wikipedia this %weekday%, %date%. This year, because more people are relying on AI for answers, Wikipedia is seeing fewer visitors—and fewer new readers. We can't show this message to everyone, and have just a few seconds to make our case for why you should donate, so here goes."
+]
+}
+},
+"B2627_122115_en6C_dsk_p2_sm_txt": {
+"240": {
+"gone": [
+"We're sorry we've made several attempts to reach you. It's %weekday%, %date%, and Wikipedia is seeing fewer readers this year so your visit means a lot. We don't take your attention for granted, but we're asking you to give %amount% if you can. Many readers donate because Wikipedia is a quiet space. No addictive algorithms, no paywalls, no slop–just human-created knowledge. Any contribution helps, whether it's %amount% or %amount-3%."
+],
+"new": [
+"We're sorry we've made several attempts to reach you. It's %weekday%, %date%, and Wikipedia is seeing fewer readers this year so your visit means a lot. We don't take your attention for granted, but we're asking you to give %amount% if you can. Many readers donate because Wikipedia is a quiet space filled with human-created knowledge. Addictive algorithms, paywalls, and slop have no home here. Any contribution helps, whether it's %amount% or %amount-3%."
+]
+}
+},
+"B2627_122213_en6C_m_p2_sm_txt": {
+"466": {
+"gone": [
+"We're sorry we've made several attempts to reach you. But it's %weekday%, %date%, and Wikipedia has had fewer new readers this year. Most supporters donate because Wikipedia is a quiet space. No addictive algorithms, no paywalls, no slop–just human-created knowledge. If you agree, please give %amount%."
+],
+"new": [
+"We're sorry we've made several attempts to reach you. But it's %weekday%, %date%, and Wikipedia has had fewer new readers this year. Most supporters donate because Wikipedia is a quiet space filled with human-created knowledge. Addictive algorithms, paywalls, and slop have no home here. If you agree, please give %amount%."
+]
+}
+},
+"B2627_122214_en6C_dsk_p1_lg_txt": {
+"146": {
+"gone": [
+"Thank you for visiting Wikipedia this %weekday%, %date%. This year, because more people are relying on AI for answers, Wikipedia is seeing fewer visitors—and fewer new readers. You only had a small chance of seeing our message. We have just a few seconds to make our case for why you should donate, so here goes."
+],
+"new": [
+"Thank you for visiting Wikipedia this %weekday%, %date%. This year, because more people are relying on AI for answers, Wikipedia is seeing fewer visitors—and fewer new readers. Not everyone will see our message, so your visit means a lot. We have just a few seconds to make our case for why you should donate, so here goes."
+]
+}
+},
+"B2627_122218_en6C_m_p1_lg_txt": {
+"360": {
+"gone": [
+"The internet is changing, but our goal is still the same: to share knowledge created by humans, for humans. That's why we don't run ads here or put knowledge behind a paywall. Wikipedia is here to satisfy your curiosity and give you the facts you need."
+],
+"new": [
+"The internet is changing, but our goal is still the same: to share knowledge created by humans, for humans. That's why you won't find addictive algorithms, paywalls, or slop on Wikipedia. It's a quiet space to follow your curiosity and find the facts you need."
+]
+}
+},
+"B2627_122313_en6C_dsk_p1_lg_txt": {
+"147": {
+"gone": [
+"Thank you for visiting Wikipedia this %weekday%, %date%. This year, because more people are relying on AI for answers, Wikipedia is seeing fewer visitors—and fewer new readers. You only had a small chance of seeing our message. We have just a few seconds to make our case for why you should donate, so here goes."
+],
+"new": [
+"Thank you for visiting Wikipedia this %weekday%, %date%. This year, because more people are relying on AI for answers, Wikipedia is seeing fewer visitors—and fewer new readers. There was a chance you wouldn't see our message. We have just a few seconds to make our case for why you should donate, so here goes."
+]
+}
+},
+"B2627_122313_en6C_m_p1_lg_txt": {
+"361": {
+"gone": [
+"Thank you for visiting Wikipedia this %weekday%, %date%. This year, because more people are relying on AI for answers, Wikipedia is seeing fewer visitors—and fewer new readers. You only had a small chance of seeing our message. We have just a few seconds to make our case for why you should donate, so here goes."
+],
+"new": [
+"Thank you for visiting Wikipedia this %weekday%, %date%. This year, because more people are relying on AI for answers, Wikipedia is seeing fewer visitors—and fewer new readers. Not everyone will see this messsage. We have just a few seconds to make our case for why you should donate, so here goes."
+]
+}
+},
+"B2627_122318_en6C_dsk_p1_lg_txt": {
+"148": {
+"gone": [
+"Thank you for visiting Wikipedia this %weekday%, %date%. This year, because more people are relying on AI for answers, Wikipedia is seeing fewer visitors—and fewer new readers. You only had a small chance of seeing our message. We have just a few seconds to make our case for why you should donate, so here goes."
+],
+"new": [
+"Thank you for visiting Wikipedia this %weekday%, %date%. This year, because more people are relying on AI for answers, Wikipedia is seeing fewer visitors—and fewer new readers. Not everyone will see this message. We have just a few seconds to make our case for why you should donate, so here goes."
+]
+}
+}
+}

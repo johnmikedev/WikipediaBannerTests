@@ -1,0 +1,270 @@
+started,hour,banner,kind,code,versions_tried,versions,what,was,now
+2026-07-15,16,Large desktop,Donation form,frm,3,dialogForm dialogForm_7amt dialogForm_amt1Other,Donation form in a pop-up,,
+2026-07-15,16,Large mobile,Design,dsn,1,jimmage,A new photo beside the appeal,,
+2026-07-15,16,Small desktop,Wording,txt,1,206,,you.,"out again, but it's important you see this."
+2026-07-15,16,Small mobile,Headline,hdr,3,409A 409B 409C,,Knowledge is human.,This is a crucial moment.
+2026-07-15,18,Small desktop,Wording,txt,1,207,,"nonprofit, not by a billionaire.","Wikipedia, not a billionaire."
+2026-07-15,18,Small mobile,Wording,txt,1,410,,you because fewer people,you because Wikipedia's had fewer visitors
+2026-07-16,13,Large mobile,Donation form,frm,1,dialogForm,Donation form in a pop-up,,
+2026-07-17,13,Small mobile,Wording,txt,1,411,,you because,"you. But it's [day], [date], and"
+2026-07-17,17,Large mobile,Design,dsn,1,preferredAmount,One amount marked as preferred,,
+2026-07-22,14,Small desktop,Background colour,bkg,3,bgColorAqua bgColorPeach bgColorRose,"Three background colours: aqua, peach and rose",,
+2026-07-22,14,Small mobile,Background colour,bkg,3,bgColorAqua bgColorPeach bgColorRose,"Three background colours: aqua, peach and rose",,
+2026-07-27,14,Small mobile,Wording,txt,1,412,,supporters this year. So,"supporters, so"
+2026-07-28,16,Large desktop,Monthly or yearly gifts,cvt,1,prePaymentMCUpdate,Reworded offer to give monthly,,
+2026-07-28,16,Large mobile,Monthly or yearly gifts,cvt,1,prePaymentMCUpdate,Reworded offer to give monthly,,
+2026-07-28,16,Small desktop,Monthly or yearly gifts,cvt,1,prePaymentMCUpdate,Reworded offer to give monthly,,
+2026-07-28,16,Small mobile,Monthly or yearly gifts,cvt,1,prePaymentMCUpdate,Reworded offer to give monthly,,
+2026-08-03,19,Large mobile,Design,dsn,1,sheetalImage,A new photo beside the appeal,,
+2026-08-04,13,Large desktop,Donation form,frm,1,dialogForm_7amt,Donation form in a pop-up,,
+2026-08-04,13,Small desktop,Donation form,frm,1,freqFirst,Pick how often before how much,,
+2026-08-04,13,Small mobile,Donation form,frm,1,freqFirst,Pick how often before how much,,
+2026-08-04,15,Large mobile,Donation form,frm,1,matchaDialog,Donation form in a green pop-up,,
+2026-08-05,15,Large mobile,Design,dsn,1,ericaImage,A new photo beside the appeal,,
+2026-08-05,20,Large mobile,Design,dsn,1,graphicImage,A drawing in place of the photo,,
+2026-08-06,13,Large desktop,Design,dsn,1,designSystem,Restyled to match Wikipedia,,
+2026-08-06,14,Large mobile,Design,dsn,1,matchaDialogv2,A new style for the pop-up,,
+2026-08-06,14,Small mobile,Design,dsn,1,dialogPeach,Pop-up in peach,,
+2026-08-07,13,Large desktop,Monthly or yearly gifts,frq,1,monthlyPitchVariant,A nudge towards monthly gifts,,
+2026-08-07,13,Large mobile,Monthly or yearly gifts,frq,1,monthlyPitchVariant,A nudge towards monthly gifts,,
+2026-08-07,13,Small desktop,Design,dsn,1,dialogPeachLighter,Pop-up in lighter peach,,
+2026-08-07,15,Small mobile,Design,dsn,1,dialogPeachLighter,Pop-up in lighter peach,,
+2026-08-11,20,Small mobile,Button,cta,1,413,,,"You're choosing to stand up for free, open information. Thank you."
+2026-08-12,12,Large desktop,Other,twn,1,111,,"In other words, it's still",Wikipedia's here to satisfy your curiosity and give you
+2026-08-12,12,Large mobile,Wording,txt,1,313,,We hope that Wikipedia's given you at least $2.75,"If you're like us, you've used Wikipedia countless times. To satisfy a curiosity..."
+2026-08-12,13,Small desktop,Wording,txt,1,208,,,"You're choosing to stand up for free, open information."
+2026-08-24,14,Large desktop,Design,dsn,1,colorDialog,Pop-up in the banner's colour,,
+2026-08-25,13,Large mobile,Wording,txt,1,314,,"After nearly 25 years, Wikipedia is still the internet we were promised, created...",It's been 25 years and Wikipedia is still free. It's still created by...
+2026-08-25,13,Small desktop,Monthly or yearly gifts,cvt,1,monthlyPitchVariant,A nudge towards monthly gifts,,
+2026-08-25,13,Small mobile,Monthly or yearly gifts,cvt,1,monthlyPitchVariant,A nudge towards monthly gifts,,
+2026-08-25,18,Large desktop,Design,dsn,1,designSystemUpdate,Restyled to match Wikipedia,,
+2026-08-26,20,Large mobile,Wording,txt,1,315,,please donate $2.75. Any contribution you make today helps.,this is your moment to give back. or even $2.75 makes a difference.
+2026-08-27,13,Large desktop,Wording,txt,1,112,,has given you at least $2.75 of knowledge recently. If everyone who finds,countless times to settle an argument or to satisfy a curiosity. Whether it's...
+2026-08-27,19,Small mobile,Wording,txt,1,414,,"world's largest collaborative project of human intelligence, written by humans, for humans. Please...",steady support that keeps Wikipedia running every day. Both are meaningful ways
+2026-08-28,13,Small desktop,Wording,txt,1,210,,"world's largest collaborative project of human intelligence, written by humans, for humans. Please...",steady support that keeps Wikipedia running every day. Both are important ways
+2026-08-28,13,Small mobile,Wording,txt,1,415,,"world's largest collaborative project of human intelligence, written by humans, for humans. Please...",steady support that keeps Wikipedia running every day. Both are meaningful ways
+2026-08-31,16,Large desktop,Monthly or yearly gifts,cvt,1,annualConvert,An offer to give yearly,,
+2026-08-31,16,Large mobile,Monthly or yearly gifts,cvt,1,annualConvert,An offer to give yearly,,
+2026-08-31,16,Small desktop,Monthly or yearly gifts,cvt,1,annualConvert,An offer to give yearly,,
+2026-08-31,16,Small mobile,Monthly or yearly gifts,cvt,1,annualConvert,An offer to give yearly,,
+2026-09-04,13,Large desktop,Wording,txt,1,113,,It's been 25 years and Wikipedia is still free. It's still created by...,"We know there are plenty of nonprofits worthy of your support. Today, we..."
+2026-09-04,13,Large mobile,Wording,txt,1,316,,It's been 25 years and Wikipedia is still free. It's still created by...,
+2026-09-04,13,Small desktop,Wording,txt,1,211,,25 years ago Wikipedia was a dream. A dream built piece by piece...,
+2026-09-04,13,Small mobile,Wording,txt,1,416,,25 years ago Wikipedia was a dream. A dream built piece by piece...,We know you have plenty of worthy nonprofits to choose from. Wikipedia is...
+2026-09-05,14,Large mobile,Wording,txt,1,317,,25 years ago Wikipedia was a dream. A dream built piece by piece...,
+2026-09-06,12,Small mobile,Wording,txt,1,417,,25 years ago Wikipedia was a dream. A dream built piece by piece...,
+2026-09-06,18,Large desktop,Wording,txt,1,114,,25 years ago Wikipedia was a dream. A dream built piece by piece...,
+2026-09-08,16,Large mobile,Suggested amount,amt,1,amount3Ask,Asks for the third amount,,
+2026-09-08,17,Large desktop,Suggested amount,amt,1,amount3Ask,Asks for the third amount,,
+2026-09-09,13,Large desktop,Background colour,bkg,1,limePale,Pale lime background,,
+2026-09-09,14,Large mobile,Wording,txt,1,318,,It's been 25 years and Wikipedia is still free. It's still created by...,
+2026-09-09,15,Small mobile,Wording,txt,1,418,,Your donation isn't just supporting a website; it's investing in the world's largest...,"Like community centers, food banks, or public libraries, free knowledge exists because enough..."
+2026-09-09,16,Small desktop,Wording,txt,1,212,,"If everyone reading this gave $2.75 today, we'd hit our goal quickly. Most...",We know there are plenty of nonprofits worthy of your support.
+2026-09-10,13,Large mobile,Wording,txt,1,319,,It's been 25 years and Wikipedia is still free. It's still created by...,
+2026-09-14,13,Small desktop,Wording,txt,1,213,,"We're sorry we've made several attempts to reach you. It's [day], [date], and...",
+2026-09-14,13,Small mobile,Wording,txt,1,419,,"We're sorry we've made several attempts to reach you. But it's [day], [date]...",The internet is changing. AI and web search declines have led to fewer...
+2026-09-14,14,Large desktop,Headline,hdr,1,115,,An important update for,An important [day] update for
+2026-09-14,14,Large mobile,Wording,txt,1,320,,"If you're like us, you've used Wikipedia countless times. To satisfy a curiosity...",
+2026-09-15,12,Large mobile,Wording,txt,1,321,,Less than 2% of our readers donate. The rare few who give do...,"If you find Wikipedia valuable, please donate $2.75. Your support helps us maintain..."
+2026-09-15,13,Small mobile,Wording,txt,1,420,,"So if you've never donated, consider giving","Most readers donate because Wikipedia is the internet we were promised: useful, totally..."
+2026-09-15,14,Small desktop,Small fix,fix,1,214,,readers who give. If everyone reading,nonprofits worthy of your support. Wikipedia is one of them. Please donate $2.75
+2026-09-16,13,Large mobile,Wording,txt,1,322,,"You deserve an explanation, so please don't skip this 1-minute read. It's [day]...",
+2026-09-16,15,Large desktop,Wording,txt,1,116,,"Less than 2% of our readers donate, so if you've never given and...","Most readers donate because Wikipedia is the internet we were promised: useful, totally..."
+2026-09-16,18,Small mobile,Small fix,fix,1,421,,"If you've been waiting for ""later"", please donate $2.75 now.",
+2026-09-16,19,Large desktop,Wording,txt,1,117,,"You deserve an explanation, so please don't skip this 1-minute read. It's [day]...",
+2026-09-16,20,Small mobile,Wording,txt,1,422,,the internet we were promised,
+2026-09-17,12,Large desktop,Wording,txt,3,118A 118B 118C,,"You deserve an explanation, so please don't skip this 1-minute read. It's [day]...","Please don't skip this 1-minute read. It's [day], [date] and we're running a..."
+2026-09-17,13,Large mobile,Wording,txt,1,322,,,The internet is changing. The volume of content and number of platforms have...
+2026-09-17,18,Large desktop,Wording,txt,1,119,,"You deserve an explanation, so please don't skip this 1-minute read. It's [day]...",
+2026-09-17,18,Large mobile,Wording,txt,1,324,,"You deserve an explanation, so please don't skip this 1-minute read. It's [day]...",
+2026-09-17,18,Small desktop,Small fix,fix,1,215,,"Sorry to interrupt, but only a fraction of readers will see this.",Your donation helps it stay free and independent.
+2026-09-17,18,Small mobile,Small fix,fix,1,423,,,There are plenty of nonprofits worthy of your support. Wikipedia's one of them.
+2026-09-18,13,Large mobile,Wording,txt,1,325,,essential equipment needed to keep Wikipedia available,the equipment that keeps Wikipedia running
+2026-09-18,16,Small desktop,Wording,txt,1,216,,"Sorry to interrupt, but only a fraction of readers will see this.",Please donate $2.75 this [day].
+2026-09-18,16,Small mobile,Wording,txt,1,424,,"We're sorry we've made several attempts to reach you. But it's [day], [date]...","Thank you for trusting Wikipedia this [day]. This year, Wikipedia has seen"
+2026-09-18,17,Large mobile,Wording,txt,1,326,,and independent.,and independent. Thank you.
+2026-09-21,13,Large desktop,Wording,txt,1,120,,and independent.,and independent. Thank you.
+2026-09-21,13,Large mobile,Wording,txt,1,327,,Less than 2% of readers donate. If Wikipedia has given,Wikipedia's here to satisfy your curiosity and give
+2026-09-21,13,Small desktop,Wording,txt,1,217,,attempts to reach you. It's [day],minute to pause your search. It's [day]
+2026-09-21,13,Small mobile,Wording,txt,1,425,,sorry we've made several attempts to reach you. But it's,glad you're on Wikipedia this
+2026-09-21,14,Small desktop,Wording,txt,1,218,,We're sorry we've made several attempts to reach you. It's,Thank you for visiting Wikipedia this
+2026-09-21,15,Small mobile,Wording,txt,1,426,,We're sorry we've made several attempts to reach you. But it's,"We know time is valuable, so we'll be quick. It's"
+2026-09-21,17,Small mobile,Wording,txt,3,427A 427B 427C,,We're sorry we've made several attempts,You're on Wikipedia
+2026-09-21,18,Small desktop,Wording,txt,1,219,,"knowledge, please give. Any contribution","valuable, please consider donating. Any contribution"
+2026-09-21,19,Small mobile,Wording,txt,1,428,,We're sorry we've made several attempts to reach you. But it's,Thank you for your attention this
+2026-09-22,12,Large mobile,Headline,hdr,3,328A 328B 328C,,Wikipedia still can't be sold.,The internet's changing.
+2026-09-22,12,Small desktop,Wording,txt,1,220,,"If everyone reading this gave $2.75 today, we'd hit our goal quickly. Most...","Most readers donate because Wikipedia is useful, totally free, and full of reliable..."
+2026-09-22,12,Small mobile,Wording,txt,1,429,,We're sorry we've made several attempts to,"Things feel different this year, so it's important we"
+2026-09-22,13,Small mobile,Wording,txt,1,430,,"We're sorry we've made several attempts to reach you. But it's [day], [date]...","Most readers don't know that Wikipedia's free to use, but not free to..."
+2026-09-22,16,Small mobile,Wording,txt,1,431,,"reach you. But it's [day], [date], and Wikipedia's had fewer visitors and fewer...",keep Wikipedia available to everyone much more expensive.
+2026-09-22,18,Large desktop,Headline,hdr,3,121A 121B 121C,,We owe you an explanation.,The internet's changing.
+2026-09-23,17,Small mobile,Wording,txt,1,432,,"We're sorry we've made several attempts to reach you. But it's [day], [date]...","It's [day], [date] and the internet is changing. Wikipedia's free to use, but..."
+2026-09-23,18,Large mobile,Headline,hdr,3,329A 329B 329C,,readers in [country].,readers in [country] can help.
+2026-09-23,19,Large desktop,Headline,hdr,1,122,,We owe you an explanation.,The internet's changing.
+2026-09-24,20,Small mobile,Headline,hdr,1,433,,Knowledge is human.,The internet's changing.
+2026-09-29,13,Large desktop,Wording,txt,1,123,,Less than 2% of readers donate. If Wikipedia has given,Wikipedia's here to satisfy your curiosity and give
+2026-09-29,13,Large mobile,Small fix,fix,1,330,,"interrupt, but only a fraction of readers will see this.",keep Wikipedia thriving.
+2026-09-29,13,Small desktop,Headline,hdr,1,221,,[date]: Wikipedia still can't be sold,[date]: The internet's changing.
+2026-09-29,13,Small mobile,Wording,txt,1,434,,"We're sorry we've made several attempts to reach you. But it's [day], [date]...","It's [day], [date], and Wikipedia needs your help. Unprecedented hardware costs are making..."
+2026-09-29,15,Small mobile,Wording,txt,1,435,,We're sorry we've made several attempts to reach you. But it's,Please don't skip this. It's
+2026-09-29,19,Small mobile,Wording,txt,1,436,,Wikipedia's had fewer visitors and fewer new supporters this year.,unprecedented hardware costs are making it more expensive to keep Wikipedia running.
+2026-09-30,14,Large mobile,Suggested amount,acr,1,13anchorAmt,Suggested amount raised to $13,,
+2026-10-01,12,Small mobile,Background colour,bkg,1,randomColour,A random background colour each time,,
+2026-10-01,14,Large desktop,Design,dsn,1,designSystemMatch,Restyled to match Wikipedia,,
+2026-10-01,16,Large mobile,Suggested amount,acr,1,750Anchor,Suggested amount raised to $7.50,,
+2026-10-01,16,Small desktop,Wording,txt,1,222,,"We're sorry we've made several attempts to reach you. It's [day], [date], and...","We're sorry we've made several attempts to reach you. It's [day], [date], we..."
+2026-10-05,13,Large desktop,Small fix,fix,1,124,,"Sorry to interrupt, but we can't show this to everyone. In fact, only...",We know there are plenty of nonprofits worthy of your support. Wikipedia's one...
+2026-10-05,13,Large mobile,Wording,txt,1,331,,expensive. Your donation helps our,expensive. Your $2.75 gift helps our
+2026-10-05,13,Small desktop,Wording,txt,1,223,,has given,"is the internet as it should be: useful, free, and filled with reliable..."
+2026-10-05,13,Small mobile,Suggested amount,acr,1,437,,visitors and fewer new supporters,visitors and new supporters
+2026-10-06,12,Large mobile,Suggested amount,acr,1,5anchorDbl25,Suggested amount raised to $5,,
+2026-10-06,13,Small desktop,Suggested amount,acr,1,224,,it's $2.75 or .,it's $2.75 monthly or today.
+2026-10-06,13,Small mobile,Suggested amount,acr,1,438,,"If you agree, please give $2.75.","Any amount helps, whether it's $2.75 or ."
+2026-10-07,16,Large mobile,Suggested amount,amt,1,25softer,Softer wording around $25,,
+2026-10-07,19,Small mobile,Wording,txt,1,439,,because Wikipedia is the internet,because Wikipedia still delivers what the internet
+2026-10-08,15,Small mobile,Wording,txt,1,440,,new supporters this year. Most readers,new supporters in 2026. Most readers
+2026-10-08,16,Large desktop,Headline,hdr,1,125,,The internet's changing.,The internet is changing.
+2026-10-08,16,Large mobile,Suggested amount,acr,1,332,,granted,granted. The average donation in [country] is around [average]
+2026-10-08,16,Small desktop,Headline,hdr,1,225,,[date]: The internet's changing.,[date]: The internet is changing.
+2026-10-09,14,Small mobile,Wording,txt,1,441,,human-created knowledge. If you,human-created knowledge. That's special too. If you
+2026-10-09,15,Large mobile,Suggested amount,acr,1,10anchor,Suggested amount raised to $10,,
+2026-10-09,15,Small mobile,Wording,txt,1,442,,We're sorry we've made,"Happy [day], we've made"
+2026-10-09,16,Large desktop,Design,dsn,1,designSystemFonts,Wikipedia's own fonts,,
+2026-10-09,16,Small mobile,Suggested amount,acr,1,10anchor,Suggested amount raised to $10,,
+2026-10-09,19,Large mobile,Headline,hdr,1,333,,The internet's changing.,The internet is changing.
+2026-10-09,19,Small mobile,Headline,hdr,1,443,,The internet's changing.,The internet is changing.
+2026-10-13,21,Large desktop,Headline,hdr,1,126,,The internet is changing.,The internet is still changing.
+2026-10-13,21,Large mobile,Headline,hdr,1,334,,The internet is changing.,The internet is still changing.
+2026-10-13,21,Small desktop,Headline,hdr,1,226,,internet is changing.,internet is still changing.
+2026-10-13,21,Small mobile,Headline,hdr,1,444,,internet is changing.,internet is still changing.
+2026-10-14,13,Large mobile,Background colour,bkg,3,Amber Pine Plum,"Three background colours: amber, pine and plum",,
+2026-10-14,14,Large desktop,Small fix,fix,1,127,,"Sorry to interrupt, but we can't show this to everyone. In fact, only...",Most people donate because Wikipedia is filled with reliable facts. If you find...
+2026-10-14,14,Small mobile,Wording,txt,1,445,,"[date], and Wikipedia's had fewer visitors","[date], and fewer people"
+2026-10-14,17,Small mobile,Wording,txt,1,446,,"We're sorry we've made several attempts to reach you. But it's [day], [date]...","[day], [date]: We all know the internet looks different today than it did..."
+2026-10-14,18,Small desktop,Wording,txt,1,227,,Your donation isn't just supporting a website; it's investing in the world's largest...,There are different ways to support Wikipedia. A one-time gift helps us respond...
+2026-10-15,14,Small mobile,Wording,txt,1,447,,"We're sorry we've made several attempts to reach you. But it's [day], [date]...","We're sorry we've made several attempts to reach you. It's [day], [date], and..."
+2026-10-15,15,Large desktop,Background colour,bkg,3,Amber Pine Plum,"Three background colours: amber, pine and plum",,
+2026-10-15,18,Small mobile,Wording,txt,1,448,,"We're sorry we've made several attempts to reach you. But it's [day], [date]...","The internet's at a turning point. It's [day], [date], and the rise of..."
+2026-10-16,12,Small mobile,Small fix,fix,1,pinkMini,Pink mini banner,,
+2026-10-23,15,Large mobile,Wording,txt,1,335,,"fewer new supporters, so your visit today means a lot.",less people are visiting Wikipedia.
+2026-10-23,15,Small mobile,Wording,txt,1,449,,Wikipedia's had fewer visitors and fewer new supporters,less people are visiting Wikipedia
+2026-10-23,16,Small mobile,Wording,txt,1,450,,visitors and fewer new supporters this year.,Wikipedia and seeing our messages this year.
+2026-10-23,18,Large mobile,Wording,txt,1,336,,"fewer new supporters, so your visit today means a lot. You",you
+2026-10-26,13,Large desktop,Wording,txt,1,128,,Wikipedia has seen fewer visitors and fewer new supporters,
+2026-10-26,13,Large mobile,Wording,txt,1,337,,"and fewer new supporters, so your",because the way people find information is changing. Your
+2026-10-26,13,Small mobile,Wording,txt,1,451,,and fewer new supporters,
+2026-10-26,17,Small desktop,Wording,txt,1,228,,"If everyone reading this gave $2.75 today, we'd hit our goal quickly. Most...",
+2026-10-27,12,Large desktop,Wording,txt,1,129,,"fewer new supporters, so your","fewer new readers, so your"
+2026-10-27,12,Small mobile,Wording,txt,3,452A 452B 452C,,year. Most readers donate because,year. Most new supporters donate because
+2026-10-27,13,Large mobile,Wording,txt,1,338,,"Your visit today means a lot, and you only had a small chance...",
+2026-10-28,12,Large mobile,Wording,txt,1,339,,because the way people find information is changing. Your,"and fewer new readers, so your"
+2026-10-28,12,Small desktop,Wording,txt,1,229,,"run by a nonprofit, not by a billionaire. So if Wikipedia has given...","useful, totally free, and full"
+2026-11-02,14,Small mobile,Design,dsn,1,swapButton,The two buttons swapped,,
+2026-11-02,15,Small desktop,Monthly or yearly gifts,frq,1,initialMonthly,Monthly gift offered in the first step,,
+2026-11-02,17,Large desktop,Wording,txt,1,130,,(USD).,"A one-time gift helps us respond to urgent needs, while a $2.75 monthly..."
+2026-11-02,20,Large mobile,Wording,txt,1,340,,(USD).,(USD). Many first-time donors give between and $2.75. The average donation in [country]...
+2026-11-03,16,Large desktop,Monthly or yearly gifts,cad,1,FrequencyFirstStepTwo,How often to give comes first,,
+2026-11-16,16,Large desktop,Suggested amount,acr,1,removeAnchors,Fewer mentions of $2.75,,
+2026-11-16,16,Large mobile,Suggested amount,amt,1,removeAnchors,Fewer mentions of $2.75,,
+2026-11-16,17,Small mobile,Suggested amount,acr,1,removeAnchor,Fewer mentions of $2.75,,
+2026-11-18,14,Large desktop,Headline,hdr,1,131,,,"Like public libraries and food banks, Wikipedia exists to serve everyone, not profit..."
+2026-11-18,14,Large mobile,Headline,hdr,1,340,,"Like public libraries and food banks, we exist to serve everyone, not profit...",Information is everywhere. Reliable knowledge is rare. No wonder it's hard to trust...
+2026-11-18,19,Small desktop,Design,dsn,1,flipButtons,"Button says ""Donate now"" instead of $2.75",,
+2026-11-19,14,Large desktop,Suggested amount,amt,1,325amount1,Suggested amount raised to $3.25,,
+2026-11-19,14,Large mobile,Other,twn,1,341,,you to donate if you,you to support Wikipedia if you
+2026-11-19,14,Small mobile,Design,dsn,1,removeButton,The $2.75 button taken out,,
+2026-11-20,13,Large mobile,Suggested amount,amt,1,325amount1,Suggested amount raised to $3.25,,
+2026-11-23,,Large desktop,Other,pwk,1,combo,"A combined change, not explained in its name",,
+2026-11-23,,Large mobile,Other,pwk,1,combo,"A combined change, not explained in its name",,
+2026-11-23,,Small desktop,Other,pwk,1,combo,"A combined change, not explained in its name",,
+2026-11-23,,Small mobile,Other,pwk,1,combo,"A combined change, not explained in its name",,
+2026-11-23,18,Small desktop,Suggested amount,amt,1,annualDiffAmounts,Different amounts for yearly gifts,,
+2026-11-24,14,Large mobile,Headline,hdr,1,344,,"Like public libraries and food banks, we exist to serve everyone, not profit...",Information is everywhere. Reliable knowledge is rare. No wonder it's hard to trust...
+2026-11-24,17,Large desktop,Wording,txt,1,132,,"readers, so your visit today means a lot. You only had a small...",readers. That makes every reader who sees this message important.
+2026-11-25,15,Small mobile,Suggested amount,amt,1,325Anchor,Suggested amount raised to $3.25,,
+2026-11-30,13,Large desktop,Background colour,bkg,3,burgundyBG chocolateBG tealBG,"Three background colours: burgundy, chocolate and teal",,
+2026-11-30,13,Small desktop,Background colour,bkg,1,randomizedBG,A random background colour each time,,
+2026-11-30,13,Small mobile,Background colour,bkg,1,randomizedBG,A random background colour each time,,
+2026-11-30,15,Large mobile,Background colour,bkg,3,burgundyBG chocolateBG tealBG,"Three background colours: burgundy, chocolate and teal",,
+2026-12-01,13,Large desktop,Design,dsn,1,moveSmallPrint,Small print taken out,,
+2026-12-01,14,Large mobile,Headline,hdr,1,342,A small change to the headline,,
+2026-12-01,15,Large mobile,Wording,txt,3,343A 343B 343C,,"message. We don't take your attention for granted, but today we're asking you",loyal readers that it's not too late
+2026-12-01,16,Small mobile,Wording,txt,1,453,,Your donation isn't just supporting a website; it's investing in the world's largest...,We hope you'll agree that Wikipedia feels different to the rest of the...
+2026-12-01,17,Large mobile,Wording,txt,1,345,,,"Whether you visit often or only when you need an in-depth answer, Wikipedia..."
+2026-12-02,14,Large desktop,Design,dsn,1,recurringFirst,Monthly gifts listed first,,
+2026-12-02,15,Large mobile,Headline,hdr,1,346,,put knowledge behind a paywall. Wikipedia's here to satisfy your curiosity and give...,addictive algorithms. We hope you'll agree that this quieter space is worth defending.
+2026-12-02,16,Small mobile,Wording,txt,1,454,,"Wikipedia is the internet we were promised: useful, totally free, and full of...","Wikipedia's a quiet space to satisfy their curiosity. No addictive algorithms, no paywalls..."
+2026-12-02,17,Large desktop,Other,twn,1,freqFirstV2,How often to give comes first,,
+2026-12-02,17,Large mobile,Wording,txt,1,347,,put knowledge behind a paywall. Wikipedia's here to satisfy your curiosity and give...,addictive algorithms. We hope you'll agree that this quieter space is worth defending.
+2026-12-02,17,Small desktop,Wording,txt,1,230,,"Wikipedia is useful, totally free, and full of reliable","Wikipedia's a quiet space. No addictive algorithms, no paywalls, no slop, just"
+2026-12-03,14,Large desktop,Wording,txt,1,133,,,"(USD). Whether this is your first gift or you've given before, thank you..."
+2026-12-03,17,Large mobile,Wording,txt,1,348,,keeping Wikipedia free and independent. Please donate,keeping Wikipedia available for all. Please donate
+2026-12-04,14,Large desktop,Monthly or yearly gifts,frq,1,animateHandwriting,Handwriting that draws itself,,
+2026-12-04,14,Large mobile,Monthly or yearly gifts,frq,1,animateHandwriting,Handwriting that draws itself,,
+2026-12-04,14,Small desktop,Monthly or yearly gifts,frq,1,animateHandwriting,Handwriting that draws itself,,
+2026-12-04,14,Small mobile,Monthly or yearly gifts,frq,1,animateHandwriting,Handwriting that draws itself,,
+2026-12-05,18,Large desktop,Wording,txt,1,134,,you to donate if you,you to give back if you
+2026-12-05,18,Large mobile,Wording,txt,1,349,,don't take your attention,have just a few seconds to make our case
+2026-12-05,18,Small desktop,Wording,txt,1,231,,and Wikipedia is seeing fewer readers,and Wikipedia has seen fewer readers
+2026-12-05,18,Small mobile,Wording,txt,1,455,,made several attempts to reach you.,been asking so often lately.
+2026-12-06,13,Large desktop,Wording,txt,1,135,,don't take your attention,have just a few seconds to make our case
+2026-12-07,14,Large desktop,Wording,txt,1,136,,today means a lot. You only had a small chance of seeing our...,shows people still value this quiet space and we don't take that for...
+2026-12-07,14,Large mobile,Wording,txt,1,350,,"year, Wikipedia has seen fewer visitors","answers, Wikipedia is seeing fewer visitors"
+2026-12-07,14,Small desktop,Wording,txt,1,232,,Many readers donate because Wikipedia's,Many readers become supporters because Wikipedia's
+2026-12-07,14,Small mobile,Wording,txt,1,456,,readers this year. Most supporters,value this incredible resource. Most supporters
+2026-12-07,17,Small mobile,Wording,txt,1,457,,fewer new readers this year. Most supporters,fewer new readers. Most supporters
+2026-12-07,19,Large desktop,Wording,txt,1,137,,"year, Wikipedia has seen fewer visitors","answers, Wikipedia is seeing fewer visitors"
+2026-12-07,19,Large mobile,Wording,txt,1,351,,keeping Wikipedia free and independent. Please donate,keeps Wikipedia thriving. Please donate
+2026-12-08,14,Large mobile,Wording,txt,1,352,,[date].,"[date], and you're in a smaller group than you may realize."
+2026-12-08,14,Small mobile,Wording,txt,1,458,,[date],"[date]. This year, because more people are relying on AI, Wikipedia is seeing..."
+2026-12-08,15,Large desktop,Wording,txt,1,138,,costs.,costs and ensures we're prepared for the future.
+2026-12-08,15,Small mobile,Wording,txt,1,459,,Your donation isn't just supporting a website; it's investing in the world's largest...,The average donation in [country] is around [average]. Many first-time donors give less...
+2026-12-08,17,Small desktop,Wording,txt,1,233,,Your donation isn't just supporting a website; it's investing in the world's largest...,The average donation in [country] is around [average]. Many first-time donors give less...
+2026-12-08,20,Large mobile,Wording,txt,1,353,,keeps Wikipedia thriving.,prepare for the future.
+2026-12-09,14,Large desktop,Wording,txt,1,139,,had a small chance,"when searching for an in-depth answer, Wikipedia's always here thanks to people who..."
+2026-12-09,14,Large mobile,Wording,txt,1,354,,"Like public libraries and food banks, we exist to serve everyone, not profit...",Maybe you're excited by how fast the online world is changing. Maybe you're...
+2026-12-09,15,Small desktop,Wording,txt,1,234,,don't take,hope you'll agree that Wikipedia feels different to the rest of the internet...
+2026-12-09,15,Small mobile,Wording,txt,1,460,,Most supporters donate because,"The internet is changing, but"
+2026-12-09,16,Large mobile,Wording,txt,1,355,,"Like public libraries and food banks, we exist","The internet is changing, but our goal is still the same"
+2026-12-09,19,Large desktop,Design,dsn,1,formIconHeart,A heart on the $25 button,,
+2026-12-10,14,Large mobile,Design,dsn,1,formIconHeart,A heart on the $25 button,,
+2026-12-10,14,Small desktop,Design,dsn,1,formIconHeart,A heart on the $25 button,,
+2026-12-10,15,Small mobile,Wording,txt,1,461,,this year. Most supporters donate,this year. Many supporters make
+2026-12-10,21,Large mobile,Design,dsn,1,formIconHeart,A heart on the $25 button,,
+2026-12-11,13,Small mobile,Design,dsn,1,formIconHeart,A heart on the $25 button,,
+2026-12-14,14,Large desktop,Small fix,fix,1,140,,"Sorry to interrupt, but we can't show this to everyone. In fact, only...","We don't take your attention for granted, but we're asking you to donate..."
+2026-12-14,14,Large mobile,Small fix,fix,1,356,,We rely on readers who give what they can to keep Wikipedia thriving...,
+2026-12-14,16,Small desktop,Other,twn,1,236,,you to give $2.75 if you,you to donate today if you
+2026-12-14,17,Small mobile,Suggested amount,acr,1,462,,space to satisfy their curiosity.,space.
+2026-12-15,14,Large desktop,Small fix,fix,1,141,,"Sorry to interrupt, but we can't show this to everyone. In fact, only...",Please donate $2.75 this [day].
+2026-12-15,14,Large mobile,Wording,txt,1,357,,You only had a small chance of seeing our message.,
+2026-12-15,14,Small desktop,Small fix,fix,1,237,,Please donate $2.75 this [day].,Please donate this [day]
+2026-12-15,14,Small mobile,Small fix,fix,1,463,,donate $2.75 today.,donate $2.75 this [day].
+2026-12-16,13,Large desktop,Donation form,frm,1,NoAmount1,Smallest amount taken off the form,,
+2026-12-16,14,Large mobile,Design,dsn,1,imageInBanner,A photo inside the banner,,
+2026-12-16,14,Small desktop,Wording,txt,1,238,,We don't take your attention,"As things change, our goal is still the same: share knowledge created by..."
+2026-12-16,17,Large mobile,Design,dsn,1,giftEmojiButton,A gift in place of the heart,,
+2026-12-16,19,Large desktop,Small fix,fix,1,142,,"Sorry to interrupt, but we can't show this to everyone. In fact, only...",Please donate $2.75 this [day].
+2026-12-16,19,Small mobile,Wording,txt,1,464,,space to satisfy their curiosity.,space.
+2026-12-17,13,Large desktop,Suggested amount,amt,1,amt1Is5,Smallest amount raised to $5,,
+2026-12-17,13,Large mobile,Wording,txt,1,358,,,[date]: An important update for readers in [country]. [date]: An important update for...
+2026-12-17,13,Small desktop,Wording,txt,1,239,,Your donation isn't just supporting a website; it's investing in the world's largest...,We hope you'll agree that Wikipedia feels different to the rest of the...
+2026-12-17,16,Large desktop,Other,pwk,1,combo,"A combined change, not explained in its name",,
+2026-12-17,16,Large mobile,Other,pwk,1,combo,"A combined change, not explained in its name",,
+2026-12-17,16,Small desktop,Other,pwk,1,combo,"A combined change, not explained in its name",,
+2026-12-17,16,Small mobile,Other,pwk,1,combo,"A combined change, not explained in its name",,
+2026-12-17,18,Large desktop,Wording,txt,1,143,,"Like public libraries and food banks, we exist to serve everyone, not profit...","The internet is changing, but our goal is still the same: share knowledge..."
+2026-12-17,18,Small mobile,Wording,txt,1,465,,Wikipedia has had fewer new readers this year. Most supporters donate because Wikipedia...,"right now, many profit-driven tech companies want to monetize your access to reliable..."
+2026-12-18,14,Large desktop,Wording,txt,1,144,,,Maybe later
+2026-12-18,14,Large mobile,Wording,txt,1,359,,You only had,"Not everyone will see our message, so your visit means"
+2026-12-18,14,Small mobile,Background colour,bkg,1,aquaSplashBg,Aqua background,,
+2026-12-18,15,Small desktop,Background colour,bkg,1,aquaSplashBg,Aqua background,,
+2026-12-21,14,Large mobile,Wording,txt,3,359A 359B 359C,,,for being a supporter and
+2026-12-21,15,Large desktop,Wording,txt,3,145A 145B 145C,,You only had a small chance of seeing,That means fewer people will see
+2026-12-21,15,Small desktop,Wording,txt,1,240,,"space. No addictive algorithms, no paywalls, no slop, just",space filled with
+2026-12-22,13,Small mobile,Wording,txt,1,466,,"space. No addictive algorithms, no paywalls, no slop, just",space filled with
+2026-12-22,14,Large desktop,Wording,txt,1,146,,You only had,"Not everyone will see our message, so your visit means"
+2026-12-22,18,Large mobile,Wording,txt,1,360,,we don't run ads here,"you won't find addictive algorithms, paywalls"
+2026-12-23,13,Large desktop,Wording,txt,1,147,,small chance of seeing our message.,a chance you wouldn't see our message.
+2026-12-23,13,Large mobile,Wording,txt,1,361,,You only had a small chance of seeing our message.,Not everyone will see this messsage.
+2026-12-23,18,Large desktop,Wording,txt,1,148,,You only had a small chance of seeing our,Not everyone will see this

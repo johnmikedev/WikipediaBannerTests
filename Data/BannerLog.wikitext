@@ -1,0 +1,455 @@
+== English Current Best banner log ==
+Below you'll find a running log of updates made to our English Current Best banners with some relevant details to help you follow along. Each post will include all four banner types (Large Desktop, Small Desktop, Large Mobile, Small Mobile) whether there's been an update or not to that particular banner. A link to the visual preview of diff will also be provided, where control will always be shown on the left and the newly adopted variant on the right. 
+{| class="wikitable"
+|+Potential update categories
+!Category
+!Category description
+|-
+|'''Content'''
+|Changes to banner content, headline, or other calls to action. Include brief reasoning, stats, and themes (if applicable).
+|-
+|'''User experience'''
+|Changes to banner user experience. Include brief description and changes to metrics (if applicable).
+|-
+|'''Technical'''
+|Technical changes to banner that have little to little to no impact on user experience but improve banner code, features, etc.
+|-
+|'''Design'''
+|Changes to banner design, like changes to the background color, donation form, etc. Include brief reasoning, stats, description (if applicable).
+|}
+
+=== Update: 2026-23-12 ===
+{| class="wikitable"
+!Date
+!Banner
+!Update category
+!Description
+!Link to Diff
+|-
+| rowspan="4" |2026 23 December
+|'''Large Desktop'''
+|Content, Design, UI
+|
+* Adopted gift heart emoji on $25 button (average gift: +2.75%, ''p = 0.0017'')
+* Fixed contraction usage, Wikipedia '''is''' here
+* Reset frequency selection if a reader opens the donation form dialog twice
+* Adopted simpler mini banner button copy for banner parity (not significant)
+|[https://tools-static.wmflabs.org/fundraising-tools/diff.html?banner1=B2627_120919_en6C_dsk_p1_lg_dsn_cnt&banner2=B2627_122303_en6C_dsk_p1_lg_twn_twin2&mode=preview# Preview of difference between banners]
+|-
+|'''Small Desktop'''
+|Content, Design, UI
+|
+* Fixed contraction usage, Wikipedia '''is''' a quiet space
+* Reset frequency selection if a reader opens the donation form dialog twice
+* Added Aqua Splash background color to randomized color list (not significant)
+|[https://tools-static.wmflabs.org/fundraising-tools/diff.html?banner1=B2627_121316_en6C_dsk_p2_sm_twn_twin1&banner2=B2627_122300_en6C_dsk_p2_sm_twn_twin2&mode=preview# Preview of difference between banners]
+|-
+|'''Large Mobile'''
+|Content, Design, UI
+|
+* Adopted gift heart emoji on $25 button (average gift: +2.5%, ''p < 0.0001'')
+* Fixed contraction usage, Wikipedia '''is''' here
+* Reset frequency selection if a reader opens the donation form dialog twice
+* Adopted mini banner copy, leading with donation ask (donation rate: +9%, ''p = 0.0073'')
+* Adopted "The internet is changing, but our goal is still the same..." for headline context (not significant)
+|[https://tools-static.wmflabs.org/fundraising-tools/diff.html?banner1=B2627_120916_en6C_m_p1_lg_txt_cnt&banner2=B2627_122313_en6C_m_p1_lg_txt_cnt&mode=preview# Preview of difference between banners]
+|-
+|'''Small Mobile'''
+|Content, Design, UI, Technical
+|
+* Removed contraction "has had"
+* Reset frequency selection if a reader opens the donation form dialog twice
+* Adopted copy to reduce character count (not significant)
+* Small fix to donate button arrow that occasionally causes display issues
+* Added Aqua Splash background color to randomized color list (not significant)
+|[https://tools-static.wmflabs.org/fundraising-tools/diff.html?banner1=B2627_120815_en6C_m_p2_sm_txt_cnt&banner2=B2627_122314_en6C_m_p2_sm_twn_twin2&mode=preview# Preview of difference between banners]
+|}
+=== Update: 2026-10-12 ===
+{| class="wikitable"
+!Date
+!Banner
+!Update category
+!Description
+!Link to Diff
+|-
+| rowspan="4" |2026 10 December
+|'''Large Desktop'''
+|Content, Design, Technical
+|
+* Adopted winning chocolate brown background color with gold accents (donation rate: 8%, ''p = 0.025'')
+* Adopted removing small print from main banner to reduce banner height (not significant)
+* Adopted call to action line "We have just a few seconds to make our case..." for parity in large banners (not significant)
+* Added "here" to "don't run ads" line for clarity (not tested)
+* Removed "free and independent" temporarily, then replaced with "...ensures we're prepared for the future" (not significant)
+* Adopted winning line "This year, because more people are relying on AI for answers, Wikipedia is seeing fewer visitors—and fewer new readers" (donation rate: 7%, ''p = 0.043'')
+* Updated tooltip to close potential security hole
+|[https://tools-static.wmflabs.org/fundraising-tools/diff.html?banner1=B2627_113000_en6C_dsk_p1_lg_twn_twin1&banner2=B2627_120919_en6C_dsk_p1_lg_dsn_cnt&mode=preview Preview of difference between banners]
+|-
+|'''Small Desktop'''
+|Content, Design, Technical
+|
+* Adopted randomized background color. On each page load, the background is randomly selected from a preset list of colors (not significant)
+* Adopted tailored ask amounts for annual recurring when that frequency is selected (not significant)
+* Adopted copy "Many readers donate because Wikipedia's a quiet space. No addictive algorithms, no paywalls, no slop–just human-created knowledge." for parity in small banner copy (not significant)
+* Updated tooltip to close potential security hole
+|[https://tools-static.wmflabs.org/fundraising-tools/diff.html?banner1=B2627_113000_en6C_dsk_p2_sm_twn_twin1&banner2=B2627_121014_en6C_dsk_p2_sm_dsn_cnt&mode=preview# Preview of difference between banners]
+|-
+|'''Large Mobile'''
+|Content, Design, Technical
+|
+* Adopted winning chocolate brown background color with gold border (donation rate: 12%, ''p = 0.0035'')
+* Adopted winning call to action line "We have just a few seconds to make our case..." (donation rate: 10%, ''p = 0.0018'')
+* Added "here" to "don't run ads" line for clarity (not tested)
+* Removed "free and independent" temporarily, then replaced with "...and keeps Wikipedia thriving" (donation rate: -5%, ''p = 0.038'')
+* Adopted winning line "This year, because more people are relying on AI for answers, Wikipedia is seeing fewer visitors—and fewer new readers" (donation rate: 10%, ''p = 0.021'')
+* Updated tooltip to close potential security hole
+|[https://tools-static.wmflabs.org/fundraising-tools/diff.html?banner1=B2627_110303_en6C_m_p1_lg_twn_twin1&banner2=B2627_112515_en6C_m_p1_lg_twn_twin1&mode=preview# Preview of difference between banners]
+|-
+|'''Small Mobile'''
+|Content, Design, Technical
+|
+* Adopted randomized background color. On each page load, the background is randomly selected from a preset list of colors (donation rate: 12%, ''p = 0.0037'')
+* Adopted tailored ask amounts for annual recurring when that frequency is selected (not significant)
+* Adopted copy "Most supporters donate because Wikipedia's a quiet space to satisfy their curiosity. No addictive algorithms, no paywalls, no slop–just human-created knowledge." (not significant)
+* Updated tooltip to close potential security hole
+|[https://tools-static.wmflabs.org/fundraising-tools/diff.html?banner1=B2627_113000_en6C_m_p2_sm_twn_twin1&banner2=B2627_121015_en6C_m_p2_sm_txt_cnt&mode=preview# Preview of difference between banners]
+|}
+=== Update: 2026-02-12 ===
+{| class="wikitable"
+!Date
+!Banner
+!Update category
+!Description
+!Link to Diff
+|-
+| rowspan="4" |2026 02 December
+|'''Large Desktop'''
+|Technical, Content
+|
+* Removed US ACH payment method (Trustly)
+* Reduced mentions of 2.75 anchor in copy (average gift increase +30.1%, ''p < 0.0001'')
+* Adopted 3.25 anchor (average gift increase +2.0%, ''p = 0.059'')
+|[https://tools-static.wmflabs.org/fundraising-tools/diff.html?banner1=B2627_110413_en6C_dsk_p1_lg_twn_twin1&banner2=B2627_113000_en6C_dsk_p1_lg_twn_twin1&mode=preview# Preview of difference between banners]
+|-
+|'''Small Desktop'''
+|Technical, Content
+|
+* Removed US ACH payment method (Trustly)
+* Fixed button behavior in mini banner to prelect amount in donation form
+* Changed button behavior from pre-selecting 2.75 to more generic "Donate now" call to action (donation rate +5.0%, ''p = 0.028''; average gift increase +4.7%, ''p < 0.0001'')
+|[https://tools-static.wmflabs.org/fundraising-tools/diff.html?banner1=B2627_110413_en6C_dsk_p2_sm_twn_twin1&banner2=B2627_113000_en6C_dsk_p2_sm_twn_twin1&mode=preview# Preview of difference between banners]
+|-
+|'''Large Mobile'''
+|Technical, Content
+|
+* Removed US ACH payment method (Trustly)
+* Reduced mentions of 2.75 anchor in copy (significant increase in average gift (average gift +38.2%, ''p < 0.0001''; donation rate -14%, ''p = 0.0002'')
+* Adopted 3.25 anchor (average gift increase +2.0%, ''p = 0.007'')
+|[https://tools-static.wmflabs.org/fundraising-tools/diff.html?banner1=B2627_110303_en6C_m_p1_lg_twn_twin1&banner2=B2627_112515_en6C_m_p1_lg_twn_twin1&mode=preview# Preview of difference between banners]
+|-
+|'''Small Mobile'''
+|Technical
+|
+* Removed US ACH payment method (Trustly)
+|[https://tools-static.wmflabs.org/fundraising-tools/diff.html?banner1=B2627_110502_en6C_m_p2_sm_twn_twin1&banner2=B2627_112004_en6C_m_p2_sm_twn_twin1&mode=preview# Preview of difference between banners]
+|}
+
+=== Update: 2026-11-12 ===
+{| class="wikitable"
+!Date
+!Banner
+!Update category
+!Description
+!Link to Diff
+|-
+| rowspan="4" |2026 12 November
+|'''Large Desktop'''
+|Content
+|
+* Replaced "fewer new supporters" with "fewer new readers" (non-significant)
+|[https://tools-static.wmflabs.org/fundraising-tools/diff.html?banner1=B2627_102712_en6C_dsk_p1_lg_txt_cnt&banner2=B2627_102712_en6C_dsk_p1_lg_txt_129&mode=preview# Preview of difference between banners]
+|-
+|'''Small Desktop'''
+|Content
+|
+* Replaced "hit our goal" and "2%" messaging (-6%, ''p = 0.05'')
+|[http://tools-static.wmflabs.org/fundraising-tools/diff.html?banner1=B2627_102812_en6C_dsk_p2_sm_txt_cnt&banner2=B2627_102812_en6C_dsk_p2_sm_txt_229&mode=preview# Preview of difference between banners]
+|-
+|'''Large Mobile'''
+|Content
+|
+* Replaced "fewer new supporters" with "fewer new readers" (non-significant)
+|[https://tools-static.wmflabs.org/fundraising-tools/diff.html?banner1=B2627_102613_en6C_m_p1_lg_txt_cnt&banner2=B2627_102812_en6C_m_p1_lg_txt_339&mode=preview# Preview of difference between banners]
+|-
+|'''Small Mobile'''
+|Content, User experience
+|
+* Replaced "fewer new supporters",with "fewer new readers" (non-significant)
+* Changed button behavior from pre-selecting 2.75 to more generic "Donate now" call to action
+|[https://tools-static.wmflabs.org/fundraising-tools/diff.html?banner1=B2627_102712_en6C_m_p2_sm_txt_cnt&banner2=B2627_110915_en6C_m_p2_sm_twn_twin2&mode=preview# Preview of difference between banners]
+|}
+
+=== Update: 2026-10-23 ===
+{| class="wikitable"
+!Date
+!Banner
+!Update category
+!Description
+!Link to Diff
+|-
+| rowspan="4" |2026 23 October
+|'''Large Desktop'''
+|Content, Design
+|
+* Adopted headline iteration, "The internet is changing." (nonsignificant)
+* Adopted "Plum" background color (nonsignificant)
+|[https://tools-static.wmflabs.org/fundraising-tools/diff.html?banner1=B2627_100816_en6C_dsk_p1_lg_hdr_cnt&banner2=B2627_101515_en6C_dsk_p1_lg_bkg_Plum&mode=preview# Preview of difference between banners]
+|-
+|'''Small Desktop'''
+|Content
+|
+* Adopted headline iteration, "The internet is changing." (non significant)
+|[https://tools-static.wmflabs.org/fundraising-tools/diff.html?banner1=B2627_100816_en6C_dsk_p2_sm_hdr_cnt&banner2=B2627_100816_en6C_dsk_p2_sm_hdr_225&mode=preview# Preview of difference between banners]
+|-
+|'''Large Mobile'''
+|Content, Design
+|
+* Adopted headline iteration, "The internet is changing." (+6%, ''p = 0.01'')
+* Adopted "Plum" background color (not significant)
+|[https://tools-static.wmflabs.org/fundraising-tools/diff.html?banner1=B2627_100919_en6C_m_p1_lg_hdr_cnt&banner2=B2627_101413_en6C_m_p1_lg_bkg_Plum&mode=preview Preview of difference between banners]
+|-
+|'''Small Mobile'''
+|Content
+|
+* Adopted headline iteration, "The internet is changing." (nonsignificant)
+|[https://tools-static.wmflabs.org/fundraising-tools/diff.html?banner1=B2627_100919_en6C_m_p2_sm_hdr_cnt&banner2=B2627_100919_en6C_m_p2_sm_hdr_443&mode=preview# Preview of difference between banners]
+|}
+=== Update: 2026-10-06 ===
+{| class="wikitable"
+!Date
+!Banner
+!Update category
+!Description
+!Link to Diff
+|-
+| rowspan="4" |2026 06 October
+|'''Large Desktop'''
+|User experience, Tehnical,
+Content
+|
+* Fixed "Already donated" feature so it also hides mini banner
+* Full rewrite on the theme of rising hardware costs (nonsignificant)
+* New headline, "The internet's changing." (nonsignificant)
+* Added new store discount for donors on "I Already Donated" dialog
+* Removed duplicated CSS variables
+|[https://tools-static.wmflabs.org/fundraising-tools/diff.html?banner1=B2627_091700_en6C_dsk_p1_lg_twn_twin1&banner2=B2627_100401_en6C_dsk_p1_lg_twn_twin1&mode=preview Preview of difference between banners]
+|-
+|'''Small Desktop'''
+|Content, User experience
+|
+* Adopted new mini banner copy removing, "Sorry to interrupt" (nonsignificant)
+* New headline, "The internet's changing" (+21%, ''p < 0.0001'')
+* Added new store discount for donors on "I Already Donated" dialog
+|[https://tools-static.wmflabs.org/fundraising-tools/diff.html?banner1=B2627_091421_en6C_dsk_p2_sm_twn_twin1&banner2=B2627_100116_en6C_dsk_p2_sm_txt_cnt&mode=preview Preview of difference between banners]
+|-
+|'''Large Mobile'''
+|Technical, User experience,
+Content
+|
+* Removed duplicate "close" javascript
+* Fixed "Already donated" feature so it also hides mini banner
+* Full rewrite on the theme of rising hardware costs (nonsignificant)
+* New mini banner copy to replace, "Sorry to interrupt" (nonsigificant)
+* New headline, "The internet's changing." (+46%, ''p < 0.0001'')
+* Added new store discount for donors on "I Already Donated" dialog + fix to banner hide code
+|[https://tools-static.wmflabs.org/fundraising-tools/diff.html?banner1=B2627_091700_en6C_m_p1_lg_twn_twin1&banner2=B2627_100116_en6C_m_p1_lg_acr_cnt&mode=preview# Preview of difference between banners]
+|-
+|'''Small Mobile'''
+|Technical, User experience, Content
+|
+* Fixed "Already donated" feature so it also hides mini banner
+
+* Adopted new mini banner copy, removing, "Sorry to interrupt" (nonsignificant)
+* New headline, "The internet's changing." (+10%, ''p = 0.014'') 
+* Added new store discount for donors on "I Already Donated" dialog
+* Removed unused color variables
+|[https://tools-static.wmflabs.org/fundraising-tools/diff.html?banner1=B2627_091618_en6C_m_p2_sm_fix_cnt&banner2=B2627_100112_en6C_m_p2_sm_bkg_cnt&mode=preview Preview of difference between banners]
+|}
+=== Update: 2026-09-17 ===
+{| class="wikitable"
+!Date
+!Banner
+!Update category
+!Description
+!Link to Diff
+|-
+| rowspan="4" |2026 17 September
+|'''Large Desktop'''
+| rowspan="4" |Content
+| rowspan="3" |Reduced copy of "hidden" paragraph by half. Nonsignificant results.
+|[https://tools-static.wmflabs.org/fundraising-tools/diff.html?banner1=B2627_090618_en6C_dsk_p1_lg_txt_cnt&banner2=B2627_090618_en6C_dsk_p1_lg_txt_114&mode=preview# Preview of difference between banners]
+|-
+|'''Small Desktop'''
+|[https://tools-static.wmflabs.org/fundraising-tools/diff.html?banner1=B2627_090413_en6C_dsk_p2_sm_txt_cnt&banner2=B2627_090413_en6C_dsk_p2_sm_txt_211&mode=preview# Preview of difference between banners]
+|-
+|'''Large Mobile'''
+|[https://tools-static.wmflabs.org/fundraising-tools/diff.html?banner1=B2627_090514_en6C_m_p1_lg_txt_cnt&banner2=B2627_090514_en6C_m_p1_lg_txt_317&mode=preview# Preview of difference between banners]
+|-
+|'''Small Mobile'''
+|
+* Reduce copy of "hidden" paragraph by half. Nonsignificant results.
+
+* Adopted copy test, "Most readers donate because Wikipedia is the internet we were promised: useful, totally free, and full of reliable, human-created knowledge. If you agree, please give %amount%." (+10%, ''p = 0.017'')
+|[https://tools-static.wmflabs.org/fundraising-tools/diff.html?banner1=B2627_090612_en6C_m_p2_sm_txt_cnt&banner2=B2627_091513_en6C_m_p2_sm_txt_420&mode=preview# Preview of difference between banners]
+|}
+=== Update: 2026-09-03 ===
+{| class="wikitable"
+!Date
+!Banner
+!Update category
+!Description
+!Link to Diff
+|-
+| rowspan="4" |2026 03 September
+|'''Large Desktop'''
+|Content
+|Adopted first paragraph content used briefly last year. Nonsignificant results.
+|[https://tools-static.wmflabs.org/fundraising-tools/diff.html?banner1=B2627_082713_en6C_dsk_p1_lg_txt_cnt&banner2=B2627_082713_en6C_dsk_p1_lg_txt_112&mode=preview# Preview of difference between banners]
+|-
+|'''Small Desktop'''
+| colspan="3" |''No updates to control''
+|-
+|'''Large Mobile'''
+|Content
+|
+* Adopted first paragraph content used briefly last year. Nonsignificant results.
+* Adopted middle paragraph copy that is identical to Large Desktop for parity. Nonsignificant results. 
+|[https://tools-static.wmflabs.org/fundraising-tools/diff.html?banner1=B2627_082513_en6C_m_p1_lg_txt_cnt&banner2=kmorrow_0903_en6C_m_p1_lg_currentBestforComparison&mode=preview# Preview of difference between banners]
+|-
+|'''Small Mobile'''
+| colspan="3" |''No updates to control''
+|}
+
+=== Update: 2026-08-16 ===
+{| class="wikitable"
+!Date
+!Banner
+!Update category
+!Description
+!Link to Diff
+|-
+| rowspan="4" |2026 16 August
+|'''Large Desktop'''
+|Content
+|Adopted slightly more concise middle paragraph copy to save character space. Nonsignificant results.
+|[https://tools-static.wmflabs.org/fundraising-tools/diff.html?banner1=B2627_080413_en6C_dsk_p1_lg_frm_cnt&banner2=B2627_080413_en6C_dsk_p1_lg_frm_dialogForm_7amt&mode=preview# Preview of difference between banners]
+|-
+|'''Small Desktop'''
+|User experience
+|Adopted donation form flow that asks user to select their donation frequency first. Donation amounts change if user selects monthly frequency. Nonsignificant results. 
+|[https://tools-static.wmflabs.org/fundraising-tools/diff.html?banner1=B2627_080413_en6C_dsk_p2_sm_frm_cnt&banner2=B2627_080413_en6C_dsk_p2_sm_frm_freqFirst&mode=preview# Preview of difference between banners]
+|-
+|'''Large Mobile'''
+|Content/Design
+|Adopted recurring nudge, "Our ask today", that focuses attention on monthly frequency. Significant increase in monthly recurring sign-ups (+16%, ''p = 0.017''). 
+|[https://tools-static.wmflabs.org/fundraising-tools/diff.html?banner1=B2627_080713_en6C_m_p1_lg_frq_cnt&banner2=B2627_080713_en6C_m_p1_lg_frq_monthlyPitchVariant&mode=preview# Preview of difference between banners]
+|-
+|'''Small Mobile'''
+|User experience
+|Adopted donation form flow that asks user to select their donation frequency first. Donation amounts change if user selects monthly frequency. Significant increase in monthly sign-ups (+40%, ''p = 0.013'').
+|[https://tools-static.wmflabs.org/fundraising-tools/diff.html?banner1=B2627_080413_en6C_m_p2_sm_frm_cnt&banner2=B2627_080413_en6C_m_p2_sm_frm_freqFirst&mode=preview# Preview of difference between banners]
+|}
+
+=== Update: 2026-08-12 ===
+{| class="wikitable"
+!Date
+!Banner
+!Update category
+!Description
+!Link to Diff
+|-
+| rowspan="4" |2026 12 August
+|'''Large Desktop'''
+|Design
+|Updated donation form to be a dialog to align the donation flow between banners, nonsignificant results.
+|[https://tools-static.wmflabs.org/fundraising-tools/diff.html?banner1=B2627_080413_en6C_dsk_p1_lg_frm_cnt&banner2=B2627_080413_en6C_dsk_p1_lg_frm_dialogForm_7amt&mode=preview# Preview of difference between banners]
+|-
+|'''Small Desktop'''
+|Technical, User experience
+|
+# Added height to WMF identity logo to fix it not displaying on iPad OS.
+# Changed donation flow to make frequency selection first. Ask amounts change when monthly recurring is selected to better fit a recurring gift. Nonsignificant results.
+|[https://tools-static.wmflabs.org/fundraising-tools/diff.html?banner1=B2627_080413_en6C_dsk_p2_sm_frm_cnt&banner2=B2627_080413_en6C_dsk_p2_sm_frm_freqFirst&mode=preview# Preview of difference between banners]
+|-
+|'''Large Mobile'''
+|Design
+|
+# Made donation form a dialog. Nonsignificant results.
+# Removed header image, signature, and image attribution.
+# Adopted dialog styling. Significant improvement in donation rate (+7%, ''p = 0.037'').
+|[https://tools-static.wmflabs.org/fundraising-tools/diff.html?banner1=B2627_080414_en6C_m_p1_lg_twn_twin1&banner2=B2627_080614_en6C_m_p1_lg_dsn_matchaDialogv2&mode=preview# Preview of difference between banners]
+|-
+|'''Small Mobile'''
+|Technical, User experience
+|
+# Removed "before first paragraph" positioning attempt, which is not needed in Mobile banners and can break them.
+# Changed donation flow to make frequency selection first. Ask amounts change when monthly recurring is selected to better fit a recurring gift. Nonsignificant results.
+|[https://tools-static.wmflabs.org/fundraising-tools/diff.html?banner1=B2627_080413_en6C_m_p2_sm_frm_cnt&banner2=B2627_080413_en6C_m_p2_sm_frm_freqFirst&mode=preview# Preview of difference between banners]
+|}
+
+=== Update: 2026-08-03 ===
+{| class="wikitable"
+!Date
+!Banner
+!Update category
+!Description
+!Link to Diff
+|-
+| rowspan="4" |2026 08 August
+|'''Large Desktop'''
+| colspan="3" |''No updates to control''
+|-
+|'''Small Desktop'''
+|Design
+|Updated background color to Pantone's "Peach Dust" to align small banner background colors, nonsignificant results. 
+|[https://tools-static.wmflabs.org/fundraising-tools/diff.html?banner1=B2627_072214_en6C_dsk_p2_sm_bkg_cnt&banner2=B2627_072214_en6C_dsk_p2_sm_bkg_bgColorPeach&mode=preview# Preview of difference between banners]
+|-
+|'''Large Mobile'''
+|Design
+|Updated donation form to be a dialog to align the donation flow between banners, nonsignificant results.
+|[https://tools-static.wmflabs.org/fundraising-tools/diff.html?banner1=B2627_071613_en6C_m_p1_lg_frm_cnt&banner2=B2627_071613_en6C_m_p1_lg_frm_dialogForm&mode=preview# Preview of difference between banners]
+|-
+|'''Small Mobile'''
+|Design
+|Updated background color to Pantone's "Peach Dust" to align small banner background colors, nonsignificant results. 
+|[https://tools-static.wmflabs.org/fundraising-tools/diff.html?banner1=B2627_072214_en6C_m_p2_sm_bkg_cnt&banner2=B2627_072214_en6C_m_p2_sm_bkg_bgColorPeach&mode=preview# Preview of difference between banners]
+|}
+
+=== Update: 2026-07-20 ===
+{| class="wikitable"
+|+
+!Date
+!Banner
+!Update category
+!Description
+!Link to Diff
+|-
+| rowspan="4" |20 July 2026
+|'''Large Desktop'''
+| colspan="3" |''No updates to control''
+|-
+|'''Small Desktop'''
+| colspan="3" |''No updates to control''
+|-
+|'''Large Mobile'''
+|Design
+|Changed Lisa's likeness to Jimmy's before she departs in early August. Significant increase to donation rate (+9.9%, ''p = 0.0016'') 
+|[https://tools-static.wmflabs.org/fundraising-tools/diff.html?banner1=B2627_071516_en6C_m_p1_lg_dsn_cnt&banner2=B2627_071516_en6C_m_p1_lg_dsn_jimmage&mode=preview# Preview of difference between banners]
+|-
+|'''Small Mobile'''
+|Content
+|Updated copy to match large banner's message, nonsignificant results
+
+Simplified opening sentence, significant increase to donation rate (+6.2%, ''p = 0.0089'')
+|[https://tools-static.wmflabs.org/fundraising-tools/diff.html?banner1=B2627_071518_en6C_m_p2_sm_txt_cnt&banner2=B2627_071713_en6C_m_p2_sm_txt_411&mode=preview# Preview of difference between banners]
+|}

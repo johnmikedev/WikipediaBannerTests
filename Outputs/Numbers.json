@@ -1,0 +1,609 @@
+{
+ "sql": {
+  "01Tests": [
+   {
+    "banner": null,
+    "tests": 269,
+    "versions_tried": 303,
+    "in_december": 82
+   },
+   {
+    "banner": "Large mobile",
+    "tests": 79,
+    "versions_tried": 91,
+    "in_december": 26
+   },
+   {
+    "banner": "Small mobile",
+    "tests": 78,
+    "versions_tried": 86,
+    "in_december": 18
+   },
+   {
+    "banner": "Large desktop",
+    "tests": 64,
+    "versions_tried": 76,
+    "in_december": 24
+   },
+   {
+    "banner": "Small desktop",
+    "tests": 48,
+    "versions_tried": 50,
+    "in_december": 14
+   }
+  ],
+  "02Kept": [
+   {
+    "outcome": "no clear difference",
+    "changes": 42
+   },
+   {
+    "outcome": "better",
+    "changes": 23
+   },
+   {
+    "outcome": "worse",
+    "changes": 2
+   }
+  ],
+  "03Luck": [
+   {
+    "tests": 269,
+    "wins_from_luck_alone": "6.7",
+    "strict_bar": 0.000186,
+    "logged_wins": 23,
+    "wins_past_the_strict_bar": 6
+   }
+  ],
+  "04AverageGift": [
+   {
+    "device": "Mobile",
+    "year": 2022,
+    "autumn_gifts": 1071986,
+    "december_gifts": 857178,
+    "autumn_average": 11.777,
+    "december_average": 10.6165,
+    "change": -1.1605,
+    "change_pct": -9.9,
+    "give_or_take": 0.067
+   },
+   {
+    "device": "Mobile",
+    "year": 2023,
+    "autumn_gifts": 822032,
+    "december_gifts": 1297860,
+    "autumn_average": 11.4741,
+    "december_average": 11.0078,
+    "change": -0.4663,
+    "change_pct": -4.1,
+    "give_or_take": 0.067
+   },
+   {
+    "device": "Mobile",
+    "year": 2024,
+    "autumn_gifts": 941197,
+    "december_gifts": 1040337,
+    "autumn_average": 11.2681,
+    "december_average": 12.6632,
+    "change": 1.3951,
+    "change_pct": 12.4,
+    "give_or_take": 0.112
+   },
+   {
+    "device": "Mobile",
+    "year": 2025,
+    "autumn_gifts": 890818,
+    "december_gifts": 870838,
+    "autumn_average": 13.7477,
+    "december_average": 13.5574,
+    "change": -0.1903,
+    "change_pct": -1.4,
+    "give_or_take": 0.082
+   },
+   {
+    "device": "Mobile",
+    "year": 2026,
+    "autumn_gifts": 1008693,
+    "december_gifts": 342310,
+    "autumn_average": 14.5362,
+    "december_average": 17.2863,
+    "change": 2.7501,
+    "change_pct": 18.9,
+    "give_or_take": 0.111
+   },
+   {
+    "device": "Desktop",
+    "year": 2022,
+    "autumn_gifts": 923801,
+    "december_gifts": 580062,
+    "autumn_average": 15.0145,
+    "december_average": 14.8241,
+    "change": -0.1904,
+    "change_pct": -1.3,
+    "give_or_take": 0.15
+   },
+   {
+    "device": "Desktop",
+    "year": 2023,
+    "autumn_gifts": 523724,
+    "december_gifts": 886243,
+    "autumn_average": 14.858,
+    "december_average": 14.947,
+    "change": 0.089,
+    "change_pct": 0.6,
+    "give_or_take": 0.121
+   },
+   {
+    "device": "Desktop",
+    "year": 2024,
+    "autumn_gifts": 576284,
+    "december_gifts": 625450,
+    "autumn_average": 15.132,
+    "december_average": 17.1728,
+    "change": 2.0408,
+    "change_pct": 13.5,
+    "give_or_take": 0.199
+   },
+   {
+    "device": "Desktop",
+    "year": 2025,
+    "autumn_gifts": 451928,
+    "december_gifts": 469805,
+    "autumn_average": 18.4403,
+    "december_average": 18.4736,
+    "change": 0.0333,
+    "change_pct": 0.2,
+    "give_or_take": 0.16
+   },
+   {
+    "device": "Desktop",
+    "year": 2026,
+    "autumn_gifts": 485807,
+    "december_gifts": 160397,
+    "autumn_average": 19.1787,
+    "december_average": 22.1304,
+    "change": 2.9517,
+    "change_pct": 15.4,
+    "give_or_take": 0.271
+   }
+  ],
+  "05Timing": [
+   {
+    "year": 2020,
+    "before": 17.46,
+    "after": 18.49,
+    "change_pct": 5.9
+   },
+   {
+    "year": 2021,
+    "before": 19.38,
+    "after": 19.64,
+    "change_pct": 1.4
+   },
+   {
+    "year": 2022,
+    "before": 16.87,
+    "after": 16.02,
+    "change_pct": -5.0
+   },
+   {
+    "year": 2023,
+    "before": 15.77,
+    "after": 16.1,
+    "change_pct": 2.1
+   },
+   {
+    "year": 2024,
+    "before": 15.6,
+    "after": 16.71,
+    "change_pct": 7.1
+   },
+   {
+    "year": 2025,
+    "before": 18.47,
+    "after": 18.85,
+    "change_pct": 2.0
+   },
+   {
+    "year": 2026,
+    "before": 18.45,
+    "after": 21.01,
+    "change_pct": 13.9
+   }
+  ]
+ },
+ "example": {
+  "old": 268,
+  "old_views": 316240,
+  "new": 213,
+  "new_views": 316810,
+  "old_rate": 0.0847457627118644,
+  "new_rate": 0.06723272623970203,
+  "change": -20.665383037151607,
+  "low": -33.724164213431074,
+  "high": -5.033540898515943,
+  "z": -2.528493313472193,
+  "p": 0.011455326844325495
+ },
+ "strict": 0.00018587360594795541,
+ "typical_gifts": 1900.7006401228396,
+ "money": {
+  "change": 18.85199999999998,
+  "low": 0.3045379947748339,
+  "high": 40.829100919998766,
+  "gifts_a_side": 1216.0507154365366,
+  "p_average_gift": 2.33289631394182e-05
+ },
+ "winners": {
+  "true": 5,
+  "gifts": 2000,
+  "chance_of_winning": 33.82954872842294,
+  "average_winner": 8.65145764604196
+ },
+ "measured": [
+  {
+   "logged": "2026-07-20",
+   "banner": "Large mobile",
+   "change": "New photo beside the appeal",
+   "measure": "Donation rate",
+   "lift": 9.9,
+   "p": 0.0016,
+   "below": false,
+   "low": 3.6,
+   "high": 16.5,
+   "outcome": "better",
+   "test": "2026-07-15 16 dsn"
+  },
+  {
+   "logged": "2026-07-20",
+   "banner": "Small mobile",
+   "change": "Simpler opening sentence",
+   "measure": "Donation rate",
+   "lift": 6.2,
+   "p": 0.0089,
+   "below": false,
+   "low": 1.5,
+   "high": 11.1,
+   "outcome": "better",
+   "test": "2026-07-17 13 txt"
+  },
+  {
+   "logged": "2026-08-12",
+   "banner": "Large mobile",
+   "change": "New pop-up style",
+   "measure": "Donation rate",
+   "lift": 7.0,
+   "p": 0.037,
+   "below": false,
+   "low": 0.4,
+   "high": 14.0,
+   "outcome": "better",
+   "test": "2026-08-06 14 dsn"
+  },
+  {
+   "logged": "2026-08-16",
+   "banner": "Large mobile",
+   "change": "Nudge towards monthly gifts",
+   "measure": "Monthly sign-ups",
+   "lift": 16.0,
+   "p": 0.017,
+   "below": false,
+   "low": 2.7,
+   "high": 31.0,
+   "outcome": "better",
+   "test": "2026-08-07 13 frq"
+  },
+  {
+   "logged": "2026-08-16",
+   "banner": "Small mobile",
+   "change": "Pick how often before how much",
+   "measure": "Monthly sign-ups",
+   "lift": 40.0,
+   "p": 0.013,
+   "below": false,
+   "low": 7.4,
+   "high": 82.6,
+   "outcome": "better",
+   "test": "2026-08-04 13 frm"
+  },
+  {
+   "logged": "2026-09-17",
+   "banner": "Small mobile",
+   "change": "Wording: \"the internet we were promised\"",
+   "measure": "Donation rate",
+   "lift": 10.0,
+   "p": 0.017,
+   "below": false,
+   "low": 1.7,
+   "high": 19.0,
+   "outcome": "better",
+   "test": "2026-09-15 13 txt"
+  },
+  {
+   "logged": "2026-10-06",
+   "banner": "Small desktop",
+   "change": "Headline: \"The internet's changing.\"",
+   "measure": "Donation rate",
+   "lift": 21.0,
+   "p": 0.0001,
+   "below": true,
+   "low": 9.9,
+   "high": 33.2,
+   "outcome": "better",
+   "test": "2026-09-29 13 hdr"
+  },
+  {
+   "logged": "2026-10-06",
+   "banner": "Large mobile",
+   "change": "Headline: \"The internet's changing.\"",
+   "measure": "Donation rate",
+   "lift": 46.0,
+   "p": 0.0001,
+   "below": true,
+   "low": 20.7,
+   "high": 76.7,
+   "outcome": "better",
+   "test": "2026-09-22 12 hdr"
+  },
+  {
+   "logged": "2026-10-06",
+   "banner": "Small mobile",
+   "change": "Headline: \"The internet's changing.\"",
+   "measure": "Donation rate",
+   "lift": 10.0,
+   "p": 0.014,
+   "below": false,
+   "low": 1.9,
+   "high": 18.7,
+   "outcome": "better",
+   "test": "2026-09-24 20 hdr"
+  },
+  {
+   "logged": "2026-10-23",
+   "banner": "Large mobile",
+   "change": "Headline: \"The internet is changing.\"",
+   "measure": "Donation rate",
+   "lift": 6.0,
+   "p": 0.01,
+   "below": false,
+   "low": 1.4,
+   "high": 10.8,
+   "outcome": "better",
+   "test": "2026-10-09 19 hdr"
+  },
+  {
+   "logged": "2026-11-12",
+   "banner": "Small desktop",
+   "change": "New \"hit our goal\" and \"2%\" lines",
+   "measure": "Donation rate",
+   "lift": -6.0,
+   "p": 0.05,
+   "below": false,
+   "low": -11.6,
+   "high": 0.0,
+   "outcome": "worse",
+   "test": null
+  },
+  {
+   "logged": "2026-12-02",
+   "banner": "Large desktop",
+   "change": "Fewer mentions of $2.75",
+   "measure": "Average gift",
+   "lift": 30.1,
+   "p": 0.0001,
+   "below": true,
+   "low": 13.9,
+   "high": 48.5,
+   "outcome": "better",
+   "test": "2026-11-16 16 acr"
+  },
+  {
+   "logged": "2026-12-02",
+   "banner": "Large desktop",
+   "change": "Suggested amount raised to $3.25",
+   "measure": "Average gift",
+   "lift": 2.0,
+   "p": 0.059,
+   "below": false,
+   "low": -0.1,
+   "high": 4.1,
+   "outcome": "no clear difference",
+   "test": null
+  },
+  {
+   "logged": "2026-12-02",
+   "banner": "Small desktop",
+   "change": "Button says \"Donate now\" instead of $2.75",
+   "measure": "Donation rate",
+   "lift": 5.0,
+   "p": 0.028,
+   "below": false,
+   "low": 0.5,
+   "high": 9.7,
+   "outcome": "better",
+   "test": "2026-11-18 19 dsn"
+  },
+  {
+   "logged": "2026-12-02",
+   "banner": "Small desktop",
+   "change": "Button says \"Donate now\" instead of $2.75",
+   "measure": "Average gift",
+   "lift": 4.7,
+   "p": 0.0001,
+   "below": true,
+   "low": 2.3,
+   "high": 7.2,
+   "outcome": "better",
+   "test": "2026-11-18 19 dsn"
+  },
+  {
+   "logged": "2026-12-02",
+   "banner": "Large mobile",
+   "change": "Fewer mentions of $2.75",
+   "measure": "Average gift",
+   "lift": 38.2,
+   "p": 0.0001,
+   "below": true,
+   "low": 17.4,
+   "high": 62.7,
+   "outcome": "better",
+   "test": "2026-11-16 16 amt"
+  },
+  {
+   "logged": "2026-12-02",
+   "banner": "Large mobile",
+   "change": "Fewer mentions of $2.75",
+   "measure": "Donation rate",
+   "lift": -14.0,
+   "p": 0.0002,
+   "below": false,
+   "low": -20.6,
+   "high": -6.9,
+   "outcome": "worse",
+   "test": "2026-11-16 16 amt"
+  },
+  {
+   "logged": "2026-12-02",
+   "banner": "Large mobile",
+   "change": "Suggested amount raised to $3.25",
+   "measure": "Average gift",
+   "lift": 2.0,
+   "p": 0.007,
+   "below": false,
+   "low": 0.5,
+   "high": 3.5,
+   "outcome": "better",
+   "test": "2026-11-20 13 amt"
+  },
+  {
+   "logged": "2026-12-10",
+   "banner": "Large desktop",
+   "change": "Chocolate brown background",
+   "measure": "Donation rate",
+   "lift": 8.0,
+   "p": 0.025,
+   "below": false,
+   "low": 1.0,
+   "high": 15.5,
+   "outcome": "better",
+   "test": "2026-11-30 13 bkg"
+  },
+  {
+   "logged": "2026-12-10",
+   "banner": "Large desktop",
+   "change": "Line about people asking AI",
+   "measure": "Donation rate",
+   "lift": 7.0,
+   "p": 0.043,
+   "below": false,
+   "low": 0.2,
+   "high": 14.2,
+   "outcome": "better",
+   "test": "2026-12-07 19 txt"
+  },
+  {
+   "logged": "2026-12-10",
+   "banner": "Large mobile",
+   "change": "Chocolate brown background",
+   "measure": "Donation rate",
+   "lift": 12.0,
+   "p": 0.0035,
+   "below": false,
+   "low": 3.8,
+   "high": 20.9,
+   "outcome": "better",
+   "test": "2026-11-30 15 bkg"
+  },
+  {
+   "logged": "2026-12-10",
+   "banner": "Large mobile",
+   "change": "\"A few seconds to make our case\"",
+   "measure": "Donation rate",
+   "lift": 10.0,
+   "p": 0.0018,
+   "below": false,
+   "low": 3.6,
+   "high": 16.8,
+   "outcome": "better",
+   "test": "2026-12-05 18 txt"
+  },
+  {
+   "logged": "2026-12-10",
+   "banner": "Large mobile",
+   "change": "\"Free and independent\" line swapped",
+   "measure": "Donation rate",
+   "lift": -5.0,
+   "p": 0.038,
+   "below": false,
+   "low": -9.5,
+   "high": -0.3,
+   "outcome": "worse",
+   "test": null
+  },
+  {
+   "logged": "2026-12-10",
+   "banner": "Large mobile",
+   "change": "Line about people asking AI",
+   "measure": "Donation rate",
+   "lift": 10.0,
+   "p": 0.021,
+   "below": false,
+   "low": 1.4,
+   "high": 19.3,
+   "outcome": "better",
+   "test": "2026-12-07 14 txt"
+  },
+  {
+   "logged": "2026-12-10",
+   "banner": "Small mobile",
+   "change": "Random background colour",
+   "measure": "Donation rate",
+   "lift": 12.0,
+   "p": 0.0037,
+   "below": false,
+   "low": 3.7,
+   "high": 20.9,
+   "outcome": "better",
+   "test": "2026-11-30 13 bkg"
+  },
+  {
+   "logged": "2026-12-23",
+   "banner": "Large desktop",
+   "change": "Heart on the $25 button",
+   "measure": "Average gift",
+   "lift": 2.75,
+   "p": 0.0017,
+   "below": false,
+   "low": 1.0,
+   "high": 4.5,
+   "outcome": "better",
+   "test": "2026-12-09 19 dsn"
+  },
+  {
+   "logged": "2026-12-23",
+   "banner": "Large mobile",
+   "change": "Heart on the $25 button",
+   "measure": "Average gift",
+   "lift": 2.5,
+   "p": 0.0001,
+   "below": true,
+   "low": 1.2,
+   "high": 3.8,
+   "outcome": "better",
+   "test": "2026-12-10 14 dsn"
+  },
+  {
+   "logged": "2026-12-23",
+   "banner": "Large mobile",
+   "change": "Mini banner opens with the ask",
+   "measure": "Donation rate",
+   "lift": 9.0,
+   "p": 0.0073,
+   "below": false,
+   "low": 2.3,
+   "high": 16.1,
+   "outcome": "better",
+   "test": "2026-12-14 14 fix"
+  }
+ ]
+}

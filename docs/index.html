@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>269 ways to ask for money</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Wikipedia ran 269 tests on its donation banners in the second half of 2026. I checked which ones really worked.">
+<meta name="theme-color" content="#d0dfb9">
+<meta property="og:title" content="269 ways to ask for money">
+<meta property="og:description" content="Wikipedia ran 269 tests on its donation banners in the second half of 2026. I checked which ones really worked.">
+<meta property="og:image" content="https://johnmikedev.github.io/WikipediaBannerTests/Cover.jpg">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="Icon.svg" type="image/svg+xml">
+<link rel="preload" href="Fonts/Schibsted.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="Style.css">
+</head>
+<body>
+
+<header id="top" data-side="old">
+  <div class="lead">
+    <h1>Wikipedia took $2.75 out of its main appeal. The average mobile gift rose by $2.75.</h1>
+    <p>If you opened Wikipedia this month, it probably asked you for money. I went through all 269 tests it has run on those banners since July, to see which changes really worked.</p>
+  </div>
+  <blockquote id="ask" aria-live="polite">Today we're asking you to <span class="word"><s id="was">give $2.75</s><b id="now">donate</b></span> if you can.<small>The big banner, before and after 18 November</small></blockquote>
+  <div id="sides" role="group" aria-label="Which banner to show">
+    <button type="button" data-side="old" aria-pressed="true"><span>July to November</span><strong>$14.54 a gift</strong></button>
+    <button type="button" data-side="new" aria-pressed="false"><span>December</span><strong>$17.29 a gift</strong></button>
+  </div>
+</header>
+
+<main>
+  <section id="wall">
+    <div class="hold">
+      <div class="says">
+        <div class="say on">
+          <h2>Every block is a test</h2>
+          <p>Some readers get the usual banner, others get a changed one, and Wikipedia counts the gifts. Tall blocks are its big banners, short ones the small banners. Six English-speaking countries, 15 July to 23 December.</p>
+        </div>
+        <div class="say">
+          <h2>23 clear wins</h2>
+          <p>The pink ones did better by a gap that luck rarely makes. Wikipedia's log also has 42 changes that made no clear difference, and two that did worse and stayed in anyway.</p>
+        </div>
+        <div class="say">
+          <h2>About 7 could be luck</h2>
+          <p>A useless change still "wins" about 1 test in 40. Run 269 of them and you'd get around 7 wins for nothing. Annoyingly, there's no way to tell which 7.</p>
+        </div>
+        <div class="say">
+          <h2>Six I'd bet on</h2>
+          <p>These get past a bar strict enough for 269 tests. Two are a new headline, "The internet's changing." One is a heart on the $25 button. The other three all took $2.75 out of something.</p>
+        </div>
+      </div>
+      <div id="stage" tabindex="0" role="group" aria-label="269 tests, stacked by the week they started. Use the arrow keys to read them one by one."></div>
+      <p id="told" aria-live="polite">Tap a block to see what it changed.</p>
+    </div>
+  </section>
+
+  <section id="luck">
+    <div class="wrap two">
+      <div>
+        <h2>One of the wins I don't believe</h2>
+        <p>In October the headline was "The internet's changing." Then somebody tried spelling out the "is", on all four banners. One of the four brought in 6% more gifts, so into the log it went as a win.</p>
+        <p>An apostrophe worth 6%? I'd want to see that happen twice.</p>
+      </div>
+      <div class="quote">
+        <p class="big">The internet<em>'s</em> changing.</p>
+        <p class="big">The internet <em>is</em> changing.</p>
+        <table>
+          <caption class="hide">Result of the same change on each banner</caption>
+          <tr><th scope="row">Large mobile</th><td><strong>6% more gifts</strong></td></tr>
+          <tr><th scope="row">Small mobile</th><td>No clear difference</td></tr>
+          <tr><th scope="row">Large desktop</th><td>No clear difference</td></tr>
+          <tr><th scope="row">Small desktop</th><td>No clear difference</td></tr>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="cost">
+    <div class="wrap two">
+      <div>
+        <h2>Fewer people gave, and they gave more</h2>
+        <p>On the large mobile banner, taking $2.75 out of the message cost Wikipedia 14 gifts in every 100. The ones it still got were 38% bigger. Multiply those and you get about 19% more money from the same readers.</p>
+        <p>That 19% is a best guess. On this test alone it could be anything from almost nothing to 41%.</p>
+      </div>
+      <figure>
+        <svg id="area" viewBox="0 0 520 470" role="img" aria-label="Two rectangles. The old banner is 100 gifts wide and one gift tall. The new one is 86 gifts wide and 1.38 times as tall, so its area is 19% larger."></svg>
+        <figcaption>Width is the number of gifts, height is the size of each one, so the area is the money.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="money">
+    <div class="wrap two">
+      <div>
+        <h2>Did it show up in the real money?</h2>
+        <p>The foundation behind Wikipedia puts out the gift totals for every campaign, so this can be checked. Here's the average gift in the autumn campaign and in the December one, five years running.</p>
+        <p id="moneyText" aria-live="polite"></p>
+        <p>I don't know what happened in 2024. It does show that December can add a lot without any help from the wording.</p>
+        <div class="pick" id="device" role="group" aria-label="Which banners">
+          <button type="button" data-d="Mobile" aria-pressed="true">Mobile</button><button type="button" data-d="Desktop" aria-pressed="false">Desktop</button>
+        </div>
+      </div>
+      <figure><svg id="slope" viewBox="0 0 520 520" role="img"></svg>
+        <figcaption>Average gift in US dollars. Readers in the US, UK, Canada, Australia, New Zealand and Ireland. The 2026 December campaign is counted up to 23 December.</figcaption></figure>
+    </div>
+    <div class="wrap" id="timing">
+      <h3>The timing fits</h3>
+      <p>The new wording went live on both big banners on 18 November. This is the average of all Wikipedia's gifts, day by day. In the days after, it was 14% higher than earlier in the month. In the six years before, the same days moved between 5% down and 7% up.</p>
+      <svg id="days" role="img" aria-label="Average gift each day from 25 October to 29 November 2026. It moves around $18 until 18 November and around $21 after it."></svg>
+      <p>This counts gifts from emails as well, which may be behind some of the spikes. So I'm fairly sure the wording did a good part of it. Not all of it.</p>
+    </div>
+  </section>
+
+  <section id="try">
+    <div class="wrap">
+      <div class="two">
+        <div>
+          <h2>Why a winner looks better than it is</h2>
+          <p>Pretend you already know the truth, and the new banner brings in 5% more gifts. Now test it 100 times. The tests in Wikipedia's log look like they had around 2,000 gifts on each side, so start there. (Wikipedia's fundraisers <a href="https://diff.wikimedia.org/2013/04/08/intro-to-the-statistics-of-ab-testing-with-wikimedia-fundraising-banners/">wrote about this problem</a> back in 2013.)</p>
+          <p id="simText" aria-live="polite"></p>
+        </div>
+        <form id="knobs">
+          <label for="truth">The new banner really brings in <output id="truthOut">5%</output> more</label>
+          <input id="truth" type="range" min="0" max="15" step="1" value="5">
+          <label for="size">Gifts on each side: <output id="sizeOut">2,000</output></label>
+          <input id="size" type="range" min="0" max="6" step="1" value="2">
+          <button type="submit">Run 100 more tests</button>
+        </form>
+      </div>
+      <svg id="sim" role="img" aria-label="One hundred pretend tests, each a dot placed at the result it gave."></svg>
+    </div>
+  </section>
+
+  <section id="one">
+    <div class="wrap two">
+      <div>
+        <h2>The sums behind one test</h2>
+        <p>In September a Wikipedia editor suggested gentler words for the small banner, and the foundation tried them. For once it published the raw counts.</p>
+      </div>
+      <div>
+        <table class="counts">
+          <thead><tr><td></td><th scope="col">Gifts</th><th scope="col">Times shown</th><th scope="col">Rate</th></tr></thead>
+          <tbody><tr><th scope="row">Usual banner</th><td>268</td><td>316,240</td><td>0.085%</td></tr>
+          <tr><th scope="row">Gentler banner</th><td>213</td><td>316,810</td><td>0.067%</td></tr></tbody>
+        </table>
+        <p>That's 21% fewer gifts. 268 against 213 isn't a lot to go on, though, so the true drop could be anywhere from 5% to 34%. Two equal banners would end up this far apart about once in every 87 tries.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="all">
+    <div class="wrap">
+      <h2>Every number in the log</h2>
+      <p>The dot is the change Wikipedia reported. The line is the range the truth probably sits in, which I worked out from the p-value. The filled dots passed the strict bar. Where the log only says p is below 0.0001, the real range is narrower than the line.</p>
+      <div id="rows"></div>
+    </div>
+  </section>
+
+  <section id="how">
+    <div class="wrap two">
+      <div>
+        <h2>How I did it</h2>
+        <p>Banner names in Wikipedia's campaign logs say when each test started, which banner it was on and what it tried. I matched those names to the banner texts, then to the log of changes it kept. The counting is in SQL and the statistics are in Python.</p>
+        <p>The data was collected on 24 December 2026. <a href="https://github.com/johnmikedev/WikipediaBannerTests">The code and data are on GitHub</a>.</p>
+      </div>
+      <div>
+        <h2>What it can't tell you</h2>
+        <p>The log only covers changes Wikipedia kept, so most blocks have no score. I matched the wins to their tests by hand. The money files don't split big banners from small ones. Other things changed around then too: the smallest amount on the form went up to $3.25, and in December about 30% of readers saw banners, up from 8% in the summer. The $2.75 also stayed on in the little follow-up banner.</p>
+        <p>Sources: the <a href="https://en.wikipedia.org/wiki/Wikipedia:Fundraising/Fundraising_Hub/Banner_log">banner log</a>, the <a href="https://meta.wikimedia.org/wiki/Special:CentralNoticeLogs">campaign logs</a> and the <a href="https://frdata.wikimedia.org/">donation files</a>. Banner wording is from Wikimedia, CC BY-SA 4.0. This is my own project and has no link to Wikipedia or its foundation.</p>
+      </div>
+    </div>
+    <p class="wrap by">Made by <a href="https://datafolio.online/p/michaelmacharia">Michael Macharia</a></p>
+  </section>
+</main>
+<script src="Data.js"></script>
+<script src="App.js"></script>
+</body>
+</html>
